@@ -1,5 +1,10 @@
 # 🛰️ OpsPilot AI — Multi-Agent DevOps Incident Analysis Suite
 
+[![tests](https://github.com/punithcse/OpsPilot-AI/actions/workflows/tests.yml/badge.svg)](https://github.com/punithcse/OpsPilot-AI/actions/workflows/tests.yml)
+![Python 3.13](https://img.shields.io/badge/python-3.13-blue)
+![LangGraph](https://img.shields.io/badge/orchestration-LangGraph-purple)
+![Streamlit](https://img.shields.io/badge/UI-Streamlit-red)
+
 > From raw application logs to root cause, evidence-backed fixes, a runbook checklist, a Jira ticket and a Slack alert — produced by collaborating AI agents, with a human approving every external action.
 
 **Live demo:** `TODO: paste the Streamlit Cloud URL` · **Demo video:** `TODO: paste the video link` · **Repo:** https://github.com/punithcse/OpsPilot-AI
@@ -50,6 +55,8 @@ Upload ─► Security Guard ─► Log Intelligence ──(healthy)────
 - **Observability:** LangSmith tracing of every graph run (each agent, prompt, response, tokens and latency) plus the in-app **Under the hood** tab (mode, model, tokens, cost and time per agent).
 - **Built for the on-call engineer:** one-click sample incidents, a live agent pipeline while the graph runs, an incident brief that puts the root cause, confidence, next action and approval on one card, a timeline marking the deploy before the first error, and a one-click postmortem export. Partial reruns (`st.fragment`) and cached data keep the dashboard smooth.
 - **Evals:** `evals/` scores root-cause accuracy, severity accuracy and evidence verification against labelled scenarios.
+- **Continuous integration:** GitHub Actions runs the test suite, the eval suite (every scenario must pass) and the setup checker on every push, with no secrets and at no cost.
+- **Safe to share publicly:** an optional per-visitor limit on fresh AI analyses and a daily AI budget protect the host's OpenRouter key (cached answers stay free and unlimited). Visitors can paste their own OpenRouter key for unlimited use; it stays in server memory for their session only and never reaches logs, history or traces.
 
 ## Tech stack
 Python · Streamlit · LangGraph · LangChain · OpenRouter · LlamaIndex · LanceDB · FastEmbed · LangSmith · SQLite · Jira Cloud REST API · Slack webhooks
@@ -69,7 +76,7 @@ Without any keys the app runs in **rule-based mode** (deterministic fallbacks fo
 ### Useful commands
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -q                    # unit + end-to-end workflow tests (offline)
-.\.venv\Scripts\python.exe -m evals.run_evals              # evaluation suite
+.\.venv\Scripts\python.exe -m evals.run_evals              # evaluation suite (add --strict to fail on any miss)
 .\.venv\Scripts\python.exe scripts\check_setup.py          # check keys and integrations
 .\.venv\Scripts\python.exe -m rag.ingestion                # rebuild the runbook vector index
 .\.venv\Scripts\python.exe scripts\generate_sample_logs.py # regenerate demo logs
@@ -102,6 +109,8 @@ Without any keys the app runs in **rule-based mode** (deterministic fallbacks fo
 | `LANGSMITH_TRACING`, `LANGSMITH_API_KEY`, `LANGSMITH_PROJECT` | LangSmith tracing |
 | `JIRA_BASE_URL`, `JIRA_EMAIL`, `JIRA_API_TOKEN`, `JIRA_PROJECT_KEY`, `JIRA_ISSUE_TYPE` | Jira ticket creation |
 | `SLACK_WEBHOOK_URL` | Slack alerts |
+| `OPSPILOT_AI_LIMIT_PER_HOUR` | Optional. Fresh (uncached) AI analyses each visitor may run per hour on your key; after that, new logs use rule-based analysis. Empty or 0 = unlimited (use for local) |
+| `OPSPILOT_DAILY_BUDGET_USD` | Optional. Total AI spend per day on your key across all visitors (for example `1.00`). Empty or 0 = unlimited |
 
 ## Deploy (Streamlit Community Cloud)
 1. Push this repo to GitHub.
@@ -111,12 +120,15 @@ Without any keys the app runs in **rule-based mode** (deterministic fallbacks fo
    OPENROUTER_API_KEY = "sk-or-..."
    OPSPILOT_FAST_MODEL = "anthropic/claude-haiku-5.5"
    OPSPILOT_REASONING_MODEL = "anthropic/claude-haiku-5.5"
+   # protect your key on a public URL
+   OPSPILOT_AI_LIMIT_PER_HOUR = "5"
+   OPSPILOT_DAILY_BUDGET_USD = "1.00"
    # optional: LangSmith tracing for the public app
    # LANGSMITH_TRACING = "true"
    # LANGSMITH_API_KEY = "lsv2_..."
    # LANGSMITH_PROJECT = "opspilot-ai"
    ```
-   A public URL can be used by anyone, so leave the Jira and Slack keys out: visitors still see the full ticket and Slack previews, and **Approve and send** reports them as skipped instead of posting to your workspace. Show the real Jira and Slack flow from your local app (and in the demo video).
+   A public URL can be used by anyone, so leave the Jira and Slack keys out: visitors still see the full ticket and Slack previews, and **Approve and send** reports them as skipped instead of posting to your workspace. Show the real Jira and Slack flow from your local app (and in the demo video). The two limit settings keep your OpenRouter key safe: each visitor gets a few fresh AI analyses per hour, and anyone can paste their own key in the sidebar (**Use your own OpenRouter key**) for unlimited use. If you also turn on LangSmith for the public app, visitors' redacted logs and prompts appear in your LangSmith project.
 4. Deploy. The first start downloads the small embedding model and builds the runbook index (about a minute); later visits are fast. Incident history on Streamlit Cloud is temporary and resets when the app restarts.
 
 ## Project structure
@@ -155,6 +167,7 @@ OpsPilot-AI/
 │   └── runbooks/               # 12 SRE runbooks (RAG knowledge base)
 ├── evals/                      # labelled dataset, eval runner, latest results
 ├── tests/                      # pytest suite (offline)
+├── .github/workflows/tests.yml # CI: tests + evals on every push
 ├── scripts/                    # setup checker, sample-log generator
 ├── docs/                       # setup guide, demo video script
 └── .streamlit/config.toml      # theme and upload limit

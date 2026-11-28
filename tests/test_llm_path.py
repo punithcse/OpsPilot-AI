@@ -55,7 +55,7 @@ class FakeChat:
 
 def test_llm_path(monkeypatch):
     monkeypatch.setenv("OPENROUTER_API_KEY", "test-key")
-    monkeypatch.setattr(client, "_chat_model", lambda model, max_tokens: FakeChat())
+    monkeypatch.setattr(client, "_chat_model", lambda model, max_tokens, **_: FakeChat())
     text = (SAMPLE_LOGS_DIR / "db_pool_exhaustion.log").read_text(encoding="utf-8")
 
     FakeChat.calls = 0
@@ -87,7 +87,7 @@ def test_llm_failure_falls_back(monkeypatch):
             raise ConnectionError("provider down")
 
     monkeypatch.setenv("OPENROUTER_API_KEY", "test-key")
-    monkeypatch.setattr(client, "_chat_model", lambda model, max_tokens: Broken())
+    monkeypatch.setattr(client, "_chat_model", lambda model, max_tokens, **_: Broken())
     text = (SAMPLE_LOGS_DIR / "tls_cert_expiry.log").read_text(encoding="utf-8")
     _, state = run_until_approval(build_graph(), text, "tls.log")
     assert state["root_cause"]["category"] == "tls_certificate"
@@ -102,7 +102,7 @@ def test_failed_call_cost_is_still_reported(monkeypatch):
             return {"raw": raw, "parsed": None, "parsing_error": ValueError("bad")}
 
     monkeypatch.setenv("OPENROUTER_API_KEY", "test-key")
-    monkeypatch.setattr(client, "_chat_model", lambda model, max_tokens: AlwaysInvalid())
+    monkeypatch.setattr(client, "_chat_model", lambda model, max_tokens, **_: AlwaysInvalid())
     text = (SAMPLE_LOGS_DIR / "disk_full.log").read_text(encoding="utf-8")
     _, state = run_until_approval(build_graph(), text, "disk.log")
     rca = next(t for t in state["trace"] if t["agent"] == "Root Cause Agent")

@@ -25,6 +25,8 @@ _TS = r"(?P<ts>\d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2}:\d{2}(?:[.,]\d+)?(?:Z|[+-]\d{2}:
 _PLAIN_RE = re.compile(
     _TS + r"\s+\[?(?P<level>[A-Za-z]+)\]?\s+(?:\[(?P<service>[^\]]+)\]\s*)?(?:(?P<service2>[a-z][a-z0-9.]*-[a-z0-9.-]+):\s+)?(?P<msg>.*)$"
 )
+# "ERROR billing-api java.lang.OutOfMemoryError ..." - a bare hyphenated service name before the message
+_BARE_SERVICE_RE = re.compile(r"^(?P<svc>[a-z][a-z0-9]*(?:-[a-z0-9]+)+)\s+(?P<rest>\S.*)$")
 _KV_RE = re.compile(r'(\w+)=("(?:[^"\\]|\\.)*"|\S+)')
 _TS_ANY = re.compile(_TS)
 _GUESS_LEVEL = [
@@ -118,12 +120,15 @@ def parse_line(line_no: int, raw: str) -> LogEntry:
 
     m = _PLAIN_RE.match(stripped)
     if m and normalize_level(m.group("level")):
+        service, message = m.group("service") or m.group("service2"), m.group("msg").strip()
+        if not service and (bare := _BARE_SERVICE_RE.match(message)) and "=" not in bare.group("svc"):
+            service, message = bare.group("svc"), bare.group("rest")
         return LogEntry(
             line_no=line_no,
             timestamp=_normalize_ts(m.group("ts")),
             level=normalize_level(m.group("level")),  # type: ignore[arg-type]
-            service=(m.group("service") or m.group("service2") or "unknown").strip(),
-            message=m.group("msg").strip(),
+            service=(service or "unknown").strip(),
+            message=message,
             raw=raw,
         )
 

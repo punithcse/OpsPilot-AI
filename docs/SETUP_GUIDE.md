@@ -37,6 +37,9 @@ Open http://localhost:8501 and click **Analyze** on any sample incident card.
    ```
 4. Run the checker - you should see `OpenRouter key valid` and both models `available`.
 5. Restart Streamlit. The sidebar should show a green **LLM - OpenRouter** status.
+6. Optional, for a public deployment only: `OPSPILOT_AI_LIMIT_PER_HOUR` (for example `5`) and
+   `OPSPILOT_DAILY_BUDGET_USD` (for example `1.00`) cap how much of your key visitors can use.
+   Leave them empty locally. Visitors can also paste their own key under **Use your own OpenRouter key**.
 
 ---
 

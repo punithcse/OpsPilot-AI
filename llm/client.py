@@ -6,6 +6,8 @@ Features used by every agent:
   * response cache  - identical prompts are answered from SQLite (zero cost)
   * usage tracking  - tokens + estimated USD per call
   * safe fallback   - callers get None and use deterministic heuristics instead
+  * budget guard    - optional per-visitor limit and daily budget for the host's key
+  * own key         - a visitor can use their own OpenRouter key for their session
 LangSmith tracing is automatic when LANGSMITH_TRACING/LANGSMITH_API_KEY are set."""
 from __future__ import annotations
 
@@ -13,8 +15,11 @@ import hashlib
 import json
 import logging
 import re
+import secrets
+import threading
 import time
 from dataclasses import dataclass
+from datetime import date
 from typing import TypeVar
 
 from pydantic import BaseModel, ValidationError
@@ -44,13 +49,42 @@ class LLMResult:
     duration_s: float
 
 
-def _chat_model(model: str, max_tokens: int):
+# ---------------------------------------------------------------- visitor keys and budget
+# A visitor's own key lives only in this process's memory. The graph state carries just an
+# opaque reference ("key_ref"), so the key never reaches state, history, LangSmith or logs.
+_USER_KEYS: dict[str, str] = {}
+_HOST_SPEND: dict[str, float] = {}  # ISO date -> USD spent on the host's key
+_SPEND_LOCK = threading.Lock()
+
+
+def register_user_key(api_key: str) -> str:
+    ref = "key-" + secrets.token_hex(8)
+    _USER_KEYS[ref] = api_key.strip()
+    return ref
+
+
+def forget_user_key(ref: str | None) -> None:
+    _USER_KEYS.pop(ref or "", None)
+
+
+def host_spend_today() -> float:
+    with _SPEND_LOCK:
+        return _HOST_SPEND.get(date.today().isoformat(), 0.0)
+
+
+def _add_host_spend(cost: float) -> None:
+    with _SPEND_LOCK:
+        today = date.today().isoformat()
+        _HOST_SPEND[today] = _HOST_SPEND.get(today, 0.0) + cost
+
+
+def _chat_model(model: str, max_tokens: int, api_key: str | None = None):
     from langchain_openai import ChatOpenAI  # imported lazily: app works without it configured
 
     s = get_settings()
     return ChatOpenAI(
         model=model,
-        api_key=s.openrouter_api_key,
+        api_key=api_key or s.openrouter_api_key,
         base_url=s.openrouter_base_url,
         temperature=0,
         max_tokens=max_tokens,
@@ -96,7 +130,9 @@ def call_json(
     """Ask the model for JSON matching `schema`. Returns None when the LLM is not
     configured or fails, so the calling agent can fall back to heuristics."""
     s = get_settings()
-    if not s.llm_enabled:
+    overrides = overrides or {}
+    user_key = _USER_KEYS.get(overrides.get("key_ref") or "", "")
+    if not (user_key or s.llm_enabled):
         return None
 
     model = resolve_model(tier, overrides)
@@ -115,12 +151,21 @@ def call_json(
         except (ValidationError, json.JSONDecodeError, ValueError):
             pass  # stale/corrupt cache entry: fall through and call the model
 
+    # Budget guard (host key only; cached answers above are always free and allowed)
+    if not user_key:
+        if overrides.get("cache_only"):
+            LAST_ERRORS[agent] = "hourly AI limit reached for this visitor; rule-based analysis used"
+            return None
+        if s.daily_budget_usd and host_spend_today() >= s.daily_budget_usd:
+            LAST_ERRORS[agent] = "today's AI budget is used up; rule-based analysis used"
+            return None
+
     from langchain_core.messages import HumanMessage, SystemMessage
 
     messages = [SystemMessage(content=SYSTEM_GUARDRAIL), HumanMessage(content=prompt)]
     total_in = total_out = 0
     try:
-        structured = _chat_model(model, max_tokens).with_structured_output(
+        structured = _chat_model(model, max_tokens, api_key=user_key or None).with_structured_output(
             schema, method="function_calling", include_raw=True)
         for _attempt in range(2):
             out = structured.invoke(messages, config={"run_name": agent, "tags": ["opspilot", agent]})
@@ -132,8 +177,10 @@ def call_json(
                 error = "no tool call returned (answer may have been cut off by max_tokens)"
             if data is not None and error is None:
                 history.cache_put(cache_key, model, data.model_dump_json(), total_in, total_out)
-                return LLMResult(data, model, total_in, total_out, estimate_cost(model, total_in, total_out), False,
-                                 time.perf_counter() - started)
+                cost = estimate_cost(model, total_in, total_out)
+                if not user_key:
+                    _add_host_spend(cost)
+                return LLMResult(data, model, total_in, total_out, cost, False, time.perf_counter() - started)
             messages = messages + [HumanMessage(
                 content=f"Your previous answer was invalid ({str(error)[:300]}). Call the tool again with valid, complete arguments.")]
         raise ValueError(f"invalid structured output after retry: {str(error)[:200]}")
@@ -141,7 +188,10 @@ def call_json(
         log.warning("LLM call failed for %s (%s): %s", agent, model, exc)
         LAST_ERRORS[agent] = f"{type(exc).__name__}: {str(exc)[:200]}"
         if total_in or total_out:  # tokens were spent even though we fall back
-            FAILED_USAGE[agent] = (model, total_in, total_out, estimate_cost(model, total_in, total_out))
+            cost = estimate_cost(model, total_in, total_out)
+            FAILED_USAGE[agent] = (model, total_in, total_out, cost)
+            if not user_key:
+                _add_host_spend(cost)
     return None
 
 

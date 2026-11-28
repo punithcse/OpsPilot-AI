@@ -65,6 +65,8 @@ class Settings:
     jira_issue_type: str
     slack_webhook_url: str
     embed_model: str
+    ai_limit_per_hour: int        # fresh AI analyses per visitor per hour on the host key (0 = unlimited)
+    daily_budget_usd: float       # host-key AI spend allowed per day across all visitors (0 = unlimited)
 
     @property
     def llm_enabled(self) -> bool:
@@ -100,7 +102,17 @@ def get_settings() -> Settings:
         jira_issue_type=_env("JIRA_ISSUE_TYPE", "Task"),
         slack_webhook_url=_env("SLACK_WEBHOOK_URL"),
         embed_model=_env("OPSPILOT_EMBED_MODEL", "BAAI/bge-small-en-v1.5"),
+        ai_limit_per_hour=_number("OPSPILOT_AI_LIMIT_PER_HOUR", int),
+        daily_budget_usd=_number("OPSPILOT_DAILY_BUDGET_USD", float),
     )
+
+
+def _number(name: str, kind):
+    """Optional numeric setting; empty or invalid means 0 (no limit)."""
+    try:
+        return max(kind(_env(name, "0")), 0)
+    except ValueError:
+        return kind(0)
 
 
 def estimate_cost(model: str, input_tokens: int, output_tokens: int) -> float:

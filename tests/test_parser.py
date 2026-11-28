@@ -10,6 +10,16 @@ def test_plain_line():
     assert e.message == "Database connection timeout"
 
 
+def test_bare_service_name():
+    e = parse_line(1, "2026-11-29T04:01:10Z ERROR billing-api java.lang.OutOfMemoryError: Java heap space")
+    assert e.service == "billing-api"
+    assert e.message == "java.lang.OutOfMemoryError: Java heap space"
+    # a plain first word is not mistaken for a service, and bracketed services still win
+    assert parse_line(2, "2026-11-29T04:01:10Z ERROR Connection refused").service == "unknown"
+    b = parse_line(3, "2026-11-29T04:01:10Z ERROR [orders] re-try failed")
+    assert b.service == "orders" and b.message == "re-try failed"
+
+
 def test_json_line():
     e = parse_line(1, '{"timestamp":"2026-11-28T14:00:01.000Z","level":"warn","service":"kubelet","message":"OOMKilled"}')
     assert (e.level, e.service, e.message, e.timestamp) == ("WARN", "kubelet", "OOMKilled", "2026-11-28 14:00:01")

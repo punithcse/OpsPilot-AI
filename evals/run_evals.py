@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 import time
 from datetime import datetime
 
@@ -75,3 +76,5 @@ if __name__ == "__main__":
     print(f"\nMode: {res['mode']} | category accuracy {res['category_accuracy']:.0%} | "
           f"severity accuracy {res['severity_accuracy']:.0%} | evidence {res['evidence_rate']:.0%} | "
           f"cost ${res['total_cost_usd']:.4f}")
+    if "--strict" in sys.argv and (res["category_accuracy"] < 1 or res["severity_accuracy"] < 1):
+        sys.exit("Eval regression: not every scenario passed")  # used by CI

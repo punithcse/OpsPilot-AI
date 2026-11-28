@@ -1,9 +1,11 @@
 """OpsPilot AI - Streamlit dashboard.  Run:  streamlit run app.py"""
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import queue
+import re
 import threading
 import time
 from html import escape
@@ -29,6 +31,7 @@ from config import (  # noqa: E402
 from orchestration.graph import (  # noqa: E402
     build_graph, is_waiting_for_approval, prepare_input, resume, total_cost, total_tokens,
 )
+from llm import client as llm_client  # noqa: E402
 from rag import retriever  # noqa: E402
 from storage import history  # noqa: E402
 from ui import components as ui  # noqa: E402
@@ -91,15 +94,38 @@ def session() -> dict:
 
 
 # ------------------------------------------------------------------ sidebar
+def own_key_ref() -> str | None:
+    """Registers the visitor's own OpenRouter key (if any) for this session and returns its reference.
+    Only the reference travels with the analysis; the key itself stays in server memory."""
+    ss = st.session_state
+    key = (ss.get("own_key") or "").strip()
+    fingerprint = hashlib.sha256(key.encode()).hexdigest() if key else None
+    if fingerprint != ss.get("own_key_fp"):
+        llm_client.forget_user_key(ss.pop("own_key_ref", None))
+        ss["own_key_fp"] = fingerprint
+        if key.startswith("sk-or-"):
+            ss["own_key_ref"] = llm_client.register_user_key(key)
+    return ss.get("own_key_ref")
+
+
+def ai_runs_last_hour() -> int:
+    ss = session()
+    ss["ai_runs"] = [t for t in ss.setdefault("ai_runs", []) if time.time() - t < 3600]
+    return len(ss["ai_runs"])
+
+
 def sidebar():
     s = get_settings()
     rag = warm_knowledge_base()
+    key_ref = own_key_ref()
+    ai_on = s.llm_enabled or bool(key_ref)
     with st.sidebar:
         st.markdown('<p class="op-brand">🛰️ OpsPilot AI</p><p class="op-brand-sub">Multi-agent incident intelligence</p>',
                     unsafe_allow_html=True)
         on, off, warn = "#34D399", "#64748B", "#FBBF24"
+        llm_detail = "your key" if key_ref else "OpenRouter" if s.llm_enabled else "rule-based mode"
         st.markdown(ui.status_grid([
-            ("LLM", "OpenRouter" if s.llm_enabled else "rule-based mode", on if s.llm_enabled else warn),
+            ("LLM", llm_detail, on if ai_on else warn),
             ("RAG", "vector search" if "vector" in rag.lower() else "keyword", on if "vector" in rag.lower() else warn),
             ("Jira", "connected" if s.jira_enabled else "preview only", on if s.jira_enabled else off),
             ("Slack", "connected" if s.slack_enabled else "preview only", on if s.slack_enabled else off),
@@ -109,22 +135,59 @@ def sidebar():
 
         stats_slot = st.empty()  # filled at the end of the run, so it includes this run's cost
 
+        key_title = "Optional: use your own OpenRouter key" if s.llm_enabled else "Add an OpenRouter key to turn on AI"
+        with st.expander(key_title, icon=":material/key:", expanded=bool(st.session_state.get("own_key"))):
+            if s.llm_enabled:
+                st.caption("Not needed: AI is already included. Add a key only if you want unlimited analyses.")
+            st.text_input("OpenRouter API key", type="password", key="own_key", placeholder="sk-or-...",
+                          label_visibility="collapsed")
+            entered = (st.session_state.get("own_key") or "").strip()
+            if entered and not key_ref:
+                st.caption(":orange[That doesn't look like an OpenRouter key (it should start with sk-or-).]")
+            elif key_ref:
+                st.caption(":green[Using your key: unlimited AI analyses, billed to your OpenRouter account.]")
+            st.caption("Used only for this browser session. It's never saved, logged or shown again. "
+                       "Get a key at openrouter.ai.")
+
         with st.expander("Model routing", icon=":material/tune:"):
             fast_opts = list(dict.fromkeys([s.fast_model, *FAST_MODEL_CHOICES]))
             reason_opts = list(dict.fromkeys([s.reasoning_model, *REASONING_MODEL_CHOICES]))
-            fast = st.selectbox("Fast model: triage and checklist", fast_opts, disabled=not s.llm_enabled)
-            reasoning = st.selectbox("Reasoning model: root cause and fixes", reason_opts, disabled=not s.llm_enabled)
+            fast = st.selectbox("Fast model: triage and checklist", fast_opts, disabled=not ai_on)
+            reasoning = st.selectbox("Reasoning model: root cause and fixes", reason_opts, disabled=not ai_on)
             st.caption("Parsing, grouping, redaction and retrieval run without an LLM. "
                        "Identical prompts are answered from cache at $0.")
-        st.session_state["overrides"] = {"fast_model": fast, "reasoning_model": reasoning}
+        st.session_state["overrides"] = {"fast_model": fast, "reasoning_model": reasoning, "key_ref": key_ref}
     return stats_slot
+
+
+def ai_quota_html() -> str:
+    """Sidebar line telling a visitor how many fresh AI analyses they have left (only when a limit is set)."""
+    s = get_settings()
+    if st.session_state.get("own_key_ref") or not s.llm_enabled:
+        return ""
+    if s.daily_budget_usd and llm_client.host_spend_today() >= s.daily_budget_usd:
+        return ('<div class="op-quota warn">Today\'s AI budget is used up. Previously analysed logs still get their '
+                'cached AI answers; anything new uses rule-based analysis, or add your own key.</div>')
+    if not s.ai_limit_per_hour:
+        return '<div class="op-quota ok"><b>✓ AI included</b>: no sign-up or API key needed.</div>'
+    left = max(s.ai_limit_per_hour - ai_runs_last_hour(), 0)
+    if left == 0:
+        return (f'<div class="op-quota warn"><b>0 of {s.ai_limit_per_hour}</b> free AI analyses left this hour. '
+                'New logs now use rule-based analysis; add your own key below for unlimited.</div>')
+    return (f'<div class="op-quota ok"><b>✓ AI included</b>: no API key needed. <b>{left} of {s.ai_limit_per_hour}</b> '
+            'free AI analyses left this hour (repeat analyses are cached and free).</div>')
 
 
 # ------------------------------------------------------------------ live analysis
 def run_analysis(text: str, filename: str, slot) -> bool:
     """Runs the agent graph in a worker thread and animates the pipeline while it works."""
     graph = get_graph()
-    initial = prepare_input(text, filename, st.session_state.get("overrides"))
+    s = get_settings()
+    overrides = dict(st.session_state.get("overrides") or {})
+    on_host_key = not overrides.get("key_ref")
+    if on_host_key and s.ai_limit_per_hour and ai_runs_last_hour() >= s.ai_limit_per_hour:
+        overrides["cache_only"] = True  # cached AI answers still allowed, new AI calls are not
+    initial = prepare_input(text, filename, overrides)
     incident_id = initial["incident_id"]
     config = {"configurable": {"thread_id": incident_id}, "run_name": f"OpsPilot {incident_id}"}
     events: queue.Queue = queue.Queue()
@@ -184,6 +247,8 @@ def run_analysis(text: str, filename: str, slot) -> bool:
     ss["config"], ss["result"] = config, result
     ss["elapsed"][incident_id] = time.perf_counter() - started
     ss["costs"][incident_id] = total_cost(result)
+    if on_host_key and total_cost(result) > 0:  # a fresh (uncached) AI analysis on the host's key
+        ss.setdefault("ai_runs", []).append(time.time())
     history_changed()
     return True
 
@@ -479,6 +544,14 @@ def render_results(state: dict, waiting: bool, *, readonly: bool = False, prefix
     pipe_html = ui.pipeline_head(title, f"{took}{len(state.get('trace', []))} steps") + pipe.chips_html(running=False)
     (pipe_slot or st).markdown(pipe_html, unsafe_allow_html=True)
 
+    details = " ".join(t.get("detail", "") for t in state.get("trace", []))
+    if not readonly and ("hourly AI limit" in details or "AI budget is used up" in details):
+        st.info("This analysis used rule-based agents because the free AI allowance is used up. "
+                "Add your own OpenRouter key in the sidebar for unlimited AI analyses.", icon="🔑")
+    elif (not readonly and (state.get("overrides") or {}).get("key_ref")
+          and re.search(r"AuthenticationError|\b401\b|PermissionDenied|\b402\b", details)):
+        st.warning("OpenRouter rejected your key (or it has no credit), so this analysis used rule-based agents. "
+                   "Check the key under **Use your own OpenRouter key** in the sidebar.", icon="🔑")
     rca_mode = next((ui.mode_label(t.get("mode")) for t in state.get("trace", []) if t.get("agent") == "Root Cause Agent"), "-")
     st.markdown(ui.brief_html(state, elapsed, total_cost(state), rca_mode), unsafe_allow_html=True)
     if waiting and not readonly:
@@ -514,6 +587,9 @@ def landing() -> None:
   <div class="op-step"><span class="op-num">3</span><b>You approve</b><span>One click creates the Jira ticket and sends the Slack alert.</span></div>
 </div>""", unsafe_allow_html=True)
 
+    if get_settings().llm_enabled:
+        st.markdown('<div class="op-ready">✓ Ready to use: AI is included, so there\'s no sign-up or API key to add. '
+                    'Pick a sample below to start.</div>', unsafe_allow_html=True)
     source = st.segmented_control("Source", ["Sample incidents", "Upload a file", "Paste logs"], default="Sample incidents",
                                   key="source", label_visibility="collapsed")
     err = st.session_state.pop("input_error", None)
@@ -766,8 +842,8 @@ def main() -> None:
     st.navigation(list(PAGES.values()), position="top").run()
     ss = session()
     stats_slot.markdown(
-            f'<div class="op-session"><div><b>{len(ss["costs"])}</b>analysed this session</div>'
-        f'<div><b>${sum(ss["costs"].values()):.4f}</b>AI spend</div></div>', unsafe_allow_html=True)
+        f'<div class="op-session"><div><b>{len(ss["costs"])}</b>analysed this session</div>'
+        f'<div><b>${sum(ss["costs"].values()):.4f}</b>AI spend</div></div>' + ai_quota_html(), unsafe_allow_html=True)
 
 
 main()

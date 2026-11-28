@@ -107,6 +107,14 @@ CSS = """
 .st-key-samples [data-testid="stColumn"] { flex: 1 1 180px !important; min-width: 180px; max-width: 100%; width: auto !important; }
 [class*="st-key-wrap-"] [data-testid="stHorizontalBlock"] { flex-wrap: wrap; row-gap: 16px; }
 [class*="st-key-wrap-"] [data-testid="stColumn"] { flex: 1 1 440px !important; min-width: min(440px, 100%); width: auto !important; }
+.op-quota { font-size: .74rem; color: var(--op-muted); border: 1px solid var(--op-border); border-radius: 8px;
+  padding: 7px 9px; margin: -4px 0 .8rem; line-height: 1.4; }
+.op-quota b { color: var(--op-soft); }
+.op-quota.warn { border-color: rgba(251,191,36,.5); background: rgba(251,191,36,.08); }
+.op-ready { display: inline-block; font-size: .85rem; color: var(--op-ok); background: rgba(52,211,153,.08);
+  border: 1px solid rgba(52,211,153,.35); border-radius: 999px; padding: 4px 14px; margin: -.4rem 0 1rem; }
+.op-quota.ok { border-color: rgba(52,211,153,.4); background: rgba(52,211,153,.07); }
+.op-quota.ok b:first-child { color: var(--op-ok); }
 .op-card-t { font-weight: 650; font-size: .95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .op-card-s { color: var(--op-muted); font-size: .8rem; line-height: 1.35; min-height: 2.7em; margin: 3px 0 2px; }
 
