@@ -45,31 +45,33 @@ OpsPilot AI takes an uploaded log file and runs it through a **LangGraph** workf
 
 ### Workflow
 ```mermaid
-flowchart LR
-    U([Log upload]) --> G[🛡️ Security Guard<br/>redaction]
-    G --> L[1 · Log Intelligence<br/>parse · classify · triage]
-    L -->|incident| R[2 · Root Cause<br/>evidence + guardrail]
-    L -.->|healthy| F([Finalize<br/>history · cost])
-    R --> K[3 · Knowledge<br/>runbook RAG]
-    K --> M[4 · Remediation]
-    M --> C[5 · Cookbook]
-    C --> J[6 · Jira Agent]
-    C --> N[7 · Notification Agent]
-    J --> H{{✋ Human approval<br/>LangGraph interrupt}}
+flowchart TD
+    U([📄 Log upload]) --> G[🛡️ Security Guard: redact secrets]
+    G --> L[1 · Log Intelligence: parse, classify, triage]
+    L -->|incident| R[2 · Root Cause: evidence + guardrail]
+    L -.->|healthy log| F([Finalize: history + cost])
+    R --> K[3 · Knowledge: runbook RAG]
+    K --> M[4 · Remediation: prioritised fixes]
+    M --> C[5 · Cookbook: checklist]
+    C --> J[6 · Jira Agent: ticket draft]
+    C --> N[7 · Notification Agent: Slack draft]
+    J --> H{{✋ Human approval}}
     N --> H
-    H -->|approved| D[Dispatch<br/>Jira API · Slack webhook]
+    H -->|approved| D[Create Jira ticket + send Slack alert]
     H -.->|declined| F
     D --> F
 ```
 The Jira and Notification agents run **in parallel**. Nothing leaves the system until a person approves it.
 
-<table><tr>
-<td width="58%"><img src="docs/images/evidence.png" alt="Timeline with the deploy marker just before the first error"/></td>
-<td width="42%"><img src="docs/images/slack-alert.png" alt="Slack alert with severity, root cause, evidence and actions"/></td>
-</tr><tr>
-<td align="center"><sub>Timeline: the release (purple) lands just before the first error (red)</sub></td>
-<td align="center"><sub>The Slack alert, sent only after approval</sub></td>
-</tr></table>
+#### Evidence: every claim points at real log lines
+The release (purple marker) lands just before the first error (red marker). The cited lines are verified against the uploaded file.
+
+![Timeline with the deploy marker just before the first error, the cited evidence lines and the agent's reasoning](docs/images/evidence.png)
+
+#### The Slack alert, sent only after a person approves it
+<p align="center">
+  <img src="docs/images/slack-alert.png" width="460" alt="Slack alert with severity, root cause, key evidence and immediate actions"/>
+</p>
 
 ### Why multi-agent, not one big prompt?
 - **Each step gets the right tool.** Parsing, grouping, redaction and retrieval are deterministic code; only the judgement calls (triage, root cause, fixes, checklist) use an LLM. That makes it cheaper, faster and reproducible.

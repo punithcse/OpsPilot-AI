@@ -312,12 +312,15 @@ def timeline_chart(summary: dict) -> None:
     first_err = next((r["minute"] for r in rows if r.get("ERROR", 0) + r.get("CRITICAL", 0) > 0), None)
     if first_err:
         marks.append({"minute": first_err, "label": "first error", "color": "#F87171", "msg": "First ERROR/CRITICAL event"})
+    # marker lines sit on the left edge of their minute (between bars), and their labels extend left over the
+    # quieter pre-incident bars, so a red label is never drawn on top of a red error bar
+    edge = alt.X("minute:O", sort=sorted(minutes), bandPosition=0)
     for i, m in enumerate(marks):
         mdf = pd.DataFrame([m])
         layers.append(alt.Chart(mdf).mark_rule(strokeDash=[5, 3], strokeWidth=2, color=m["color"])
-                      .encode(x=x, tooltip=["label", "msg"]))
-        layers.append(alt.Chart(mdf).mark_text(align="left", dx=5, fontSize=11, fontWeight="bold", color=m["color"])
-                      .encode(x=x, y=alt.value(8 + 14 * i), text="label"))  # stagger so labels never overlap
+                      .encode(x=edge, tooltip=["label", "msg"]))
+        layers.append(alt.Chart(mdf).mark_text(align="right", dx=-5, fontSize=11, fontWeight="bold", color=m["color"])
+                      .encode(x=edge, y=alt.value(8 + 14 * i), text="label"))
     st.altair_chart(alt.layer(*layers).properties(height=230), width="stretch")
 
 
