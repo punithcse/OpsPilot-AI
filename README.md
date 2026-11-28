@@ -4,6 +4,7 @@
 ![Python 3.13](https://img.shields.io/badge/python-3.13-blue)
 ![LangGraph](https://img.shields.io/badge/orchestration-LangGraph-purple)
 ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 > From raw application logs to root cause, evidence-backed fixes, a runbook checklist, a Jira ticket and a Slack alert — produced by collaborating AI agents, with a human approving every external action.
 
@@ -223,3 +224,6 @@ OpsPilot-AI/
 
 ## Demo video
 Script and shot list: [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md)
+
+## License
+[MIT](LICENSE)
