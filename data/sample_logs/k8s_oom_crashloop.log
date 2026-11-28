@@ -1,0 +1,1166 @@
+{"timestamp": "2026-11-28T14:00:00.000Z", "level": "info", "service": "search-service", "message": "Query served in 26ms (hits=87)"}
+{"timestamp": "2026-11-28T14:00:00.350Z", "level": "info", "service": "search-service", "message": "Query served in 55ms (hits=829)"}
+{"timestamp": "2026-11-28T14:00:00.673Z", "level": "info", "service": "checkout-service", "message": "Order 3653f8dd validated"}
+{"timestamp": "2026-11-28T14:00:00.857Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session ffed9235"}
+{"timestamp": "2026-11-28T14:00:01.349Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-381 ok"}
+{"timestamp": "2026-11-28T14:00:01.793Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-923 ok"}
+{"timestamp": "2026-11-28T14:00:01.977Z", "level": "info", "service": "search-service", "message": "Query served in 19ms (hits=477)"}
+{"timestamp": "2026-11-28T14:00:02.306Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-906 ok"}
+{"timestamp": "2026-11-28T14:00:02.741Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 155ms"}
+{"timestamp": "2026-11-28T14:00:03.025Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 57ms"}
+{"timestamp": "2026-11-28T14:00:03.260Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 5c14bc4a"}
+{"timestamp": "2026-11-28T14:00:03.712Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 126ms"}
+{"timestamp": "2026-11-28T14:00:04.146Z", "level": "info", "service": "search-service", "message": "Query served in 105ms (hits=608)"}
+{"timestamp": "2026-11-28T14:00:04.493Z", "level": "info", "service": "checkout-service", "message": "Order 294365b2 validated"}
+{"timestamp": "2026-11-28T14:00:04.863Z", "level": "info", "service": "payment-service", "message": "Payment intent a7a83ee0 created"}
+{"timestamp": "2026-11-28T14:00:05.156Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-511 ok"}
+{"timestamp": "2026-11-28T14:00:05.578Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session a9643a29"}
+{"timestamp": "2026-11-28T14:00:05.976Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-744 ok"}
+{"timestamp": "2026-11-28T14:00:06.427Z", "level": "info", "service": "payment-service", "message": "Payment intent 7c9260dc created"}
+{"timestamp": "2026-11-28T14:00:06.706Z", "level": "info", "service": "checkout-service", "message": "Order e06f291b validated"}
+{"timestamp": "2026-11-28T14:00:07.187Z", "level": "info", "service": "checkout-service", "message": "Order 4f3f8777 validated"}
+{"timestamp": "2026-11-28T14:00:07.611Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 81e220df"}
+{"timestamp": "2026-11-28T14:00:08.092Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 4fd5079e"}
+{"timestamp": "2026-11-28T14:00:08.364Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-957 ok"}
+{"timestamp": "2026-11-28T14:00:08.849Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 99ms"}
+{"timestamp": "2026-11-28T14:00:09.112Z", "level": "info", "service": "payment-service", "message": "Payment intent 0f0ad2a8 created"}
+{"timestamp": "2026-11-28T14:00:09.612Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 81ms"}
+{"timestamp": "2026-11-28T14:00:09.832Z", "level": "info", "service": "search-service", "message": "Query served in 145ms (hits=875)"}
+{"timestamp": "2026-11-28T14:00:10.134Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 65ms"}
+{"timestamp": "2026-11-28T14:00:10.330Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-372 ok"}
+{"timestamp": "2026-11-28T14:00:10.680Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 75ms"}
+{"timestamp": "2026-11-28T14:00:10.888Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 29ms"}
+{"timestamp": "2026-11-28T14:00:11.064Z", "level": "info", "service": "checkout-service", "message": "Order 20b6a846 validated"}
+{"timestamp": "2026-11-28T14:00:11.310Z", "level": "info", "service": "payment-service", "message": "Payment intent 85e95186 created"}
+{"timestamp": "2026-11-28T14:00:11.476Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-814 ok"}
+{"timestamp": "2026-11-28T14:00:11.768Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 21ms"}
+{"timestamp": "2026-11-28T14:00:12.249Z", "level": "info", "service": "payment-service", "message": "Payment intent 49390aa5 created"}
+{"timestamp": "2026-11-28T14:00:12.665Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 90ms"}
+{"timestamp": "2026-11-28T14:00:13.140Z", "level": "info", "service": "payment-service", "message": "Payment intent e6eacb0f created"}
+{"timestamp": "2026-11-28T14:00:13.511Z", "level": "info", "service": "search-service", "message": "Query served in 171ms (hits=158)"}
+{"timestamp": "2026-11-28T14:00:13.919Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 35ms"}
+{"timestamp": "2026-11-28T14:00:14.246Z", "level": "info", "service": "search-service", "message": "Query served in 38ms (hits=459)"}
+{"timestamp": "2026-11-28T14:00:14.477Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session c7f38608"}
+{"timestamp": "2026-11-28T14:00:14.892Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 24d201e6"}
+{"timestamp": "2026-11-28T14:00:15.232Z", "level": "info", "service": "checkout-service", "message": "Order 9b27ec71 validated"}
+{"timestamp": "2026-11-28T14:00:15.612Z", "level": "info", "service": "payment-service", "message": "Payment intent b310b730 created"}
+{"timestamp": "2026-11-28T14:00:15.849Z", "level": "info", "service": "payment-service", "message": "Payment intent 40c270b0 created"}
+{"timestamp": "2026-11-28T14:00:16.082Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 55ms"}
+{"timestamp": "2026-11-28T14:00:16.573Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 142ms"}
+{"timestamp": "2026-11-28T14:00:16.755Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 71ms"}
+{"timestamp": "2026-11-28T14:00:16.958Z", "level": "info", "service": "checkout-service", "message": "Order 975b54a3 validated"}
+{"timestamp": "2026-11-28T14:00:17.443Z", "level": "info", "service": "search-service", "message": "Query served in 171ms (hits=369)"}
+{"timestamp": "2026-11-28T14:00:17.740Z", "level": "info", "service": "payment-service", "message": "Payment intent 475b5109 created"}
+{"timestamp": "2026-11-28T14:00:17.908Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 21ms"}
+{"timestamp": "2026-11-28T14:00:18.156Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 143ms"}
+{"timestamp": "2026-11-28T14:00:18.445Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 37ms"}
+{"timestamp": "2026-11-28T14:00:18.729Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 67ms"}
+{"timestamp": "2026-11-28T14:00:19.132Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-658 ok"}
+{"timestamp": "2026-11-28T14:00:19.492Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 65ms"}
+{"timestamp": "2026-11-28T14:00:19.880Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-596 ok"}
+{"timestamp": "2026-11-28T14:00:20.348Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 119ms"}
+{"timestamp": "2026-11-28T14:00:20.811Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 36ms"}
+{"timestamp": "2026-11-28T14:00:21.222Z", "level": "info", "service": "checkout-service", "message": "Order 84eaed1f validated"}
+{"timestamp": "2026-11-28T14:00:21.448Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 4a21f703"}
+{"timestamp": "2026-11-28T14:00:21.804Z", "level": "info", "service": "checkout-service", "message": "Order dfd5349d validated"}
+{"timestamp": "2026-11-28T14:00:22.181Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 38ms"}
+{"timestamp": "2026-11-28T14:00:22.355Z", "level": "info", "service": "search-service", "message": "Query served in 127ms (hits=421)"}
+{"timestamp": "2026-11-28T14:00:22.847Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-911 ok"}
+{"timestamp": "2026-11-28T14:00:23.314Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 015d3137"}
+{"timestamp": "2026-11-28T14:00:23.492Z", "level": "info", "service": "checkout-service", "message": "Order ef6de201 validated"}
+{"timestamp": "2026-11-28T14:00:23.697Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 137ms"}
+{"timestamp": "2026-11-28T14:00:24.155Z", "level": "info", "service": "checkout-service", "message": "Order b746d6e4 validated"}
+{"timestamp": "2026-11-28T14:00:24.392Z", "level": "info", "service": "search-service", "message": "Query served in 100ms (hits=909)"}
+{"timestamp": "2026-11-28T14:00:24.620Z", "level": "info", "service": "checkout-service", "message": "Order 1f7a35fc validated"}
+{"timestamp": "2026-11-28T14:00:25.101Z", "level": "info", "service": "search-service", "message": "Query served in 97ms (hits=401)"}
+{"timestamp": "2026-11-28T14:00:25.375Z", "level": "info", "service": "payment-service", "message": "Payment intent 0650b153 created"}
+{"timestamp": "2026-11-28T14:00:25.781Z", "level": "info", "service": "search-service", "message": "Query served in 23ms (hits=723)"}
+{"timestamp": "2026-11-28T14:00:26.201Z", "level": "info", "service": "checkout-service", "message": "Order f5a8513f validated"}
+{"timestamp": "2026-11-28T14:00:26.439Z", "level": "info", "service": "search-service", "message": "Query served in 107ms (hits=496)"}
+{"timestamp": "2026-11-28T14:00:26.874Z", "level": "info", "service": "search-service", "message": "Query served in 134ms (hits=978)"}
+{"timestamp": "2026-11-28T14:00:27.254Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-238 ok"}
+{"timestamp": "2026-11-28T14:00:27.500Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-562 ok"}
+{"timestamp": "2026-11-28T14:00:27.884Z", "level": "info", "service": "payment-service", "message": "Payment intent 95fd948c created"}
+{"timestamp": "2026-11-28T14:00:28.344Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 30ms"}
+{"timestamp": "2026-11-28T14:00:28.789Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 118ms"}
+{"timestamp": "2026-11-28T14:00:28.999Z", "level": "info", "service": "payment-service", "message": "Payment intent 099e4e73 created"}
+{"timestamp": "2026-11-28T14:00:29.316Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-687 ok"}
+{"timestamp": "2026-11-28T14:00:29.650Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-294 ok"}
+{"timestamp": "2026-11-28T14:00:29.873Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 150ms"}
+{"timestamp": "2026-11-28T14:00:30.255Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 96ms"}
+{"timestamp": "2026-11-28T14:00:30.684Z", "level": "info", "service": "checkout-service", "message": "Order e517f271 validated"}
+{"timestamp": "2026-11-28T14:00:31.086Z", "level": "info", "service": "payment-service", "message": "Payment intent 6777406b created"}
+{"timestamp": "2026-11-28T14:00:31.435Z", "level": "info", "service": "search-service", "message": "Query served in 158ms (hits=149)"}
+{"timestamp": "2026-11-28T14:00:31.839Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-610 ok"}
+{"timestamp": "2026-11-28T14:00:32.201Z", "level": "info", "service": "payment-service", "message": "Payment intent 64923e42 created"}
+{"timestamp": "2026-11-28T14:00:32.394Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-260 ok"}
+{"timestamp": "2026-11-28T14:00:32.771Z", "level": "info", "service": "payment-service", "message": "Payment intent 78f5b4d4 created"}
+{"timestamp": "2026-11-28T14:00:33.217Z", "level": "info", "service": "checkout-service", "message": "Order 14d78322 validated"}
+{"timestamp": "2026-11-28T14:00:33.498Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 30189f0d"}
+{"timestamp": "2026-11-28T14:00:33.859Z", "level": "info", "service": "payment-service", "message": "Payment intent 501c7091 created"}
+{"timestamp": "2026-11-28T14:00:34.293Z", "level": "info", "service": "payment-service", "message": "Payment intent a66bf90e created"}
+{"timestamp": "2026-11-28T14:00:34.507Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 115ms"}
+{"timestamp": "2026-11-28T14:00:34.964Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session e7c34015"}
+{"timestamp": "2026-11-28T14:00:35.181Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-821 ok"}
+{"timestamp": "2026-11-28T14:00:35.449Z", "level": "info", "service": "checkout-service", "message": "Order 94897966 validated"}
+{"timestamp": "2026-11-28T14:00:35.865Z", "level": "info", "service": "search-service", "message": "Query served in 168ms (hits=9)"}
+{"timestamp": "2026-11-28T14:00:36.344Z", "level": "info", "service": "payment-service", "message": "Payment intent 7b680979 created"}
+{"timestamp": "2026-11-28T14:00:36.772Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 77930179"}
+{"timestamp": "2026-11-28T14:00:37.042Z", "level": "info", "service": "search-service", "message": "Query served in 30ms (hits=4)"}
+{"timestamp": "2026-11-28T14:00:37.456Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 10c0fbaa"}
+{"timestamp": "2026-11-28T14:00:37.924Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-274 ok"}
+{"timestamp": "2026-11-28T14:00:38.347Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-82 ok"}
+{"timestamp": "2026-11-28T14:00:38.827Z", "level": "info", "service": "search-service", "message": "Query served in 100ms (hits=778)"}
+{"timestamp": "2026-11-28T14:00:39.200Z", "level": "info", "service": "checkout-service", "message": "Order c99481d4 validated"}
+{"timestamp": "2026-11-28T14:00:39.435Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 53ms"}
+{"timestamp": "2026-11-28T14:00:39.838Z", "level": "info", "service": "payment-service", "message": "Payment intent 27e5a977 created"}
+{"timestamp": "2026-11-28T14:00:40.148Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session f787a919"}
+{"timestamp": "2026-11-28T14:00:40.501Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 149ms"}
+{"timestamp": "2026-11-28T14:00:40.955Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-693 ok"}
+{"timestamp": "2026-11-28T14:00:41.278Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-496 ok"}
+{"timestamp": "2026-11-28T14:00:41.719Z", "level": "info", "service": "payment-service", "message": "Payment intent 13a3878d created"}
+{"timestamp": "2026-11-28T14:00:42.045Z", "level": "info", "service": "checkout-service", "message": "Order a5747574 validated"}
+{"timestamp": "2026-11-28T14:00:42.370Z", "level": "info", "service": "payment-service", "message": "Payment intent 649974f0 created"}
+{"timestamp": "2026-11-28T14:00:42.583Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 35eab335"}
+{"timestamp": "2026-11-28T14:00:43.054Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session cc40df61"}
+{"timestamp": "2026-11-28T14:00:43.541Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 90ms"}
+{"timestamp": "2026-11-28T14:00:43.941Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 85cb3c08"}
+{"timestamp": "2026-11-28T14:00:44.138Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 40ms"}
+{"timestamp": "2026-11-28T14:00:44.498Z", "level": "info", "service": "search-service", "message": "Query served in 105ms (hits=327)"}
+{"timestamp": "2026-11-28T14:00:44.846Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 97ms"}
+{"timestamp": "2026-11-28T14:00:45.097Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-299 ok"}
+{"timestamp": "2026-11-28T14:00:45.499Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 125ms"}
+{"timestamp": "2026-11-28T14:00:45.775Z", "level": "info", "service": "checkout-service", "message": "Order 28b33add validated"}
+{"timestamp": "2026-11-28T14:00:46.062Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-695 ok"}
+{"timestamp": "2026-11-28T14:00:46.419Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 103ms"}
+{"timestamp": "2026-11-28T14:00:46.654Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 80ms"}
+{"timestamp": "2026-11-28T14:00:47.144Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-844 ok"}
+{"timestamp": "2026-11-28T14:00:47.485Z", "level": "info", "service": "checkout-service", "message": "Order 80aaced9 validated"}
+{"timestamp": "2026-11-28T14:00:47.815Z", "level": "info", "service": "payment-service", "message": "Payment intent c041ff66 created"}
+{"timestamp": "2026-11-28T14:00:48.304Z", "level": "info", "service": "search-service", "message": "Query served in 86ms (hits=638)"}
+{"timestamp": "2026-11-28T14:00:48.796Z", "level": "info", "service": "payment-service", "message": "Payment intent 5e102c20 created"}
+{"timestamp": "2026-11-28T14:00:49.164Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-981 ok"}
+{"timestamp": "2026-11-28T14:00:49.511Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-916 ok"}
+{"timestamp": "2026-11-28T14:00:49.772Z", "level": "info", "service": "checkout-service", "message": "Order 2086b972 validated"}
+{"timestamp": "2026-11-28T14:00:49.952Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 101ms"}
+{"timestamp": "2026-11-28T14:00:50.157Z", "level": "info", "service": "payment-service", "message": "Payment intent 6fb9bd2c created"}
+{"timestamp": "2026-11-28T14:00:50.600Z", "level": "info", "service": "checkout-service", "message": "Order d337d795 validated"}
+{"timestamp": "2026-11-28T14:00:51.070Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-481 ok"}
+{"timestamp": "2026-11-28T14:00:51.562Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 104ms"}
+{"timestamp": "2026-11-28T14:00:51.983Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 48ms"}
+{"timestamp": "2026-11-28T14:00:52.318Z", "level": "info", "service": "checkout-service", "message": "Order 6b9f2c93 validated"}
+{"timestamp": "2026-11-28T14:00:52.612Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 99ms"}
+{"timestamp": "2026-11-28T14:00:52.900Z", "level": "info", "service": "payment-service", "message": "Payment intent 0bfe8410 created"}
+{"timestamp": "2026-11-28T14:00:53.256Z", "level": "info", "service": "payment-service", "message": "Payment intent 0fcace83 created"}
+{"timestamp": "2026-11-28T14:00:53.495Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 28ms"}
+{"timestamp": "2026-11-28T14:00:53.800Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 94ms"}
+{"timestamp": "2026-11-28T14:00:54.025Z", "level": "info", "service": "checkout-service", "message": "Order c4a75a9a validated"}
+{"timestamp": "2026-11-28T14:00:54.503Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-56 ok"}
+{"timestamp": "2026-11-28T14:00:54.869Z", "level": "info", "service": "search-service", "message": "Query served in 133ms (hits=635)"}
+{"timestamp": "2026-11-28T14:00:55.197Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 98f81f80"}
+{"timestamp": "2026-11-28T14:00:55.664Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session aa284f7d"}
+{"timestamp": "2026-11-28T14:00:56.035Z", "level": "info", "service": "search-service", "message": "Query served in 128ms (hits=422)"}
+{"timestamp": "2026-11-28T14:00:56.398Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 0bd0f7fd"}
+{"timestamp": "2026-11-28T14:00:56.619Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-122 ok"}
+{"timestamp": "2026-11-28T14:00:57.041Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 31ms"}
+{"timestamp": "2026-11-28T14:00:57.441Z", "level": "info", "service": "search-service", "message": "Query served in 14ms (hits=109)"}
+{"timestamp": "2026-11-28T14:00:57.786Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 56ms"}
+{"timestamp": "2026-11-28T14:00:58.170Z", "level": "info", "service": "payment-service", "message": "Payment intent 5604d4ce created"}
+{"timestamp": "2026-11-28T14:00:58.668Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-921 ok"}
+{"timestamp": "2026-11-28T14:00:59.077Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 28ms"}
+{"timestamp": "2026-11-28T14:00:59.529Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 47ms"}
+{"timestamp": "2026-11-28T14:00:59.972Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 24ms"}
+{"timestamp": "2026-11-28T14:01:00.141Z", "level": "info", "service": "search-service", "message": "Query served in 145ms (hits=699)"}
+{"timestamp": "2026-11-28T14:01:00.577Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 47ms"}
+{"timestamp": "2026-11-28T14:01:00.743Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 150ms"}
+{"timestamp": "2026-11-28T14:01:00.964Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-55 ok"}
+{"timestamp": "2026-11-28T14:01:01.445Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 172ms"}
+{"timestamp": "2026-11-28T14:01:01.929Z", "level": "info", "service": "payment-service", "message": "Payment intent e778a83f created"}
+{"timestamp": "2026-11-28T14:01:02.363Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 82cf0482"}
+{"timestamp": "2026-11-28T14:01:02.606Z", "level": "info", "service": "payment-service", "message": "Payment intent 2c689230 created"}
+{"timestamp": "2026-11-28T14:01:02.875Z", "level": "info", "service": "checkout-service", "message": "Order 6e4d0f12 validated"}
+{"timestamp": "2026-11-28T14:01:03.259Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 113ms"}
+{"timestamp": "2026-11-28T14:01:03.578Z", "level": "info", "service": "search-service", "message": "Query served in 37ms (hits=103)"}
+{"timestamp": "2026-11-28T14:01:03.986Z", "level": "info", "service": "checkout-service", "message": "Order 870283a9 validated"}
+{"timestamp": "2026-11-28T14:01:04.402Z", "level": "info", "service": "checkout-service", "message": "Order 6bb13f3b validated"}
+{"timestamp": "2026-11-28T14:01:04.638Z", "level": "info", "service": "payment-service", "message": "Payment intent a881bbac created"}
+{"timestamp": "2026-11-28T14:01:04.819Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session c073ae94"}
+{"timestamp": "2026-11-28T14:01:05.093Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 112ms"}
+{"timestamp": "2026-11-28T14:01:05.589Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 172ms"}
+{"timestamp": "2026-11-28T14:01:05.889Z", "level": "info", "service": "payment-service", "message": "Payment intent 8a2872b7 created"}
+{"timestamp": "2026-11-28T14:01:06.169Z", "level": "info", "service": "search-service", "message": "Query served in 48ms (hits=321)"}
+{"timestamp": "2026-11-28T14:01:06.354Z", "level": "info", "service": "payment-service", "message": "Payment intent ff44bab9 created"}
+{"timestamp": "2026-11-28T14:01:06.591Z", "level": "info", "service": "payment-service", "message": "Payment intent eabea608 created"}
+{"timestamp": "2026-11-28T14:01:06.804Z", "level": "info", "service": "payment-service", "message": "Payment intent a12c085b created"}
+{"timestamp": "2026-11-28T14:01:07.076Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 95ms"}
+{"timestamp": "2026-11-28T14:01:07.383Z", "level": "info", "service": "search-service", "message": "Query served in 144ms (hits=70)"}
+{"timestamp": "2026-11-28T14:01:07.760Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-305 ok"}
+{"timestamp": "2026-11-28T14:01:07.988Z", "level": "info", "service": "payment-service", "message": "Payment intent f1bc6a0e created"}
+{"timestamp": "2026-11-28T14:01:08.162Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 119ms"}
+{"timestamp": "2026-11-28T14:01:08.603Z", "level": "info", "service": "payment-service", "message": "Payment intent 97f1c632 created"}
+{"timestamp": "2026-11-28T14:01:08.871Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-175 ok"}
+{"timestamp": "2026-11-28T14:01:09.266Z", "level": "info", "service": "search-service", "message": "Query served in 128ms (hits=355)"}
+{"timestamp": "2026-11-28T14:01:09.628Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-630 ok"}
+{"timestamp": "2026-11-28T14:01:09.891Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 71e7b0c6"}
+{"timestamp": "2026-11-28T14:01:10.297Z", "level": "info", "service": "search-service", "message": "Query served in 158ms (hits=317)"}
+{"timestamp": "2026-11-28T14:01:10.499Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 106ms"}
+{"timestamp": "2026-11-28T14:01:10.906Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 169ms"}
+{"timestamp": "2026-11-28T14:01:11.367Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 90ms"}
+{"timestamp": "2026-11-28T14:01:11.807Z", "level": "info", "service": "search-service", "message": "Query served in 88ms (hits=13)"}
+{"timestamp": "2026-11-28T14:01:11.987Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 92ms"}
+{"timestamp": "2026-11-28T14:01:12.426Z", "level": "info", "service": "checkout-service", "message": "Order d29883fc validated"}
+{"timestamp": "2026-11-28T14:01:12.628Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-729 ok"}
+{"timestamp": "2026-11-28T14:01:12.803Z", "level": "info", "service": "checkout-service", "message": "Order 9300eb37 validated"}
+{"timestamp": "2026-11-28T14:01:13.077Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 53ms"}
+{"timestamp": "2026-11-28T14:01:13.435Z", "level": "info", "service": "payment-service", "message": "Payment intent a217014f created"}
+{"timestamp": "2026-11-28T14:01:13.829Z", "level": "info", "service": "checkout-service", "message": "Order 150f167b validated"}
+{"timestamp": "2026-11-28T14:01:14.240Z", "level": "info", "service": "search-service", "message": "Query served in 72ms (hits=579)"}
+{"timestamp": "2026-11-28T14:01:14.559Z", "level": "info", "service": "search-service", "message": "Query served in 70ms (hits=634)"}
+{"timestamp": "2026-11-28T14:01:14.896Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session b3c5268d"}
+{"timestamp": "2026-11-28T14:01:15.330Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-219 ok"}
+{"timestamp": "2026-11-28T14:01:15.783Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 78ms"}
+{"timestamp": "2026-11-28T14:01:16.019Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session d3119fee"}
+{"timestamp": "2026-11-28T14:01:16.246Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-487 ok"}
+{"timestamp": "2026-11-28T14:01:16.606Z", "level": "info", "service": "checkout-service", "message": "Order 3d988ce4 validated"}
+{"timestamp": "2026-11-28T14:01:16.800Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session d142481d"}
+{"timestamp": "2026-11-28T14:01:17.012Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session acad6e51"}
+{"timestamp": "2026-11-28T14:01:17.205Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-237 ok"}
+{"timestamp": "2026-11-28T14:01:17.634Z", "level": "info", "service": "checkout-service", "message": "Order 5d4ce1fb validated"}
+{"timestamp": "2026-11-28T14:01:17.984Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 94b4a52f"}
+{"timestamp": "2026-11-28T14:01:18.385Z", "level": "info", "service": "payment-service", "message": "Payment intent 4797dc72 created"}
+{"timestamp": "2026-11-28T14:01:18.566Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-665 ok"}
+{"timestamp": "2026-11-28T14:01:18.804Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 94ms"}
+{"timestamp": "2026-11-28T14:01:18.994Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session a5780fe8"}
+{"timestamp": "2026-11-28T14:01:19.212Z", "level": "info", "service": "payment-service", "message": "Payment intent 8a76ba4a created"}
+{"timestamp": "2026-11-28T14:01:19.447Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-318 ok"}
+{"timestamp": "2026-11-28T14:01:19.874Z", "level": "info", "service": "payment-service", "message": "Payment intent 7924e06f created"}
+{"timestamp": "2026-11-28T14:01:20.324Z", "level": "info", "service": "checkout-service", "message": "Order afb36e73 validated"}
+{"timestamp": "2026-11-28T14:01:20.539Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 1b6734b2"}
+{"timestamp": "2026-11-28T14:01:20.883Z", "level": "info", "service": "checkout-service", "message": "Order 4689d4ac validated"}
+{"timestamp": "2026-11-28T14:01:21.293Z", "level": "info", "service": "checkout-service", "message": "Order 99a7746f validated"}
+{"timestamp": "2026-11-28T14:01:21.535Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 23ms"}
+{"timestamp": "2026-11-28T14:01:22.025Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 101ms"}
+{"timestamp": "2026-11-28T14:01:22.464Z", "level": "info", "service": "payment-service", "message": "Payment intent dcb649f4 created"}
+{"timestamp": "2026-11-28T14:01:22.669Z", "level": "info", "service": "payment-service", "message": "Payment intent 81b1ea7a created"}
+{"timestamp": "2026-11-28T14:01:23.057Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-810 ok"}
+{"timestamp": "2026-11-28T14:01:23.316Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 169ms"}
+{"timestamp": "2026-11-28T14:01:23.785Z", "level": "info", "service": "search-service", "message": "Query served in 102ms (hits=186)"}
+{"timestamp": "2026-11-28T14:01:24.101Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 22ms"}
+{"timestamp": "2026-11-28T14:01:24.556Z", "level": "info", "service": "search-service", "message": "Query served in 68ms (hits=65)"}
+{"timestamp": "2026-11-28T14:01:24.906Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 164ms"}
+{"timestamp": "2026-11-28T14:01:25.196Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 152ms"}
+{"timestamp": "2026-11-28T14:01:25.365Z", "level": "info", "service": "payment-service", "message": "Payment intent 147a7953 created"}
+{"timestamp": "2026-11-28T14:01:25.674Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 38a3e68b"}
+{"timestamp": "2026-11-28T14:01:26.109Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session ebc4e101"}
+{"timestamp": "2026-11-28T14:01:26.493Z", "level": "info", "service": "search-service", "message": "Query served in 44ms (hits=438)"}
+{"timestamp": "2026-11-28T14:01:26.725Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-998 ok"}
+{"timestamp": "2026-11-28T14:01:27.183Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 144ms"}
+{"timestamp": "2026-11-28T14:01:27.572Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 72288559"}
+{"timestamp": "2026-11-28T14:01:27.991Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session da4b25cd"}
+{"timestamp": "2026-11-28T14:01:28.231Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 76ms"}
+{"timestamp": "2026-11-28T14:01:28.474Z", "level": "info", "service": "payment-service", "message": "Payment intent 91dcc3a2 created"}
+{"timestamp": "2026-11-28T14:01:28.768Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-193 ok"}
+{"timestamp": "2026-11-28T14:01:29.150Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-225 ok"}
+{"timestamp": "2026-11-28T14:01:29.496Z", "level": "info", "service": "search-service", "message": "Query served in 173ms (hits=33)"}
+{"timestamp": "2026-11-28T14:01:29.864Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 6d30d599"}
+{"timestamp": "2026-11-28T14:01:30.042Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 91a4b4dc"}
+{"timestamp": "2026-11-28T14:01:30.346Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 131ms"}
+{"timestamp": "2026-11-28T14:01:30.698Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 76338d65"}
+{"timestamp": "2026-11-28T14:01:30.990Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 28d6a64d"}
+{"timestamp": "2026-11-28T14:01:31.303Z", "level": "info", "service": "search-service", "message": "Query served in 104ms (hits=113)"}
+{"timestamp": "2026-11-28T14:01:31.727Z", "level": "info", "service": "payment-service", "message": "Payment intent bf3c9ed1 created"}
+{"timestamp": "2026-11-28T14:01:32.227Z", "level": "info", "service": "payment-service", "message": "Payment intent 1dfec06b created"}
+{"timestamp": "2026-11-28T14:01:32.699Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-466 ok"}
+{"timestamp": "2026-11-28T14:01:32.911Z", "level": "info", "service": "payment-service", "message": "Payment intent 73da16b2 created"}
+{"timestamp": "2026-11-28T14:01:33.262Z", "level": "info", "service": "search-service", "message": "Query served in 154ms (hits=170)"}
+{"timestamp": "2026-11-28T14:01:33.503Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 178ms"}
+{"timestamp": "2026-11-28T14:01:33.899Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-271 ok"}
+{"timestamp": "2026-11-28T14:01:34.225Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 4c97c44c"}
+{"timestamp": "2026-11-28T14:01:34.526Z", "level": "info", "service": "payment-service", "message": "Payment intent aadb7166 created"}
+{"timestamp": "2026-11-28T14:01:34.897Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 34c04c31"}
+{"timestamp": "2026-11-28T14:01:35.114Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 14ms"}
+{"timestamp": "2026-11-28T14:01:35.465Z", "level": "info", "service": "checkout-service", "message": "Order 511b7a32 validated"}
+{"timestamp": "2026-11-28T14:01:35.838Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 95ms"}
+{"timestamp": "2026-11-28T14:01:36.273Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 66ffe372"}
+{"timestamp": "2026-11-28T14:01:36.559Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-19 ok"}
+{"timestamp": "2026-11-28T14:01:36.901Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 89ms"}
+{"timestamp": "2026-11-28T14:01:37.093Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 96ms"}
+{"timestamp": "2026-11-28T14:01:37.592Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session e00688bf"}
+{"timestamp": "2026-11-28T14:01:38.085Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 39135793"}
+{"timestamp": "2026-11-28T14:01:38.564Z", "level": "info", "service": "checkout-service", "message": "Order 557f9287 validated"}
+{"timestamp": "2026-11-28T14:01:38.930Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session b9e8625d"}
+{"timestamp": "2026-11-28T14:01:39.334Z", "level": "info", "service": "search-service", "message": "Query served in 83ms (hits=516)"}
+{"timestamp": "2026-11-28T14:01:39.609Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 3de2c0a7"}
+{"timestamp": "2026-11-28T14:01:39.965Z", "level": "info", "service": "search-service", "message": "Query served in 58ms (hits=248)"}
+{"timestamp": "2026-11-28T14:01:40.407Z", "level": "info", "service": "search-service", "message": "Query served in 178ms (hits=640)"}
+{"timestamp": "2026-11-28T14:01:40.688Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 162ms"}
+{"timestamp": "2026-11-28T14:01:41.057Z", "level": "info", "service": "search-service", "message": "Query served in 80ms (hits=209)"}
+{"timestamp": "2026-11-28T14:01:41.484Z", "level": "info", "service": "search-service", "message": "Query served in 53ms (hits=416)"}
+{"timestamp": "2026-11-28T14:01:41.892Z", "level": "info", "service": "payment-service", "message": "Payment intent a63df277 created"}
+{"timestamp": "2026-11-28T14:01:42.159Z", "level": "info", "service": "payment-service", "message": "Payment intent ecc9bafa created"}
+{"timestamp": "2026-11-28T14:01:42.573Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session ca7f0032"}
+{"timestamp": "2026-11-28T14:01:42.807Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 67ms"}
+{"timestamp": "2026-11-28T14:01:43.015Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-759 ok"}
+{"timestamp": "2026-11-28T14:01:43.275Z", "level": "info", "service": "checkout-service", "message": "Order 9de96659 validated"}
+{"timestamp": "2026-11-28T14:01:43.452Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 104ms"}
+{"timestamp": "2026-11-28T14:01:43.774Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 158ms"}
+{"timestamp": "2026-11-28T14:01:44.134Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 31ms"}
+{"timestamp": "2026-11-28T14:01:44.390Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 128ms"}
+{"timestamp": "2026-11-28T14:01:44.884Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 80ms"}
+{"timestamp": "2026-11-28T14:01:45.297Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session e96e6c26"}
+{"timestamp": "2026-11-28T14:01:45.732Z", "level": "info", "service": "payment-service", "message": "Payment intent 4956f026 created"}
+{"timestamp": "2026-11-28T14:01:45.911Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 355994ca"}
+{"timestamp": "2026-11-28T14:01:46.290Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 59ms"}
+{"timestamp": "2026-11-28T14:01:46.693Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 22ms"}
+{"timestamp": "2026-11-28T14:01:47.094Z", "level": "info", "service": "search-service", "message": "Query served in 27ms (hits=234)"}
+{"timestamp": "2026-11-28T14:01:47.576Z", "level": "info", "service": "checkout-service", "message": "Order 4e827e42 validated"}
+{"timestamp": "2026-11-28T14:01:48.072Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 60ms"}
+{"timestamp": "2026-11-28T14:01:48.351Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 94ms"}
+{"timestamp": "2026-11-28T14:01:48.570Z", "level": "info", "service": "checkout-service", "message": "Order 812edc00 validated"}
+{"timestamp": "2026-11-28T14:01:49.050Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 101ms"}
+{"timestamp": "2026-11-28T14:01:49.432Z", "level": "info", "service": "payment-service", "message": "Payment intent 4f6baf2a created"}
+{"timestamp": "2026-11-28T14:01:49.608Z", "level": "info", "service": "search-service", "message": "Query served in 16ms (hits=655)"}
+{"timestamp": "2026-11-28T14:01:49.850Z", "level": "info", "service": "payment-service", "message": "Payment intent dc70e0e3 created"}
+{"timestamp": "2026-11-28T14:01:50.040Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 138ms"}
+{"timestamp": "2026-11-28T14:01:50.389Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-66 ok"}
+{"timestamp": "2026-11-28T14:01:50.875Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 41ms"}
+{"timestamp": "2026-11-28T14:01:51.087Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 102ms"}
+{"timestamp": "2026-11-28T14:01:51.332Z", "level": "info", "service": "checkout-service", "message": "Order adaa6a07 validated"}
+{"timestamp": "2026-11-28T14:01:51.772Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 34ms"}
+{"timestamp": "2026-11-28T14:01:52.055Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session ce178561"}
+{"timestamp": "2026-11-28T14:01:52.267Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 123ms"}
+{"timestamp": "2026-11-28T14:01:52.765Z", "level": "info", "service": "payment-service", "message": "Payment intent d5659b21 created"}
+{"timestamp": "2026-11-28T14:01:53.102Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-574 ok"}
+{"timestamp": "2026-11-28T14:01:53.444Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 146ms"}
+{"timestamp": "2026-11-28T14:01:53.631Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 108ms"}
+{"timestamp": "2026-11-28T14:01:53.911Z", "level": "info", "service": "payment-service", "message": "Payment intent 9d89913c created"}
+{"timestamp": "2026-11-28T14:01:54.140Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 143ms"}
+{"timestamp": "2026-11-28T14:01:54.622Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 62ms"}
+{"timestamp": "2026-11-28T14:01:54.825Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 211ac318"}
+{"timestamp": "2026-11-28T14:01:55.112Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 128ms"}
+{"timestamp": "2026-11-28T14:01:55.511Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 92ms"}
+{"timestamp": "2026-11-28T14:01:55.853Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 112ms"}
+{"timestamp": "2026-11-28T14:01:56.078Z", "level": "info", "service": "payment-service", "message": "Payment intent 5a6b57de created"}
+{"timestamp": "2026-11-28T14:01:56.367Z", "level": "info", "service": "checkout-service", "message": "Order 3a068458 validated"}
+{"timestamp": "2026-11-28T14:01:56.604Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 45ms"}
+{"timestamp": "2026-11-28T14:01:56.857Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-107 ok"}
+{"timestamp": "2026-11-28T14:01:57.353Z", "level": "info", "service": "checkout-service", "message": "Order 76a9abc7 validated"}
+{"timestamp": "2026-11-28T14:01:57.575Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-99 ok"}
+{"timestamp": "2026-11-28T14:01:57.757Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 123ms"}
+{"timestamp": "2026-11-28T14:01:58.117Z", "level": "info", "service": "search-service", "message": "Query served in 92ms (hits=159)"}
+{"timestamp": "2026-11-28T14:01:58.372Z", "level": "info", "service": "checkout-service", "message": "Order cf50d3d8 validated"}
+{"timestamp": "2026-11-28T14:01:58.829Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 144ms"}
+{"timestamp": "2026-11-28T14:01:59.153Z", "level": "info", "service": "checkout-service", "message": "Order 6a94b339 validated"}
+{"timestamp": "2026-11-28T14:01:59.566Z", "level": "info", "service": "search-service", "message": "Query served in 110ms (hits=302)"}
+{"timestamp": "2026-11-28T14:01:59.933Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 179ms"}
+{"timestamp": "2026-11-28T14:02:00.249Z", "level": "info", "service": "search-service", "message": "Query served in 159ms (hits=540)"}
+{"timestamp": "2026-11-28T14:02:00.632Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 8a0ae785"}
+{"timestamp": "2026-11-28T14:02:01.086Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 77ms"}
+{"timestamp": "2026-11-28T14:02:01.550Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-859 ok"}
+{"timestamp": "2026-11-28T14:02:01.972Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 86191a33"}
+{"timestamp": "2026-11-28T14:02:02.280Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 67ms"}
+{"timestamp": "2026-11-28T14:02:02.500Z", "level": "info", "service": "payment-service", "message": "Payment intent fbd78e09 created"}
+{"timestamp": "2026-11-28T14:02:02.887Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 142ms"}
+{"timestamp": "2026-11-28T14:02:03.312Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-73 ok"}
+{"timestamp": "2026-11-28T14:02:03.635Z", "level": "info", "service": "search-service", "message": "Query served in 128ms (hits=772)"}
+{"timestamp": "2026-11-28T14:02:04.064Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 107ms"}
+{"timestamp": "2026-11-28T14:02:04.342Z", "level": "info", "service": "search-service", "message": "Query served in 153ms (hits=447)"}
+{"timestamp": "2026-11-28T14:02:04.795Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 112ms"}
+{"timestamp": "2026-11-28T14:02:05.115Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 53ms"}
+{"timestamp": "2026-11-28T14:02:05.394Z", "level": "info", "service": "search-service", "message": "Query served in 63ms (hits=845)"}
+{"timestamp": "2026-11-28T14:02:05.677Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 8d220658"}
+{"timestamp": "2026-11-28T14:02:06.153Z", "level": "info", "service": "checkout-service", "message": "Order 068a0c5e validated"}
+{"timestamp": "2026-11-28T14:02:06.636Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-735 ok"}
+{"timestamp": "2026-11-28T14:02:06.828Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 137ms"}
+{"timestamp": "2026-11-28T14:02:07.159Z", "level": "info", "service": "checkout-service", "message": "Order 0bdf029e validated"}
+{"timestamp": "2026-11-28T14:02:07.496Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 126ms"}
+{"timestamp": "2026-11-28T14:02:07.850Z", "level": "info", "service": "checkout-service", "message": "Order 43a7d86b validated"}
+{"timestamp": "2026-11-28T14:02:08.273Z", "level": "info", "service": "checkout-service", "message": "Order b83804dd validated"}
+{"timestamp": "2026-11-28T14:02:08.444Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-188 ok"}
+{"timestamp": "2026-11-28T14:02:08.806Z", "level": "info", "service": "payment-service", "message": "Payment intent 2279e97f created"}
+{"timestamp": "2026-11-28T14:02:09.123Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 180ms"}
+{"timestamp": "2026-11-28T14:02:09.316Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-545 ok"}
+{"timestamp": "2026-11-28T14:02:09.779Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 17ms"}
+{"timestamp": "2026-11-28T14:02:10.054Z", "level": "info", "service": "payment-service", "message": "Payment intent 90e6b677 created"}
+{"timestamp": "2026-11-28T14:02:10.495Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-687 ok"}
+{"timestamp": "2026-11-28T14:02:10.974Z", "level": "info", "service": "payment-service", "message": "Payment intent 546e8e43 created"}
+{"timestamp": "2026-11-28T14:02:11.143Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 64ms"}
+{"timestamp": "2026-11-28T14:02:11.580Z", "level": "info", "service": "search-service", "message": "Query served in 146ms (hits=159)"}
+{"timestamp": "2026-11-28T14:02:11.760Z", "level": "info", "service": "checkout-service", "message": "Order 1eb214f9 validated"}
+{"timestamp": "2026-11-28T14:02:12.255Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session edff1ed3"}
+{"timestamp": "2026-11-28T14:02:12.561Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 111ms"}
+{"timestamp": "2026-11-28T14:02:13.051Z", "level": "info", "service": "payment-service", "message": "Payment intent 695d9800 created"}
+{"timestamp": "2026-11-28T14:02:13.338Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 53ms"}
+{"timestamp": "2026-11-28T14:02:13.727Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 932a0a12"}
+{"timestamp": "2026-11-28T14:02:13.945Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 161ms"}
+{"timestamp": "2026-11-28T14:02:14.221Z", "level": "info", "service": "search-service", "message": "Query served in 72ms (hits=845)"}
+{"timestamp": "2026-11-28T14:02:14.477Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 2badc894"}
+{"timestamp": "2026-11-28T14:02:14.706Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session a531739e"}
+{"timestamp": "2026-11-28T14:02:15.016Z", "level": "info", "service": "checkout-service", "message": "Order e05bd41a validated"}
+{"timestamp": "2026-11-28T14:02:15.287Z", "level": "info", "service": "payment-service", "message": "Payment intent 91eec618 created"}
+{"timestamp": "2026-11-28T14:02:15.580Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 104ms"}
+{"timestamp": "2026-11-28T14:02:15.841Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 66ms"}
+{"timestamp": "2026-11-28T14:02:16.008Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 70ms"}
+{"timestamp": "2026-11-28T14:02:16.330Z", "level": "info", "service": "payment-service", "message": "Payment intent 4ac17fdb created"}
+{"timestamp": "2026-11-28T14:02:16.655Z", "level": "info", "service": "payment-service", "message": "Payment intent c3dfb3e3 created"}
+{"timestamp": "2026-11-28T14:02:16.866Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-144 ok"}
+{"timestamp": "2026-11-28T14:02:17.343Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 497d3418"}
+{"timestamp": "2026-11-28T14:02:17.828Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-909 ok"}
+{"timestamp": "2026-11-28T14:02:18.324Z", "level": "info", "service": "search-service", "message": "Query served in 37ms (hits=549)"}
+{"timestamp": "2026-11-28T14:02:18.585Z", "level": "info", "service": "payment-service", "message": "Payment intent 3b9fbe76 created"}
+{"timestamp": "2026-11-28T14:02:19.070Z", "level": "info", "service": "payment-service", "message": "Payment intent 10833c40 created"}
+{"timestamp": "2026-11-28T14:02:19.277Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 7ad4ca94"}
+{"timestamp": "2026-11-28T14:02:19.520Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-384 ok"}
+{"timestamp": "2026-11-28T14:02:19.953Z", "level": "info", "service": "payment-service", "message": "Payment intent 6ed81125 created"}
+{"timestamp": "2026-11-28T14:02:20.221Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 98ms"}
+{"timestamp": "2026-11-28T14:02:20.610Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 75ms"}
+{"timestamp": "2026-11-28T14:02:21.017Z", "level": "info", "service": "search-service", "message": "Query served in 95ms (hits=2)"}
+{"timestamp": "2026-11-28T14:02:21.206Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 41ms"}
+{"timestamp": "2026-11-28T14:02:21.400Z", "level": "info", "service": "search-service", "message": "Query served in 125ms (hits=515)"}
+{"timestamp": "2026-11-28T14:02:21.680Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 74ms"}
+{"timestamp": "2026-11-28T14:02:21.862Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 40ms"}
+{"timestamp": "2026-11-28T14:02:22.240Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 6c8ead63"}
+{"timestamp": "2026-11-28T14:02:22.669Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 18ms"}
+{"timestamp": "2026-11-28T14:02:22.937Z", "level": "info", "service": "search-service", "message": "Query served in 69ms (hits=920)"}
+{"timestamp": "2026-11-28T14:02:23.245Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session e8c9134e"}
+{"timestamp": "2026-11-28T14:02:23.469Z", "level": "info", "service": "search-service", "message": "Query served in 58ms (hits=611)"}
+{"timestamp": "2026-11-28T14:02:23.789Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 167ms"}
+{"timestamp": "2026-11-28T14:02:23.970Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 38ms"}
+{"timestamp": "2026-11-28T14:02:24.371Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-915 ok"}
+{"timestamp": "2026-11-28T14:02:24.837Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 70ms"}
+{"timestamp": "2026-11-28T14:02:25.172Z", "level": "info", "service": "payment-service", "message": "Payment intent 3d86ccee created"}
+{"timestamp": "2026-11-28T14:02:25.480Z", "level": "info", "service": "search-service", "message": "Query served in 41ms (hits=984)"}
+{"timestamp": "2026-11-28T14:02:25.745Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 120ms"}
+{"timestamp": "2026-11-28T14:02:26.052Z", "level": "info", "service": "search-service", "message": "Query served in 138ms (hits=120)"}
+{"timestamp": "2026-11-28T14:02:26.357Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 2575657f"}
+{"timestamp": "2026-11-28T14:02:26.688Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-230 ok"}
+{"timestamp": "2026-11-28T14:02:26.955Z", "level": "info", "service": "search-service", "message": "Query served in 137ms (hits=116)"}
+{"timestamp": "2026-11-28T14:02:27.369Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-327 ok"}
+{"timestamp": "2026-11-28T14:02:27.565Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-471 ok"}
+{"timestamp": "2026-11-28T14:02:27.853Z", "level": "info", "service": "search-service", "message": "Query served in 153ms (hits=567)"}
+{"timestamp": "2026-11-28T14:02:28.348Z", "level": "info", "service": "search-service", "message": "Query served in 26ms (hits=676)"}
+{"timestamp": "2026-11-28T14:02:28.784Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-462 ok"}
+{"timestamp": "2026-11-28T14:02:29.097Z", "level": "info", "service": "checkout-service", "message": "Order fc94491f validated"}
+{"timestamp": "2026-11-28T14:02:29.347Z", "level": "info", "service": "payment-service", "message": "Payment intent de803c60 created"}
+{"timestamp": "2026-11-28T14:02:29.527Z", "level": "info", "service": "checkout-service", "message": "Order b335e862 validated"}
+{"timestamp": "2026-11-28T14:02:29.892Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-33 ok"}
+{"timestamp": "2026-11-28T14:02:30.127Z", "level": "info", "service": "payment-service", "message": "Payment intent 0b3816d4 created"}
+{"timestamp": "2026-11-28T14:02:30.398Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 77ms"}
+{"timestamp": "2026-11-28T14:02:30.657Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 139ms"}
+{"timestamp": "2026-11-28T14:02:30.866Z", "level": "info", "service": "payment-service", "message": "Payment intent fe49efcb created"}
+{"timestamp": "2026-11-28T14:02:31.344Z", "level": "info", "service": "search-service", "message": "Query served in 53ms (hits=428)"}
+{"timestamp": "2026-11-28T14:02:31.657Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 13ms"}
+{"timestamp": "2026-11-28T14:02:31.959Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 69ms"}
+{"timestamp": "2026-11-28T14:02:32.235Z", "level": "info", "service": "payment-service", "message": "Payment intent e1a997fb created"}
+{"timestamp": "2026-11-28T14:02:32.652Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-318 ok"}
+{"timestamp": "2026-11-28T14:02:33.026Z", "level": "info", "service": "search-service", "message": "Query served in 147ms (hits=666)"}
+{"timestamp": "2026-11-28T14:02:33.463Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 120ms"}
+{"timestamp": "2026-11-28T14:02:33.865Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 2bb27a0c"}
+{"timestamp": "2026-11-28T14:02:34.119Z", "level": "info", "service": "checkout-service", "message": "Order f198bb24 validated"}
+{"timestamp": "2026-11-28T14:02:34.564Z", "level": "info", "service": "search-service", "message": "Query served in 43ms (hits=192)"}
+{"timestamp": "2026-11-28T14:02:34.744Z", "level": "info", "service": "checkout-service", "message": "Order 9c751cfa validated"}
+{"timestamp": "2026-11-28T14:02:35.221Z", "level": "info", "service": "checkout-service", "message": "Order ceae962f validated"}
+{"timestamp": "2026-11-28T14:02:35.552Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 93be8237"}
+{"timestamp": "2026-11-28T14:02:35.784Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 157ms"}
+{"timestamp": "2026-11-28T14:02:36.249Z", "level": "info", "service": "checkout-service", "message": "Order 0de89f2a validated"}
+{"timestamp": "2026-11-28T14:02:36.523Z", "level": "info", "service": "search-service", "message": "Query served in 164ms (hits=196)"}
+{"timestamp": "2026-11-28T14:02:36.874Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 15ms"}
+{"timestamp": "2026-11-28T14:02:37.288Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-722 ok"}
+{"timestamp": "2026-11-28T14:02:37.478Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 6aa04748"}
+{"timestamp": "2026-11-28T14:02:37.808Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 147ms"}
+{"timestamp": "2026-11-28T14:02:38.027Z", "level": "info", "service": "checkout-service", "message": "Order 579a44f5 validated"}
+{"timestamp": "2026-11-28T14:02:38.334Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-564 ok"}
+{"timestamp": "2026-11-28T14:02:38.501Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session bfd969fe"}
+{"timestamp": "2026-11-28T14:02:38.968Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 116ms"}
+{"timestamp": "2026-11-28T14:02:39.349Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session df47828e"}
+{"timestamp": "2026-11-28T14:02:39.658Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-29 ok"}
+{"timestamp": "2026-11-28T14:02:39.832Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 167ms"}
+{"timestamp": "2026-11-28T14:02:40.108Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 35ms"}
+{"timestamp": "2026-11-28T14:02:40.556Z", "level": "info", "service": "checkout-service", "message": "Order eb901890 validated"}
+{"timestamp": "2026-11-28T14:02:40.895Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 40ms"}
+{"timestamp": "2026-11-28T14:02:41.214Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 180ms"}
+{"timestamp": "2026-11-28T14:02:41.511Z", "level": "info", "service": "checkout-service", "message": "Order 832fad2b validated"}
+{"timestamp": "2026-11-28T14:02:41.951Z", "level": "info", "service": "checkout-service", "message": "Order 90efb403 validated"}
+{"timestamp": "2026-11-28T14:02:42.382Z", "level": "info", "service": "search-service", "message": "Query served in 162ms (hits=569)"}
+{"timestamp": "2026-11-28T14:02:42.786Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-405 ok"}
+{"timestamp": "2026-11-28T14:02:42.992Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 1b42cca2"}
+{"timestamp": "2026-11-28T14:02:43.359Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-763 ok"}
+{"timestamp": "2026-11-28T14:02:43.736Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-866 ok"}
+{"timestamp": "2026-11-28T14:02:44.038Z", "level": "info", "service": "search-service", "message": "Query served in 135ms (hits=561)"}
+{"timestamp": "2026-11-28T14:02:44.458Z", "level": "info", "service": "search-service", "message": "Query served in 148ms (hits=647)"}
+{"timestamp": "2026-11-28T14:02:44.839Z", "level": "info", "service": "payment-service", "message": "Payment intent 9b2d47b0 created"}
+{"timestamp": "2026-11-28T14:02:45.047Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 56ms"}
+{"timestamp": "2026-11-28T14:02:45.347Z", "level": "info", "service": "payment-service", "message": "Payment intent 4abae49c created"}
+{"timestamp": "2026-11-28T14:02:45.530Z", "level": "info", "service": "payment-service", "message": "Payment intent c7338c58 created"}
+{"timestamp": "2026-11-28T14:02:45.899Z", "level": "info", "service": "payment-service", "message": "Payment intent d337316a created"}
+{"timestamp": "2026-11-28T14:02:46.285Z", "level": "info", "service": "search-service", "message": "Query served in 141ms (hits=621)"}
+{"timestamp": "2026-11-28T14:02:46.643Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-272 ok"}
+{"timestamp": "2026-11-28T14:02:46.902Z", "level": "info", "service": "search-service", "message": "Query served in 85ms (hits=204)"}
+{"timestamp": "2026-11-28T14:02:47.079Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 59ms"}
+{"timestamp": "2026-11-28T14:02:47.387Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session c1e093b2"}
+{"timestamp": "2026-11-28T14:02:47.725Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-23 ok"}
+{"timestamp": "2026-11-28T14:02:47.916Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 75ms"}
+{"timestamp": "2026-11-28T14:02:48.142Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-282 ok"}
+{"timestamp": "2026-11-28T14:02:48.410Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-882 ok"}
+{"timestamp": "2026-11-28T14:02:48.791Z", "level": "info", "service": "search-service", "message": "Query served in 117ms (hits=73)"}
+{"timestamp": "2026-11-28T14:02:49.064Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-545 ok"}
+{"timestamp": "2026-11-28T14:02:49.557Z", "level": "info", "service": "search-service", "message": "Query served in 130ms (hits=491)"}
+{"timestamp": "2026-11-28T14:02:49.861Z", "level": "info", "service": "search-service", "message": "Query served in 170ms (hits=232)"}
+{"timestamp": "2026-11-28T14:02:50.245Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-911 ok"}
+{"timestamp": "2026-11-28T14:02:50.666Z", "level": "info", "service": "payment-service", "message": "Payment intent 356f0b85 created"}
+{"timestamp": "2026-11-28T14:02:51.074Z", "level": "info", "service": "search-service", "message": "Query served in 108ms (hits=272)"}
+{"timestamp": "2026-11-28T14:02:51.511Z", "level": "info", "service": "checkout-service", "message": "Order 50b33610 validated"}
+{"timestamp": "2026-11-28T14:02:51.970Z", "level": "info", "service": "payment-service", "message": "Payment intent 0cd81986 created"}
+{"timestamp": "2026-11-28T14:02:52.184Z", "level": "info", "service": "search-service", "message": "Query served in 59ms (hits=992)"}
+{"timestamp": "2026-11-28T14:02:52.437Z", "level": "info", "service": "checkout-service", "message": "Order ce6b28ca validated"}
+{"timestamp": "2026-11-28T14:02:52.718Z", "level": "info", "service": "payment-service", "message": "Payment intent c2a496d7 created"}
+{"timestamp": "2026-11-28T14:02:53.205Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 38ms"}
+{"timestamp": "2026-11-28T14:02:53.642Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-775 ok"}
+{"timestamp": "2026-11-28T14:02:53.882Z", "level": "info", "service": "search-service", "message": "Query served in 60ms (hits=122)"}
+{"timestamp": "2026-11-28T14:02:54.202Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session c2678e63"}
+{"timestamp": "2026-11-28T14:02:54.600Z", "level": "info", "service": "payment-service", "message": "Payment intent 56d441d7 created"}
+{"timestamp": "2026-11-28T14:02:54.842Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-905 ok"}
+{"timestamp": "2026-11-28T14:02:55.224Z", "level": "info", "service": "search-service", "message": "Query served in 147ms (hits=188)"}
+{"timestamp": "2026-11-28T14:02:55.508Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 8524c972"}
+{"timestamp": "2026-11-28T14:02:55.819Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-283 ok"}
+{"timestamp": "2026-11-28T14:02:56.172Z", "level": "info", "service": "payment-service", "message": "Payment intent aecd3cbc created"}
+{"timestamp": "2026-11-28T14:02:56.354Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 106ms"}
+{"timestamp": "2026-11-28T14:02:56.787Z", "level": "info", "service": "search-service", "message": "Query served in 156ms (hits=223)"}
+{"timestamp": "2026-11-28T14:02:57.251Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 56e47a63"}
+{"timestamp": "2026-11-28T14:02:57.528Z", "level": "info", "service": "search-service", "message": "Query served in 81ms (hits=143)"}
+{"timestamp": "2026-11-28T14:02:57.852Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session fa15d09e"}
+{"timestamp": "2026-11-28T14:02:58.344Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 03d30f90"}
+{"timestamp": "2026-11-28T14:02:58.783Z", "level": "info", "service": "payment-service", "message": "Payment intent 01e79363 created"}
+{"timestamp": "2026-11-28T14:02:59.227Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 14ms"}
+{"timestamp": "2026-11-28T14:02:59.724Z", "level": "info", "service": "checkout-service", "message": "Order 65381699 validated"}
+{"timestamp": "2026-11-28T14:03:00.196Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session dcc0a970"}
+{"timestamp": "2026-11-28T14:03:00.527Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 161ms"}
+{"timestamp": "2026-11-28T14:03:00.697Z", "level": "info", "service": "payment-service", "message": "Payment intent 957e6d8e created"}
+{"timestamp": "2026-11-28T14:03:01.101Z", "level": "info", "service": "search-service", "message": "Query served in 17ms (hits=806)"}
+{"timestamp": "2026-11-28T14:03:01.352Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 75ms"}
+{"timestamp": "2026-11-28T14:03:01.750Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 99ms"}
+{"timestamp": "2026-11-28T14:03:02.072Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 36ms"}
+{"timestamp": "2026-11-28T14:03:02.287Z", "level": "info", "service": "payment-service", "message": "Payment intent 336dd4e1 created"}
+{"timestamp": "2026-11-28T14:03:02.647Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 119ms"}
+{"timestamp": "2026-11-28T14:03:02.938Z", "level": "info", "service": "search-service", "message": "Query served in 135ms (hits=668)"}
+{"timestamp": "2026-11-28T14:03:03.215Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 47ms"}
+{"timestamp": "2026-11-28T14:03:03.422Z", "level": "info", "service": "checkout-service", "message": "Order 374c57e6 validated"}
+{"timestamp": "2026-11-28T14:03:03.831Z", "level": "info", "service": "checkout-service", "message": "Order e9bb710d validated"}
+{"timestamp": "2026-11-28T14:03:04.225Z", "level": "info", "service": "search-service", "message": "Query served in 174ms (hits=284)"}
+{"timestamp": "2026-11-28T14:03:04.669Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 06e504f8"}
+{"timestamp": "2026-11-28T14:03:05.114Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 96ms"}
+{"timestamp": "2026-11-28T14:03:05.400Z", "level": "info", "service": "search-service", "message": "Query served in 68ms (hits=784)"}
+{"timestamp": "2026-11-28T14:03:05.775Z", "level": "info", "service": "payment-service", "message": "Payment intent 49d12610 created"}
+{"timestamp": "2026-11-28T14:03:06.099Z", "level": "info", "service": "payment-service", "message": "Payment intent 6fd717db created"}
+{"timestamp": "2026-11-28T14:03:06.586Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-317 ok"}
+{"timestamp": "2026-11-28T14:03:06.921Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 1aaeabfa"}
+{"timestamp": "2026-11-28T14:03:07.163Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 98093048"}
+{"timestamp": "2026-11-28T14:03:07.347Z", "level": "info", "service": "payment-service", "message": "Payment intent f9031ab9 created"}
+{"timestamp": "2026-11-28T14:03:07.710Z", "level": "info", "service": "search-service", "message": "Query served in 35ms (hits=511)"}
+{"timestamp": "2026-11-28T14:03:08.114Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-715 ok"}
+{"timestamp": "2026-11-28T14:03:08.368Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 101ms"}
+{"timestamp": "2026-11-28T14:03:08.847Z", "level": "info", "service": "checkout-service", "message": "Order 403ccb08 validated"}
+{"timestamp": "2026-11-28T14:03:09.297Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-425 ok"}
+{"timestamp": "2026-11-28T14:03:09.678Z", "level": "info", "service": "payment-service", "message": "Payment intent ea138897 created"}
+{"timestamp": "2026-11-28T14:03:10.115Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 30dcb0f2"}
+{"timestamp": "2026-11-28T14:03:10.389Z", "level": "info", "service": "payment-service", "message": "Payment intent 1aa207ee created"}
+{"timestamp": "2026-11-28T14:03:10.579Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-559 ok"}
+{"timestamp": "2026-11-28T14:03:10.981Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 92ms"}
+{"timestamp": "2026-11-28T14:03:11.149Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 115ms"}
+{"timestamp": "2026-11-28T14:03:11.391Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 155ms"}
+{"timestamp": "2026-11-28T14:03:11.629Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 40ms"}
+{"timestamp": "2026-11-28T14:03:11.904Z", "level": "info", "service": "payment-service", "message": "Payment intent 1daa487d created"}
+{"timestamp": "2026-11-28T14:03:12.090Z", "level": "info", "service": "search-service", "message": "Query served in 73ms (hits=44)"}
+{"timestamp": "2026-11-28T14:03:12.514Z", "level": "info", "service": "payment-service", "message": "Payment intent 26251ede created"}
+{"timestamp": "2026-11-28T14:03:12.699Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 3e116404"}
+{"timestamp": "2026-11-28T14:03:13.146Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 73ms"}
+{"timestamp": "2026-11-28T14:03:13.536Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 148ms"}
+{"timestamp": "2026-11-28T14:03:13.857Z", "level": "info", "service": "payment-service", "message": "Payment intent 854098da created"}
+{"timestamp": "2026-11-28T14:03:14.039Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 158ms"}
+{"timestamp": "2026-11-28T14:03:14.384Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 134ms"}
+{"timestamp": "2026-11-28T14:03:14.559Z", "level": "info", "service": "search-service", "message": "Query served in 122ms (hits=233)"}
+{"timestamp": "2026-11-28T14:03:14.921Z", "level": "info", "service": "checkout-service", "message": "Order b2378013 validated"}
+{"timestamp": "2026-11-28T14:03:15.139Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 130ms"}
+{"timestamp": "2026-11-28T14:03:15.613Z", "level": "info", "service": "payment-service", "message": "Payment intent 88e85fa0 created"}
+{"timestamp": "2026-11-28T14:03:15.858Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 134ms"}
+{"timestamp": "2026-11-28T14:03:16.185Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 7a429531"}
+{"timestamp": "2026-11-28T14:03:16.509Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 169ms"}
+{"timestamp": "2026-11-28T14:03:16.973Z", "level": "info", "service": "search-service", "message": "Query served in 137ms (hits=903)"}
+{"timestamp": "2026-11-28T14:03:17.173Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 17ms"}
+{"timestamp": "2026-11-28T14:03:17.555Z", "level": "info", "service": "payment-service", "message": "Payment intent 51d90f19 created"}
+{"timestamp": "2026-11-28T14:03:17.877Z", "level": "info", "service": "search-service", "message": "Query served in 17ms (hits=591)"}
+{"timestamp": "2026-11-28T14:03:18.120Z", "level": "info", "service": "checkout-service", "message": "Order a0bb44a8 validated"}
+{"timestamp": "2026-11-28T14:03:18.463Z", "level": "info", "service": "payment-service", "message": "Payment intent 17a04f78 created"}
+{"timestamp": "2026-11-28T14:03:18.943Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 28ms"}
+{"timestamp": "2026-11-28T14:03:19.233Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 85ms"}
+{"timestamp": "2026-11-28T14:03:19.415Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-89 ok"}
+{"timestamp": "2026-11-28T14:03:19.739Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-813 ok"}
+{"timestamp": "2026-11-28T14:03:19.990Z", "level": "info", "service": "search-service", "message": "Query served in 161ms (hits=778)"}
+{"timestamp": "2026-11-28T14:03:20.279Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-780 ok"}
+{"timestamp": "2026-11-28T14:03:20.618Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 156ms"}
+{"timestamp": "2026-11-28T14:03:21.017Z", "level": "info", "service": "checkout-service", "message": "Order 491b6e54 validated"}
+{"timestamp": "2026-11-28T14:03:21.339Z", "level": "info", "service": "search-service", "message": "Query served in 65ms (hits=75)"}
+{"timestamp": "2026-11-28T14:03:21.680Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 8c761a4e"}
+{"timestamp": "2026-11-28T14:03:21.912Z", "level": "info", "service": "payment-service", "message": "Payment intent 5c9e67f8 created"}
+{"timestamp": "2026-11-28T14:03:22.321Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 250b10fe"}
+{"timestamp": "2026-11-28T14:03:22.786Z", "level": "info", "service": "checkout-service", "message": "Order 973016b2 validated"}
+{"timestamp": "2026-11-28T14:03:23.090Z", "level": "info", "service": "checkout-service", "message": "Order 25b9269e validated"}
+{"timestamp": "2026-11-28T14:03:23.268Z", "level": "info", "service": "search-service", "message": "Query served in 118ms (hits=412)"}
+{"timestamp": "2026-11-28T14:03:23.631Z", "level": "info", "service": "search-service", "message": "Query served in 43ms (hits=527)"}
+{"timestamp": "2026-11-28T14:03:24.118Z", "level": "info", "service": "search-service", "message": "Query served in 101ms (hits=325)"}
+{"timestamp": "2026-11-28T14:03:24.414Z", "level": "info", "service": "checkout-service", "message": "Order 09443358 validated"}
+{"timestamp": "2026-11-28T14:03:24.782Z", "level": "info", "service": "checkout-service", "message": "Order 1201f501 validated"}
+{"timestamp": "2026-11-28T14:03:25.282Z", "level": "info", "service": "search-service", "message": "Query served in 134ms (hits=187)"}
+{"timestamp": "2026-11-28T14:03:25.509Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-270 ok"}
+{"timestamp": "2026-11-28T14:03:25.942Z", "level": "info", "service": "search-service", "message": "Query served in 108ms (hits=23)"}
+{"timestamp": "2026-11-28T14:03:26.429Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-141 ok"}
+{"timestamp": "2026-11-28T14:03:26.697Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 44ms"}
+{"timestamp": "2026-11-28T14:03:27.113Z", "level": "info", "service": "search-service", "message": "Query served in 16ms (hits=840)"}
+{"timestamp": "2026-11-28T14:03:27.559Z", "level": "info", "service": "payment-service", "message": "Payment intent bf32f83e created"}
+{"timestamp": "2026-11-28T14:03:28.051Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session c4916559"}
+{"timestamp": "2026-11-28T14:03:28.369Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 34c9b9c3"}
+{"timestamp": "2026-11-28T14:03:28.773Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 85ms"}
+{"timestamp": "2026-11-28T14:03:28.978Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 137ms"}
+{"timestamp": "2026-11-28T14:03:29.272Z", "level": "info", "service": "checkout-service", "message": "Order 047f12b8 validated"}
+{"timestamp": "2026-11-28T14:03:29.463Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 85b0f0af"}
+{"timestamp": "2026-11-28T14:03:29.823Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-731 ok"}
+{"timestamp": "2026-11-28T14:03:30.312Z", "level": "info", "service": "search-service", "message": "Query served in 15ms (hits=631)"}
+{"timestamp": "2026-11-28T14:03:30.655Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 76ms"}
+{"timestamp": "2026-11-28T14:03:30.997Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-522 ok"}
+{"timestamp": "2026-11-28T14:03:31.285Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-659 ok"}
+{"timestamp": "2026-11-28T14:03:31.683Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 154ms"}
+{"timestamp": "2026-11-28T14:03:32.080Z", "level": "info", "service": "checkout-service", "message": "Order 7126bd2e validated"}
+{"timestamp": "2026-11-28T14:03:32.560Z", "level": "info", "service": "checkout-service", "message": "Order 53068e36 validated"}
+{"timestamp": "2026-11-28T14:03:32.804Z", "level": "info", "service": "payment-service", "message": "Payment intent d702b989 created"}
+{"timestamp": "2026-11-28T14:03:33.176Z", "level": "info", "service": "checkout-service", "message": "Order 45ea94fe validated"}
+{"timestamp": "2026-11-28T14:03:33.504Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 6b7db7cd"}
+{"timestamp": "2026-11-28T14:03:33.951Z", "level": "info", "service": "search-service", "message": "Query served in 85ms (hits=174)"}
+{"timestamp": "2026-11-28T14:03:34.157Z", "level": "info", "service": "search-service", "message": "Query served in 47ms (hits=579)"}
+{"timestamp": "2026-11-28T14:03:34.530Z", "level": "info", "service": "checkout-service", "message": "Order 7e8da727 validated"}
+{"timestamp": "2026-11-28T14:03:35.010Z", "level": "info", "service": "checkout-service", "message": "Order 498711d2 validated"}
+{"timestamp": "2026-11-28T14:03:35.451Z", "level": "info", "service": "search-service", "message": "Query served in 160ms (hits=715)"}
+{"timestamp": "2026-11-28T14:03:35.754Z", "level": "info", "service": "checkout-service", "message": "Order df5ba6d8 validated"}
+{"timestamp": "2026-11-28T14:03:36.230Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 1ab0d651"}
+{"timestamp": "2026-11-28T14:03:36.704Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-976 ok"}
+{"timestamp": "2026-11-28T14:03:36.893Z", "level": "info", "service": "search-service", "message": "Query served in 18ms (hits=602)"}
+{"timestamp": "2026-11-28T14:03:37.272Z", "level": "info", "service": "payment-service", "message": "Payment intent 5276ce5e created"}
+{"timestamp": "2026-11-28T14:03:37.671Z", "level": "info", "service": "search-service", "message": "Query served in 154ms (hits=706)"}
+{"timestamp": "2026-11-28T14:03:38.075Z", "level": "info", "service": "checkout-service", "message": "Order 67c2c4a0 validated"}
+{"timestamp": "2026-11-28T14:03:38.245Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session a000a36e"}
+{"timestamp": "2026-11-28T14:03:38.653Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 134ms"}
+{"timestamp": "2026-11-28T14:03:38.919Z", "level": "info", "service": "payment-service", "message": "Payment intent 72265ebf created"}
+{"timestamp": "2026-11-28T14:03:39.399Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 34a1d91f"}
+{"timestamp": "2026-11-28T14:03:39.765Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 6595ada5"}
+{"timestamp": "2026-11-28T14:03:40.123Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 163ms"}
+{"timestamp": "2026-11-28T14:03:40.490Z", "level": "info", "service": "checkout-service", "message": "Order 633e7de3 validated"}
+{"timestamp": "2026-11-28T14:03:40.979Z", "level": "info", "service": "checkout-service", "message": "Order 4d1fda54 validated"}
+{"timestamp": "2026-11-28T14:03:41.269Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 4b43716d"}
+{"timestamp": "2026-11-28T14:03:41.441Z", "level": "info", "service": "payment-service", "message": "Payment intent e9465583 created"}
+{"timestamp": "2026-11-28T14:03:41.620Z", "level": "info", "service": "checkout-service", "message": "Order b0b2b0a1 validated"}
+{"timestamp": "2026-11-28T14:03:41.985Z", "level": "info", "service": "payment-service", "message": "Payment intent 38be97c3 created"}
+{"timestamp": "2026-11-28T14:03:42.448Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 176ms"}
+{"timestamp": "2026-11-28T14:03:42.902Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-444 ok"}
+{"timestamp": "2026-11-28T14:03:43.308Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 0ffc95a8"}
+{"timestamp": "2026-11-28T14:03:43.522Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 123ms"}
+{"timestamp": "2026-11-28T14:03:43.853Z", "level": "info", "service": "checkout-service", "message": "Order 31acb2e6 validated"}
+{"timestamp": "2026-11-28T14:03:44.292Z", "level": "info", "service": "payment-service", "message": "Payment intent 15be7d96 created"}
+{"timestamp": "2026-11-28T14:03:44.521Z", "level": "info", "service": "payment-service", "message": "Payment intent 039ffcfa created"}
+{"timestamp": "2026-11-28T14:03:44.917Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 116ms"}
+{"timestamp": "2026-11-28T14:03:45.395Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session c83f1bd1"}
+{"timestamp": "2026-11-28T14:03:45.739Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-630 ok"}
+{"timestamp": "2026-11-28T14:03:46.193Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-747 ok"}
+{"timestamp": "2026-11-28T14:03:46.462Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 133ms"}
+{"timestamp": "2026-11-28T14:03:46.910Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 46ms"}
+{"timestamp": "2026-11-28T14:03:47.279Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-369 ok"}
+{"timestamp": "2026-11-28T14:03:47.532Z", "level": "info", "service": "payment-service", "message": "Payment intent ccb764f9 created"}
+{"timestamp": "2026-11-28T14:03:47.898Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-838 ok"}
+{"timestamp": "2026-11-28T14:03:48.277Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 112ms"}
+{"timestamp": "2026-11-28T14:03:48.730Z", "level": "info", "service": "search-service", "message": "Query served in 44ms (hits=545)"}
+{"timestamp": "2026-11-28T14:03:49.163Z", "level": "info", "service": "search-service", "message": "Query served in 61ms (hits=352)"}
+{"timestamp": "2026-11-28T14:03:49.634Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 107ms"}
+{"timestamp": "2026-11-28T14:03:49.823Z", "level": "info", "service": "search-service", "message": "Query served in 41ms (hits=693)"}
+{"timestamp": "2026-11-28T14:03:50.287Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 130ms"}
+{"timestamp": "2026-11-28T14:03:50.501Z", "level": "info", "service": "search-service", "message": "Query served in 41ms (hits=983)"}
+{"timestamp": "2026-11-28T14:03:50.830Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 136ms"}
+{"timestamp": "2026-11-28T14:03:51.131Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 31e7fa49"}
+{"timestamp": "2026-11-28T14:03:51.448Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-868 ok"}
+{"timestamp": "2026-11-28T14:03:51.710Z", "level": "info", "service": "payment-service", "message": "Payment intent b98f227d created"}
+{"timestamp": "2026-11-28T14:03:52.006Z", "level": "info", "service": "search-service", "message": "Query served in 148ms (hits=835)"}
+{"timestamp": "2026-11-28T14:03:52.469Z", "level": "info", "service": "payment-service", "message": "Payment intent 0e2ce1c7 created"}
+{"timestamp": "2026-11-28T14:03:52.804Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 106ms"}
+{"timestamp": "2026-11-28T14:03:53.129Z", "level": "info", "service": "payment-service", "message": "Payment intent d4f4cc0a created"}
+{"timestamp": "2026-11-28T14:03:53.474Z", "level": "info", "service": "search-service", "message": "Query served in 81ms (hits=929)"}
+{"timestamp": "2026-11-28T14:03:53.960Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 2a8fb199"}
+{"timestamp": "2026-11-28T14:03:54.353Z", "level": "info", "service": "payment-service", "message": "Payment intent 1e524273 created"}
+{"timestamp": "2026-11-28T14:03:54.756Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-384 ok"}
+{"timestamp": "2026-11-28T14:03:55.252Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 07045532"}
+{"timestamp": "2026-11-28T14:03:55.563Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session e5a6c686"}
+{"timestamp": "2026-11-28T14:03:55.729Z", "level": "info", "service": "payment-service", "message": "Payment intent 9b6dda7d created"}
+{"timestamp": "2026-11-28T14:03:55.942Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 17ms"}
+{"timestamp": "2026-11-28T14:03:56.203Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 5a19cc4b"}
+{"timestamp": "2026-11-28T14:03:56.551Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 33ms"}
+{"timestamp": "2026-11-28T14:03:56.832Z", "level": "info", "service": "search-service", "message": "Query served in 116ms (hits=737)"}
+{"timestamp": "2026-11-28T14:03:57.139Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 170ms"}
+{"timestamp": "2026-11-28T14:03:57.387Z", "level": "info", "service": "payment-service", "message": "Payment intent 3c75dfdf created"}
+{"timestamp": "2026-11-28T14:03:57.774Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-196 ok"}
+{"timestamp": "2026-11-28T14:03:58.034Z", "level": "info", "service": "search-service", "message": "Query served in 113ms (hits=508)"}
+{"timestamp": "2026-11-28T14:03:58.343Z", "level": "info", "service": "search-service", "message": "Query served in 56ms (hits=746)"}
+{"timestamp": "2026-11-28T14:03:58.708Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 64ms"}
+{"timestamp": "2026-11-28T14:03:58.927Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 7c5fe28b"}
+{"timestamp": "2026-11-28T14:03:59.110Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 75ms"}
+{"timestamp": "2026-11-28T14:03:59.610Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 49ms"}
+{"timestamp": "2026-11-28T14:04:00.100Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 100ms"}
+{"timestamp": "2026-11-28T14:04:00.269Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session f61e67b1"}
+{"timestamp": "2026-11-28T14:04:00.536Z", "level": "info", "service": "search-service", "message": "Query served in 85ms (hits=183)"}
+{"timestamp": "2026-11-28T14:04:00.715Z", "level": "info", "service": "checkout-service", "message": "Order 98e13a4b validated"}
+{"timestamp": "2026-11-28T14:04:01.174Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-440 ok"}
+{"timestamp": "2026-11-28T14:04:01.421Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 20ms"}
+{"timestamp": "2026-11-28T14:04:01.812Z", "level": "info", "service": "search-service", "message": "Query served in 32ms (hits=998)"}
+{"timestamp": "2026-11-28T14:04:02.049Z", "level": "info", "service": "search-service", "message": "Query served in 29ms (hits=647)"}
+{"timestamp": "2026-11-28T14:04:02.372Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-551 ok"}
+{"timestamp": "2026-11-28T14:04:02.805Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 149ms"}
+{"timestamp": "2026-11-28T14:04:03.062Z", "level": "info", "service": "search-service", "message": "Query served in 102ms (hits=538)"}
+{"timestamp": "2026-11-28T14:04:03.398Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-940 ok"}
+{"timestamp": "2026-11-28T14:04:03.645Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 83ms"}
+{"timestamp": "2026-11-28T14:04:04.110Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 72ms"}
+{"timestamp": "2026-11-28T14:04:04.368Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 109ms"}
+{"timestamp": "2026-11-28T14:04:04.698Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 88ms"}
+{"timestamp": "2026-11-28T14:04:05.189Z", "level": "info", "service": "search-service", "message": "Query served in 79ms (hits=9)"}
+{"timestamp": "2026-11-28T14:04:05.574Z", "level": "info", "service": "checkout-service", "message": "Order eeae7554 validated"}
+{"timestamp": "2026-11-28T14:04:05.754Z", "level": "info", "service": "payment-service", "message": "Payment intent 45212646 created"}
+{"timestamp": "2026-11-28T14:04:06.208Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-985 ok"}
+{"timestamp": "2026-11-28T14:04:06.686Z", "level": "info", "service": "payment-service", "message": "Payment intent fb3d2330 created"}
+{"timestamp": "2026-11-28T14:04:06.898Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session ced3da99"}
+{"timestamp": "2026-11-28T14:04:07.127Z", "level": "info", "service": "checkout-service", "message": "Order 5ec9d3eb validated"}
+{"timestamp": "2026-11-28T14:04:07.355Z", "level": "info", "service": "checkout-service", "message": "Order 3ef79053 validated"}
+{"timestamp": "2026-11-28T14:04:07.567Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session eeba3c61"}
+{"timestamp": "2026-11-28T14:04:07.949Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 52ms"}
+{"timestamp": "2026-11-28T14:04:08.192Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-383 ok"}
+{"timestamp": "2026-11-28T14:04:08.632Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 122ms"}
+{"timestamp": "2026-11-28T14:04:08.832Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 755b2c0c"}
+{"timestamp": "2026-11-28T14:04:09.209Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 152ms"}
+{"timestamp": "2026-11-28T14:04:09.593Z", "level": "info", "service": "search-service", "message": "Query served in 175ms (hits=509)"}
+{"timestamp": "2026-11-28T14:04:10.089Z", "level": "info", "service": "search-service", "message": "Query served in 176ms (hits=934)"}
+{"timestamp": "2026-11-28T14:04:10.432Z", "level": "info", "service": "search-service", "message": "Query served in 136ms (hits=613)"}
+{"timestamp": "2026-11-28T14:04:10.604Z", "level": "info", "service": "search-service", "message": "Query served in 82ms (hits=899)"}
+{"timestamp": "2026-11-28T14:04:10.877Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 93ms"}
+{"timestamp": "2026-11-28T14:04:11.195Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 5cb0c792"}
+{"timestamp": "2026-11-28T14:04:11.585Z", "level": "info", "service": "checkout-service", "message": "Order 5dc12fe5 validated"}
+{"timestamp": "2026-11-28T14:04:12.085Z", "level": "info", "service": "search-service", "message": "Query served in 165ms (hits=158)"}
+{"timestamp": "2026-11-28T14:04:12.303Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session ed4fbeb3"}
+{"timestamp": "2026-11-28T14:04:12.589Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 387cd428"}
+{"timestamp": "2026-11-28T14:04:12.909Z", "level": "info", "service": "payment-service", "message": "Payment intent bcead6d6 created"}
+{"timestamp": "2026-11-28T14:04:13.350Z", "level": "info", "service": "checkout-service", "message": "Order cac5517a validated"}
+{"timestamp": "2026-11-28T14:04:13.542Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 95ms"}
+{"timestamp": "2026-11-28T14:04:13.878Z", "level": "info", "service": "payment-service", "message": "Payment intent 5b549829 created"}
+{"timestamp": "2026-11-28T14:04:14.295Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 162ms"}
+{"timestamp": "2026-11-28T14:04:14.559Z", "level": "info", "service": "checkout-service", "message": "Order d94a2f76 validated"}
+{"timestamp": "2026-11-28T14:04:14.821Z", "level": "info", "service": "payment-service", "message": "Payment intent 4490d95e created"}
+{"timestamp": "2026-11-28T14:04:15.293Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 147ms"}
+{"timestamp": "2026-11-28T14:04:15.745Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-500 ok"}
+{"timestamp": "2026-11-28T14:04:16.236Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 9a57893e"}
+{"timestamp": "2026-11-28T14:04:16.549Z", "level": "info", "service": "checkout-service", "message": "Order 95f3381a validated"}
+{"timestamp": "2026-11-28T14:04:16.900Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 126ms"}
+{"timestamp": "2026-11-28T14:04:17.284Z", "level": "info", "service": "checkout-service", "message": "Order cbc41518 validated"}
+{"timestamp": "2026-11-28T14:04:17.555Z", "level": "info", "service": "search-service", "message": "Query served in 114ms (hits=903)"}
+{"timestamp": "2026-11-28T14:04:17.725Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 0934ac83"}
+{"timestamp": "2026-11-28T14:04:17.984Z", "level": "info", "service": "checkout-service", "message": "Order 622b2a84 validated"}
+{"timestamp": "2026-11-28T14:04:18.453Z", "level": "info", "service": "search-service", "message": "Query served in 134ms (hits=576)"}
+{"timestamp": "2026-11-28T14:04:18.627Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 75ms"}
+{"timestamp": "2026-11-28T14:04:18.902Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 70ms"}
+{"timestamp": "2026-11-28T14:04:19.226Z", "level": "info", "service": "payment-service", "message": "Payment intent 883507a0 created"}
+{"timestamp": "2026-11-28T14:04:19.699Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 27ae97a5"}
+{"timestamp": "2026-11-28T14:04:19.868Z", "level": "info", "service": "payment-service", "message": "Payment intent 9497e035 created"}
+{"timestamp": "2026-11-28T14:04:20.355Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 5a51b3fb"}
+{"timestamp": "2026-11-28T14:04:20.706Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session e1eaacb2"}
+{"timestamp": "2026-11-28T14:04:21.002Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session cecffbb9"}
+{"timestamp": "2026-11-28T14:04:21.459Z", "level": "info", "service": "search-service", "message": "Query served in 154ms (hits=853)"}
+{"timestamp": "2026-11-28T14:04:21.745Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 98ms"}
+{"timestamp": "2026-11-28T14:04:22.025Z", "level": "info", "service": "payment-service", "message": "Payment intent abdae17a created"}
+{"timestamp": "2026-11-28T14:04:22.517Z", "level": "info", "service": "checkout-service", "message": "Order 76206092 validated"}
+{"timestamp": "2026-11-28T14:04:22.818Z", "level": "info", "service": "search-service", "message": "Query served in 80ms (hits=418)"}
+{"timestamp": "2026-11-28T14:04:23.175Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 122ms"}
+{"timestamp": "2026-11-28T14:04:23.380Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 43ms"}
+{"timestamp": "2026-11-28T14:04:23.727Z", "level": "info", "service": "search-service", "message": "Query served in 112ms (hits=452)"}
+{"timestamp": "2026-11-28T14:04:23.978Z", "level": "info", "service": "search-service", "message": "Query served in 13ms (hits=157)"}
+{"timestamp": "2026-11-28T14:04:24.397Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-871 ok"}
+{"timestamp": "2026-11-28T14:04:24.849Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 87ms"}
+{"timestamp": "2026-11-28T14:04:25.070Z", "level": "info", "service": "search-service", "message": "Query served in 34ms (hits=817)"}
+{"timestamp": "2026-11-28T14:04:25.359Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 45e68a7e"}
+{"timestamp": "2026-11-28T14:04:25.760Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 52343b2a"}
+{"timestamp": "2026-11-28T14:04:26.148Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 59ms"}
+{"timestamp": "2026-11-28T14:04:26.368Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-297 ok"}
+{"timestamp": "2026-11-28T14:04:26.740Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 138ms"}
+{"timestamp": "2026-11-28T14:04:26.980Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 90ms"}
+{"timestamp": "2026-11-28T14:04:27.248Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-915 ok"}
+{"timestamp": "2026-11-28T14:04:27.512Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 60ms"}
+{"timestamp": "2026-11-28T14:04:27.949Z", "level": "info", "service": "checkout-service", "message": "Order 6ee094d1 validated"}
+{"timestamp": "2026-11-28T14:04:28.386Z", "level": "info", "service": "payment-service", "message": "Payment intent ad5769c6 created"}
+{"timestamp": "2026-11-28T14:04:28.618Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 69ms"}
+{"timestamp": "2026-11-28T14:04:28.805Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session f2a30b19"}
+{"timestamp": "2026-11-28T14:04:29.156Z", "level": "info", "service": "payment-service", "message": "Payment intent 3a52b745 created"}
+{"timestamp": "2026-11-28T14:04:29.555Z", "level": "info", "service": "search-service", "message": "Query served in 166ms (hits=690)"}
+{"timestamp": "2026-11-28T14:04:30.002Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session ffb563fd"}
+{"timestamp": "2026-11-28T14:04:30.257Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-805 ok"}
+{"timestamp": "2026-11-28T14:04:30.625Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 34ms"}
+{"timestamp": "2026-11-28T14:04:30.946Z", "level": "info", "service": "checkout-service", "message": "Order 78eb0e67 validated"}
+{"timestamp": "2026-11-28T14:04:31.163Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session f2661768"}
+{"timestamp": "2026-11-28T14:04:31.389Z", "level": "info", "service": "checkout-service", "message": "Order 68ae4ff3 validated"}
+{"timestamp": "2026-11-28T14:04:31.683Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 150ms"}
+{"timestamp": "2026-11-28T14:04:31.940Z", "level": "info", "service": "checkout-service", "message": "Order c320f412 validated"}
+{"timestamp": "2026-11-28T14:04:32.259Z", "level": "info", "service": "search-service", "message": "Query served in 84ms (hits=771)"}
+{"timestamp": "2026-11-28T14:04:32.619Z", "level": "info", "service": "payment-service", "message": "Payment intent 939e637d created"}
+{"timestamp": "2026-11-28T14:04:33.021Z", "level": "info", "service": "search-service", "message": "Query served in 69ms (hits=107)"}
+{"timestamp": "2026-11-28T14:04:33.456Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 512b2a11"}
+{"timestamp": "2026-11-28T14:04:33.917Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 34ms"}
+{"timestamp": "2026-11-28T14:04:34.363Z", "level": "info", "service": "checkout-service", "message": "Order a1ccc5f4 validated"}
+{"timestamp": "2026-11-28T14:04:34.660Z", "level": "info", "service": "checkout-service", "message": "Order 94a11f4a validated"}
+{"timestamp": "2026-11-28T14:04:35.153Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 59ms"}
+{"timestamp": "2026-11-28T14:04:35.638Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 178ms"}
+{"timestamp": "2026-11-28T14:04:36.039Z", "level": "info", "service": "payment-service", "message": "Payment intent ac43b211 created"}
+{"timestamp": "2026-11-28T14:04:36.385Z", "level": "info", "service": "search-service", "message": "Query served in 132ms (hits=515)"}
+{"timestamp": "2026-11-28T14:04:36.690Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 83ms"}
+{"timestamp": "2026-11-28T14:04:37.022Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-953 ok"}
+{"timestamp": "2026-11-28T14:04:37.286Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-432 ok"}
+{"timestamp": "2026-11-28T14:04:37.501Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-27 ok"}
+{"timestamp": "2026-11-28T14:04:37.916Z", "level": "info", "service": "checkout-service", "message": "Order 08d28778 validated"}
+{"timestamp": "2026-11-28T14:04:38.092Z", "level": "info", "service": "checkout-service", "message": "Order 8a640fd1 validated"}
+{"timestamp": "2026-11-28T14:04:38.514Z", "level": "info", "service": "checkout-service", "message": "Order fdab560c validated"}
+{"timestamp": "2026-11-28T14:04:38.861Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 152ms"}
+{"timestamp": "2026-11-28T14:04:39.321Z", "level": "info", "service": "search-service", "message": "Query served in 155ms (hits=359)"}
+{"timestamp": "2026-11-28T14:04:39.656Z", "level": "info", "service": "payment-service", "message": "Payment intent 64b95a07 created"}
+{"timestamp": "2026-11-28T14:04:40.039Z", "level": "info", "service": "checkout-service", "message": "Order 04bba607 validated"}
+{"timestamp": "2026-11-28T14:04:40.330Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 84ms"}
+{"timestamp": "2026-11-28T14:04:40.496Z", "level": "info", "service": "checkout-service", "message": "Order 794c8918 validated"}
+{"timestamp": "2026-11-28T14:04:40.915Z", "level": "info", "service": "payment-service", "message": "Payment intent 1dbdc099 created"}
+{"timestamp": "2026-11-28T14:04:41.257Z", "level": "info", "service": "search-service", "message": "Query served in 100ms (hits=722)"}
+{"timestamp": "2026-11-28T14:04:41.683Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 103ms"}
+{"timestamp": "2026-11-28T14:04:41.919Z", "level": "info", "service": "payment-service", "message": "Payment intent 9f4532d0 created"}
+{"timestamp": "2026-11-28T14:04:42.409Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-296 ok"}
+{"timestamp": "2026-11-28T14:04:42.617Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 85ms"}
+{"timestamp": "2026-11-28T14:04:42.877Z", "level": "info", "service": "payment-service", "message": "Payment intent 0cb89c5e created"}
+{"timestamp": "2026-11-28T14:04:43.090Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 13ms"}
+{"timestamp": "2026-11-28T14:04:43.590Z", "level": "info", "service": "checkout-service", "message": "Order 4fccfafc validated"}
+{"timestamp": "2026-11-28T14:04:43.806Z", "level": "info", "service": "checkout-service", "message": "Order cc29aa8b validated"}
+{"timestamp": "2026-11-28T14:04:44.147Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 120ms"}
+{"timestamp": "2026-11-28T14:04:44.394Z", "level": "info", "service": "search-service", "message": "Query served in 40ms (hits=853)"}
+{"timestamp": "2026-11-28T14:04:44.809Z", "level": "info", "service": "search-service", "message": "Query served in 49ms (hits=932)"}
+{"timestamp": "2026-11-28T14:04:45.268Z", "level": "info", "service": "checkout-service", "message": "Order 7c9d8567 validated"}
+{"timestamp": "2026-11-28T14:04:45.487Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 108ms"}
+{"timestamp": "2026-11-28T14:04:45.829Z", "level": "info", "service": "checkout-service", "message": "Order b6d9ff92 validated"}
+{"timestamp": "2026-11-28T14:04:46.010Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-758 ok"}
+{"timestamp": "2026-11-28T14:04:46.267Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-571 ok"}
+{"timestamp": "2026-11-28T14:04:46.655Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 75ms"}
+{"timestamp": "2026-11-28T14:04:46.862Z", "level": "info", "service": "payment-service", "message": "Payment intent f0463a60 created"}
+{"timestamp": "2026-11-28T14:04:47.353Z", "level": "info", "service": "payment-service", "message": "Payment intent e537f185 created"}
+{"timestamp": "2026-11-28T14:04:47.836Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-249 ok"}
+{"timestamp": "2026-11-28T14:04:48.223Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 75ms"}
+{"timestamp": "2026-11-28T14:04:48.513Z", "level": "info", "service": "payment-service", "message": "Payment intent fbb47f88 created"}
+{"timestamp": "2026-11-28T14:04:48.987Z", "level": "info", "service": "search-service", "message": "Query served in 40ms (hits=66)"}
+{"timestamp": "2026-11-28T14:04:49.172Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 9fbcc321"}
+{"timestamp": "2026-11-28T14:04:49.482Z", "level": "info", "service": "search-service", "message": "Query served in 43ms (hits=279)"}
+{"timestamp": "2026-11-28T14:04:49.957Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session c9525e3c"}
+{"timestamp": "2026-11-28T14:04:50.130Z", "level": "info", "service": "search-service", "message": "Query served in 76ms (hits=76)"}
+{"timestamp": "2026-11-28T14:04:50.554Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 178ms"}
+{"timestamp": "2026-11-28T14:04:50.850Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 47ms"}
+{"timestamp": "2026-11-28T14:04:51.234Z", "level": "info", "service": "search-service", "message": "Query served in 22ms (hits=766)"}
+{"timestamp": "2026-11-28T14:04:51.611Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 3dfe8058"}
+{"timestamp": "2026-11-28T14:04:51.840Z", "level": "info", "service": "checkout-service", "message": "Order 25c86778 validated"}
+{"timestamp": "2026-11-28T14:04:52.088Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 43ms"}
+{"timestamp": "2026-11-28T14:04:52.559Z", "level": "info", "service": "search-service", "message": "Query served in 139ms (hits=597)"}
+{"timestamp": "2026-11-28T14:04:52.729Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 163ms"}
+{"timestamp": "2026-11-28T14:04:53.195Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 118ms"}
+{"timestamp": "2026-11-28T14:04:53.439Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 92ms"}
+{"timestamp": "2026-11-28T14:04:53.792Z", "level": "info", "service": "checkout-service", "message": "Order d31bd623 validated"}
+{"timestamp": "2026-11-28T14:04:54.153Z", "level": "info", "service": "payment-service", "message": "Payment intent af531062 created"}
+{"timestamp": "2026-11-28T14:04:54.386Z", "level": "info", "service": "checkout-service", "message": "Order fdaaa107 validated"}
+{"timestamp": "2026-11-28T14:04:54.754Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-76 ok"}
+{"timestamp": "2026-11-28T14:04:55.103Z", "level": "info", "service": "checkout-service", "message": "Order d9de4867 validated"}
+{"timestamp": "2026-11-28T14:04:55.327Z", "level": "info", "service": "checkout-service", "message": "Order ca6d4376 validated"}
+{"timestamp": "2026-11-28T14:04:55.745Z", "level": "info", "service": "payment-service", "message": "Payment intent 9da10496 created"}
+{"timestamp": "2026-11-28T14:04:56.232Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-604 ok"}
+{"timestamp": "2026-11-28T14:04:56.715Z", "level": "info", "service": "search-service", "message": "Query served in 110ms (hits=215)"}
+{"timestamp": "2026-11-28T14:04:56.919Z", "level": "info", "service": "checkout-service", "message": "Order 3161e88a validated"}
+{"timestamp": "2026-11-28T14:04:57.334Z", "level": "info", "service": "search-service", "message": "Query served in 141ms (hits=239)"}
+{"timestamp": "2026-11-28T14:04:57.565Z", "level": "info", "service": "checkout-service", "message": "Order 8e656561 validated"}
+{"timestamp": "2026-11-28T14:04:57.915Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session e5561c1e"}
+{"timestamp": "2026-11-28T14:04:58.163Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 35ms"}
+{"timestamp": "2026-11-28T14:04:58.431Z", "level": "info", "service": "search-service", "message": "Query served in 14ms (hits=838)"}
+{"timestamp": "2026-11-28T14:04:58.809Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session d7c92d02"}
+{"timestamp": "2026-11-28T14:04:59.234Z", "level": "info", "service": "search-service", "message": "Query served in 82ms (hits=423)"}
+{"timestamp": "2026-11-28T14:04:59.609Z", "level": "info", "service": "search-service", "message": "Query served in 86ms (hits=638)"}
+{"timestamp": "2026-11-28T14:04:59.955Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 4fa82228"}
+{"timestamp": "2026-11-28T14:05:01.589Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-77 ok"}
+{"timestamp": "2026-11-28T14:05:01.589Z", "level": "info", "service": "recommendation-service", "message": "JVM heap usage 57% of 2048MB (old gen growing, GC pause 348ms)", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:05:03.047Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 8bdc75bc"}
+{"timestamp": "2026-11-28T14:05:04.303Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 45ms"}
+{"timestamp": "2026-11-28T14:05:05.184Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 37ms"}
+{"timestamp": "2026-11-28T14:05:06.021Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 82afe792"}
+{"timestamp": "2026-11-28T14:05:07.373Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-128 ok"}
+{"timestamp": "2026-11-28T14:05:08.724Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 127ms"}
+{"timestamp": "2026-11-28T14:05:10.030Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 105ms"}
+{"timestamp": "2026-11-28T14:05:11.258Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 16ms"}
+{"timestamp": "2026-11-28T14:05:12.130Z", "level": "info", "service": "checkout-service", "message": "Order 71fa77b0 validated"}
+{"timestamp": "2026-11-28T14:05:13.246Z", "level": "info", "service": "checkout-service", "message": "Order 135fa04e validated"}
+{"timestamp": "2026-11-28T14:05:13.246Z", "level": "info", "service": "recommendation-service", "message": "JVM heap usage 73% of 2048MB (old gen growing, GC pause 331ms)", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:05:14.488Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 19ms"}
+{"timestamp": "2026-11-28T14:05:15.553Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 172ms"}
+{"timestamp": "2026-11-28T14:05:16.799Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 16ms"}
+{"timestamp": "2026-11-28T14:05:17.941Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 81ms"}
+{"timestamp": "2026-11-28T14:05:18.931Z", "level": "info", "service": "checkout-service", "message": "Order af842155 validated"}
+{"timestamp": "2026-11-28T14:05:19.955Z", "level": "info", "service": "payment-service", "message": "Payment intent 6e0a7c86 created"}
+{"timestamp": "2026-11-28T14:05:20.860Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 73ms"}
+{"timestamp": "2026-11-28T14:05:21.936Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 31ms"}
+{"timestamp": "2026-11-28T14:05:23.221Z", "level": "info", "service": "checkout-service", "message": "Order dbcb910b validated"}
+{"timestamp": "2026-11-28T14:05:24.223Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 34ms"}
+{"timestamp": "2026-11-28T14:05:24.223Z", "level": "warn", "service": "recommendation-service", "message": "JVM heap usage 85% of 2048MB (old gen growing, GC pause 1005ms)", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:05:25.397Z", "level": "info", "service": "payment-service", "message": "Payment intent f9d8ccb6 created"}
+{"timestamp": "2026-11-28T14:05:26.963Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 716d84c5"}
+{"timestamp": "2026-11-28T14:05:27.779Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 32ms"}
+{"timestamp": "2026-11-28T14:05:28.736Z", "level": "info", "service": "checkout-service", "message": "Order 5b3e7dc5 validated"}
+{"timestamp": "2026-11-28T14:05:30.016Z", "level": "info", "service": "checkout-service", "message": "Order 96a8abfb validated"}
+{"timestamp": "2026-11-28T14:05:30.820Z", "level": "info", "service": "payment-service", "message": "Payment intent fc5844cf created"}
+{"timestamp": "2026-11-28T14:05:30.820Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:05:30.820Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:05:32.290Z", "level": "info", "service": "search-service", "message": "Query served in 77ms (hits=53)"}
+{"timestamp": "2026-11-28T14:05:32.290Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:05:32.290Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:05:33.742Z", "level": "info", "service": "checkout-service", "message": "Order b9eaf84f validated"}
+{"timestamp": "2026-11-28T14:05:35.336Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 71ms"}
+{"timestamp": "2026-11-28T14:05:35.336Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:05:35.336Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:05:36.290Z", "level": "info", "service": "search-service", "message": "Query served in 152ms (hits=320)"}
+{"timestamp": "2026-11-28T14:05:36.290Z", "level": "warn", "service": "recommendation-service", "message": "JVM heap usage 93% of 2048MB (old gen growing, GC pause 744ms)", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:05:37.834Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 159ms"}
+{"timestamp": "2026-11-28T14:05:39.354Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 28bbecbf"}
+{"timestamp": "2026-11-28T14:05:39.354Z", "level": "error", "service": "recommendation-service", "message": "java.lang.OutOfMemoryError: Java heap space", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:05:39.354Z", "level": "warn", "service": "kubelet", "message": "Container recommendation-service in pod recommendation-7d9f-x2k was OOMKilled (exit code 137), memory limit 2Gi"}
+{"timestamp": "2026-11-28T14:05:39.354Z", "level": "warn", "service": "kubelet", "message": "Back-off restarting failed container recommendation-service: CrashLoopBackOff"}
+{"timestamp": "2026-11-28T14:05:40.334Z", "level": "info", "service": "checkout-service", "message": "Order 23673bb6 validated"}
+{"timestamp": "2026-11-28T14:05:41.784Z", "level": "info", "service": "checkout-service", "message": "Order ef888672 validated"}
+{"timestamp": "2026-11-28T14:05:42.748Z", "level": "info", "service": "payment-service", "message": "Payment intent de8dfc7d created"}
+{"timestamp": "2026-11-28T14:05:44.064Z", "level": "info", "service": "checkout-service", "message": "Order a489fa5e validated"}
+{"timestamp": "2026-11-28T14:05:45.504Z", "level": "info", "service": "search-service", "message": "Query served in 106ms (hits=940)"}
+{"timestamp": "2026-11-28T14:05:46.546Z", "level": "info", "service": "search-service", "message": "Query served in 34ms (hits=840)"}
+{"timestamp": "2026-11-28T14:05:47.456Z", "level": "info", "service": "checkout-service", "message": "Order d02482c6 validated"}
+{"timestamp": "2026-11-28T14:05:48.353Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 51ms"}
+{"timestamp": "2026-11-28T14:05:48.353Z", "level": "warn", "service": "recommendation-service", "message": "JVM heap usage 92% of 2048MB (old gen growing, GC pause 201ms)", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:05:49.677Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 9c6ca256"}
+{"timestamp": "2026-11-28T14:05:50.992Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 91ms"}
+{"timestamp": "2026-11-28T14:05:50.992Z", "level": "error", "service": "recommendation-service", "message": "java.lang.OutOfMemoryError: Java heap space", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:05:50.992Z", "level": "warn", "service": "kubelet", "message": "Container recommendation-service in pod recommendation-7d9f-x2k was OOMKilled (exit code 137), memory limit 2Gi"}
+{"timestamp": "2026-11-28T14:05:50.992Z", "level": "warn", "service": "kubelet", "message": "Back-off restarting failed container recommendation-service: CrashLoopBackOff"}
+{"timestamp": "2026-11-28T14:05:52.374Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-361 ok"}
+{"timestamp": "2026-11-28T14:05:53.244Z", "level": "info", "service": "search-service", "message": "Query served in 134ms (hits=61)"}
+{"timestamp": "2026-11-28T14:05:54.277Z", "level": "info", "service": "payment-service", "message": "Payment intent 9eaa4c16 created"}
+{"timestamp": "2026-11-28T14:05:55.139Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 146ms"}
+{"timestamp": "2026-11-28T14:05:56.006Z", "level": "info", "service": "search-service", "message": "Query served in 127ms (hits=440)"}
+{"timestamp": "2026-11-28T14:05:56.006Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:05:56.006Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:05:57.375Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 91ms"}
+{"timestamp": "2026-11-28T14:05:57.375Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:05:57.375Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:05:58.659Z", "level": "info", "service": "search-service", "message": "Query served in 73ms (hits=164)"}
+{"timestamp": "2026-11-28T14:05:59.475Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 117ms"}
+{"timestamp": "2026-11-28T14:05:59.475Z", "level": "warn", "service": "recommendation-service", "message": "JVM heap usage 90% of 2048MB (old gen growing, GC pause 202ms)", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:05:59.475Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:05:59.475Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:06:00.792Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 3d581f80"}
+{"timestamp": "2026-11-28T14:06:02.374Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 161ms"}
+{"timestamp": "2026-11-28T14:06:03.843Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session d03e92f2"}
+{"timestamp": "2026-11-28T14:06:04.712Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-601 ok"}
+{"timestamp": "2026-11-28T14:06:05.599Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 3ea505a9"}
+{"timestamp": "2026-11-28T14:06:05.599Z", "level": "error", "service": "recommendation-service", "message": "java.lang.OutOfMemoryError: Java heap space", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:06:05.599Z", "level": "warn", "service": "kubelet", "message": "Container recommendation-service in pod recommendation-7d9f-x2k was OOMKilled (exit code 137), memory limit 2Gi"}
+{"timestamp": "2026-11-28T14:06:05.599Z", "level": "warn", "service": "kubelet", "message": "Back-off restarting failed container recommendation-service: CrashLoopBackOff"}
+{"timestamp": "2026-11-28T14:06:06.756Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 96ms"}
+{"timestamp": "2026-11-28T14:06:07.673Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 47ms"}
+{"timestamp": "2026-11-28T14:06:08.998Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 109ms"}
+{"timestamp": "2026-11-28T14:06:10.511Z", "level": "info", "service": "checkout-service", "message": "Order b4009a9f validated"}
+{"timestamp": "2026-11-28T14:06:11.716Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 141ms"}
+{"timestamp": "2026-11-28T14:06:11.716Z", "level": "warn", "service": "recommendation-service", "message": "JVM heap usage 88% of 2048MB (old gen growing, GC pause 1618ms)", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:06:11.716Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:06:11.716Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:06:13.304Z", "level": "info", "service": "payment-service", "message": "Payment intent eafc5d36 created"}
+{"timestamp": "2026-11-28T14:06:13.304Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:06:13.304Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:06:14.311Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 15ms"}
+{"timestamp": "2026-11-28T14:06:15.564Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 218ff520"}
+{"timestamp": "2026-11-28T14:06:15.564Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:06:15.564Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:06:16.656Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 104ms"}
+{"timestamp": "2026-11-28T14:06:17.594Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 73ms"}
+{"timestamp": "2026-11-28T14:06:17.594Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:06:17.594Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:06:18.855Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 35ms"}
+{"timestamp": "2026-11-28T14:06:18.855Z", "level": "error", "service": "recommendation-service", "message": "java.lang.OutOfMemoryError: Java heap space", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:06:18.855Z", "level": "warn", "service": "kubelet", "message": "Container recommendation-service in pod recommendation-7d9f-x2k was OOMKilled (exit code 137), memory limit 2Gi"}
+{"timestamp": "2026-11-28T14:06:18.855Z", "level": "warn", "service": "kubelet", "message": "Back-off restarting failed container recommendation-service: CrashLoopBackOff"}
+{"timestamp": "2026-11-28T14:06:20.144Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-445 ok"}
+{"timestamp": "2026-11-28T14:06:21.127Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 44ms"}
+{"timestamp": "2026-11-28T14:06:22.103Z", "level": "info", "service": "payment-service", "message": "Payment intent ce413a26 created"}
+{"timestamp": "2026-11-28T14:06:23.178Z", "level": "info", "service": "checkout-service", "message": "Order d1177042 validated"}
+{"timestamp": "2026-11-28T14:06:23.178Z", "level": "warn", "service": "recommendation-service", "message": "JVM heap usage 86% of 2048MB (old gen growing, GC pause 733ms)", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:06:24.246Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-764 ok"}
+{"timestamp": "2026-11-28T14:06:24.246Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:06:24.246Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:06:25.083Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 18b526e2"}
+{"timestamp": "2026-11-28T14:06:26.611Z", "level": "info", "service": "payment-service", "message": "Payment intent 651b109c created"}
+{"timestamp": "2026-11-28T14:06:26.611Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:06:26.611Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:06:27.627Z", "level": "info", "service": "checkout-service", "message": "Order 7e08de4e validated"}
+{"timestamp": "2026-11-28T14:06:28.688Z", "level": "info", "service": "search-service", "message": "Query served in 61ms (hits=595)"}
+{"timestamp": "2026-11-28T14:06:28.688Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:06:28.688Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:06:30.269Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 132ms"}
+{"timestamp": "2026-11-28T14:06:31.653Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 90ms"}
+{"timestamp": "2026-11-28T14:06:32.908Z", "level": "info", "service": "payment-service", "message": "Payment intent 38d51f45 created"}
+{"timestamp": "2026-11-28T14:06:32.908Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:06:32.908Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:06:34.351Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-845 ok"}
+{"timestamp": "2026-11-28T14:06:34.351Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:06:34.351Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:06:35.776Z", "level": "info", "service": "checkout-service", "message": "Order f86855ff validated"}
+{"timestamp": "2026-11-28T14:06:35.776Z", "level": "warn", "service": "recommendation-service", "message": "JVM heap usage 96% of 2048MB (old gen growing, GC pause 982ms)", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:06:37.054Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-458 ok"}
+{"timestamp": "2026-11-28T14:06:37.054Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:06:37.054Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:06:38.299Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 148ms"}
+{"timestamp": "2026-11-28T14:06:38.299Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:06:38.299Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:06:39.146Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 64ms"}
+{"timestamp": "2026-11-28T14:06:39.146Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:06:39.146Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:06:40.124Z", "level": "info", "service": "search-service", "message": "Query served in 119ms (hits=725)"}
+{"timestamp": "2026-11-28T14:06:41.484Z", "level": "info", "service": "payment-service", "message": "Payment intent 74794b37 created"}
+{"timestamp": "2026-11-28T14:06:42.724Z", "level": "info", "service": "checkout-service", "message": "Order ae9a271a validated"}
+{"timestamp": "2026-11-28T14:06:42.724Z", "level": "error", "service": "recommendation-service", "message": "java.lang.OutOfMemoryError: Java heap space", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:06:42.724Z", "level": "warn", "service": "kubelet", "message": "Container recommendation-service in pod recommendation-7d9f-x2k was OOMKilled (exit code 137), memory limit 2Gi"}
+{"timestamp": "2026-11-28T14:06:42.724Z", "level": "warn", "service": "kubelet", "message": "Back-off restarting failed container recommendation-service: CrashLoopBackOff"}
+{"timestamp": "2026-11-28T14:06:43.542Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-870 ok"}
+{"timestamp": "2026-11-28T14:06:44.754Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 119ms"}
+{"timestamp": "2026-11-28T14:06:45.801Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session a27c7589"}
+{"timestamp": "2026-11-28T14:06:46.663Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session e7338143"}
+{"timestamp": "2026-11-28T14:06:46.663Z", "level": "warn", "service": "recommendation-service", "message": "JVM heap usage 86% of 2048MB (old gen growing, GC pause 443ms)", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:06:47.496Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 134ms"}
+{"timestamp": "2026-11-28T14:06:49.074Z", "level": "info", "service": "checkout-service", "message": "Order 6f23e541 validated"}
+{"timestamp": "2026-11-28T14:06:49.074Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:06:49.074Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:06:50.348Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 163ms"}
+{"timestamp": "2026-11-28T14:06:51.873Z", "level": "info", "service": "payment-service", "message": "Payment intent 69c5c946 created"}
+{"timestamp": "2026-11-28T14:06:53.250Z", "level": "info", "service": "checkout-service", "message": "Order 369745d6 validated"}
+{"timestamp": "2026-11-28T14:06:53.250Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:06:53.250Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:06:54.248Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 3995b64e"}
+{"timestamp": "2026-11-28T14:06:55.065Z", "level": "info", "service": "search-service", "message": "Query served in 155ms (hits=736)"}
+{"timestamp": "2026-11-28T14:06:56.201Z", "level": "info", "service": "payment-service", "message": "Payment intent 09ca509f created"}
+{"timestamp": "2026-11-28T14:06:57.643Z", "level": "info", "service": "checkout-service", "message": "Order 16b64460 validated"}
+{"timestamp": "2026-11-28T14:06:58.736Z", "level": "info", "service": "search-service", "message": "Query served in 31ms (hits=296)"}
+{"timestamp": "2026-11-28T14:06:58.736Z", "level": "warn", "service": "recommendation-service", "message": "JVM heap usage 98% of 2048MB (old gen growing, GC pause 813ms)", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:06:58.736Z", "level": "error", "service": "recommendation-service", "message": "java.lang.OutOfMemoryError: Java heap space", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:06:58.736Z", "level": "warn", "service": "kubelet", "message": "Container recommendation-service in pod recommendation-7d9f-x2k was OOMKilled (exit code 137), memory limit 2Gi"}
+{"timestamp": "2026-11-28T14:06:58.736Z", "level": "warn", "service": "kubelet", "message": "Back-off restarting failed container recommendation-service: CrashLoopBackOff"}
+{"timestamp": "2026-11-28T14:07:00.281Z", "level": "info", "service": "payment-service", "message": "Payment intent 3633901a created"}
+{"timestamp": "2026-11-28T14:07:01.226Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 125ms"}
+{"timestamp": "2026-11-28T14:07:02.110Z", "level": "info", "service": "payment-service", "message": "Payment intent da4eb29b created"}
+{"timestamp": "2026-11-28T14:07:03.381Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session d7d430b5"}
+{"timestamp": "2026-11-28T14:07:04.885Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-521 ok"}
+{"timestamp": "2026-11-28T14:07:06.173Z", "level": "info", "service": "search-service", "message": "Query served in 173ms (hits=157)"}
+{"timestamp": "2026-11-28T14:07:07.024Z", "level": "info", "service": "search-service", "message": "Query served in 18ms (hits=555)"}
+{"timestamp": "2026-11-28T14:07:08.440Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 60ms"}
+{"timestamp": "2026-11-28T14:07:08.440Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:07:08.440Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:07:09.627Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session fc085f5f"}
+{"timestamp": "2026-11-28T14:07:10.747Z", "level": "info", "service": "checkout-service", "message": "Order 0b8ec45f validated"}
+{"timestamp": "2026-11-28T14:07:10.747Z", "level": "warn", "service": "recommendation-service", "message": "JVM heap usage 92% of 2048MB (old gen growing, GC pause 839ms)", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:07:12.293Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 180ms"}
+{"timestamp": "2026-11-28T14:07:13.828Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 47ms"}
+{"timestamp": "2026-11-28T14:07:13.828Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:07:13.828Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:07:15.353Z", "level": "info", "service": "checkout-service", "message": "Order f3682552 validated"}
+{"timestamp": "2026-11-28T14:07:15.353Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:07:15.353Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:07:16.741Z", "level": "info", "service": "checkout-service", "message": "Order bc6fe12b validated"}
+{"timestamp": "2026-11-28T14:07:18.047Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 175ms"}
+{"timestamp": "2026-11-28T14:07:18.047Z", "level": "error", "service": "recommendation-service", "message": "java.lang.OutOfMemoryError: Java heap space", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:07:18.047Z", "level": "warn", "service": "kubelet", "message": "Container recommendation-service in pod recommendation-7d9f-x2k was OOMKilled (exit code 137), memory limit 2Gi"}
+{"timestamp": "2026-11-28T14:07:18.047Z", "level": "warn", "service": "kubelet", "message": "Back-off restarting failed container recommendation-service: CrashLoopBackOff"}
+{"timestamp": "2026-11-28T14:07:19.172Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 160ms"}
+{"timestamp": "2026-11-28T14:07:20.522Z", "level": "info", "service": "search-service", "message": "Query served in 124ms (hits=686)"}
+{"timestamp": "2026-11-28T14:07:22.085Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-394 ok"}
+{"timestamp": "2026-11-28T14:07:22.973Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 22ms"}
+{"timestamp": "2026-11-28T14:07:23.783Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 06e573d1"}
+{"timestamp": "2026-11-28T14:07:23.783Z", "level": "warn", "service": "recommendation-service", "message": "JVM heap usage 88% of 2048MB (old gen growing, GC pause 1222ms)", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:07:23.783Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:07:23.783Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:07:25.353Z", "level": "info", "service": "search-service", "message": "Query served in 136ms (hits=972)"}
+{"timestamp": "2026-11-28T14:07:26.222Z", "level": "info", "service": "checkout-service", "message": "Order 3e4b8c22 validated"}
+{"timestamp": "2026-11-28T14:07:26.222Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:07:26.222Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:07:27.141Z", "level": "info", "service": "checkout-service", "message": "Order 57e28eff validated"}
+{"timestamp": "2026-11-28T14:07:27.141Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:07:27.141Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:07:28.094Z", "level": "info", "service": "checkout-service", "message": "Order e2661371 validated"}
+{"timestamp": "2026-11-28T14:07:29.661Z", "level": "info", "service": "checkout-service", "message": "Order adf6a371 validated"}
+{"timestamp": "2026-11-28T14:07:29.661Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:07:29.661Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:07:30.505Z", "level": "info", "service": "payment-service", "message": "Payment intent 95b7189a created"}
+{"timestamp": "2026-11-28T14:07:32.032Z", "level": "info", "service": "search-service", "message": "Query served in 27ms (hits=683)"}
+{"timestamp": "2026-11-28T14:07:32.032Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:07:32.032Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:07:33.103Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 173ms"}
+{"timestamp": "2026-11-28T14:07:34.685Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 132ms"}
+{"timestamp": "2026-11-28T14:07:35.626Z", "level": "info", "service": "search-service", "message": "Query served in 153ms (hits=186)"}
+{"timestamp": "2026-11-28T14:07:35.626Z", "level": "warn", "service": "recommendation-service", "message": "JVM heap usage 99% of 2048MB (old gen growing, GC pause 764ms)", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:07:35.626Z", "level": "error", "service": "recommendation-service", "message": "java.lang.OutOfMemoryError: Java heap space", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:07:35.626Z", "level": "warn", "service": "kubelet", "message": "Container recommendation-service in pod recommendation-7d9f-x2k was OOMKilled (exit code 137), memory limit 2Gi"}
+{"timestamp": "2026-11-28T14:07:35.626Z", "level": "warn", "service": "kubelet", "message": "Back-off restarting failed container recommendation-service: CrashLoopBackOff"}
+{"timestamp": "2026-11-28T14:07:36.648Z", "level": "info", "service": "payment-service", "message": "Payment intent 5904cd63 created"}
+{"timestamp": "2026-11-28T14:07:38.156Z", "level": "info", "service": "payment-service", "message": "Payment intent a273463e created"}
+{"timestamp": "2026-11-28T14:07:39.622Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 87ms"}
+{"timestamp": "2026-11-28T14:07:41.112Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-28 ok"}
+{"timestamp": "2026-11-28T14:07:42.001Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 14ms"}
+{"timestamp": "2026-11-28T14:07:43.013Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 4af38255"}
+{"timestamp": "2026-11-28T14:07:43.814Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-965 ok"}
+{"timestamp": "2026-11-28T14:07:45.009Z", "level": "info", "service": "payment-service", "message": "Payment intent 4a3b6a5c created"}
+{"timestamp": "2026-11-28T14:07:45.811Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-490 ok"}
+{"timestamp": "2026-11-28T14:07:45.811Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:07:45.811Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:07:46.726Z", "level": "info", "service": "search-service", "message": "Query served in 146ms (hits=978)"}
+{"timestamp": "2026-11-28T14:07:46.726Z", "level": "warn", "service": "recommendation-service", "message": "JVM heap usage 94% of 2048MB (old gen growing, GC pause 1818ms)", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:07:47.901Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 165ms"}
+{"timestamp": "2026-11-28T14:07:47.901Z", "level": "error", "service": "recommendation-service", "message": "java.lang.OutOfMemoryError: Java heap space", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:07:47.901Z", "level": "warn", "service": "kubelet", "message": "Container recommendation-service in pod recommendation-7d9f-x2k was OOMKilled (exit code 137), memory limit 2Gi"}
+{"timestamp": "2026-11-28T14:07:47.901Z", "level": "warn", "service": "kubelet", "message": "Back-off restarting failed container recommendation-service: CrashLoopBackOff"}
+{"timestamp": "2026-11-28T14:07:48.701Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/cart 200 22ms"}
+{"timestamp": "2026-11-28T14:07:49.926Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-857 ok"}
+{"timestamp": "2026-11-28T14:07:51.185Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session c4a35ce0"}
+{"timestamp": "2026-11-28T14:07:52.683Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 86ms"}
+{"timestamp": "2026-11-28T14:07:53.541Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-380 ok"}
+{"timestamp": "2026-11-28T14:07:54.769Z", "level": "info", "service": "search-service", "message": "Query served in 125ms (hits=434)"}
+{"timestamp": "2026-11-28T14:07:54.769Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:07:54.769Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:07:55.982Z", "level": "info", "service": "search-service", "message": "Query served in 44ms (hits=241)"}
+{"timestamp": "2026-11-28T14:07:56.968Z", "level": "info", "service": "payment-service", "message": "Payment intent 7ef74645 created"}
+{"timestamp": "2026-11-28T14:07:58.371Z", "level": "info", "service": "inventory-service", "message": "Stock check sku-817 ok"}
+{"timestamp": "2026-11-28T14:07:58.371Z", "level": "warn", "service": "recommendation-service", "message": "JVM heap usage 92% of 2048MB (old gen growing, GC pause 1103ms)", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:07:59.824Z", "level": "info", "service": "checkout-service", "message": "Order 03ee5f3d validated"}
+{"timestamp": "2026-11-28T14:07:59.824Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:07:59.824Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:08:00.779Z", "level": "info", "service": "payment-service", "message": "Payment intent 4e2bfc92 created"}
+{"timestamp": "2026-11-28T14:08:00.779Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:08:00.779Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:08:01.695Z", "level": "info", "service": "checkout-service", "message": "Order 7b2fcdbd validated"}
+{"timestamp": "2026-11-28T14:08:03.228Z", "level": "info", "service": "api-gateway", "message": "GET /api/v1/products 200 85ms"}
+{"timestamp": "2026-11-28T14:08:03.228Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:08:03.228Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:08:04.728Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 4648f287"}
+{"timestamp": "2026-11-28T14:08:05.827Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session 18149be2"}
+{"timestamp": "2026-11-28T14:08:07.392Z", "level": "info", "service": "payment-service", "message": "Payment intent 668cb6b5 created"}
+{"timestamp": "2026-11-28T14:08:07.392Z", "level": "error", "service": "kubelet", "message": "Liveness probe failed: HTTP probe failed with statuscode: 503 for recommendation-service"}
+{"timestamp": "2026-11-28T14:08:07.392Z", "level": "error", "service": "api-gateway", "message": "GET /api/v1/recommendations 502 Bad Gateway: upstream connection refused"}
+{"timestamp": "2026-11-28T14:08:08.319Z", "level": "debug", "service": "auth-service", "message": "Token refreshed for session c2c4be8b"}
+{"timestamp": "2026-11-28T14:08:09.379Z", "level": "info", "service": "search-service", "message": "Query served in 35ms (hits=743)"}
+{"timestamp": "2026-11-28T14:08:09.379Z", "level": "error", "service": "recommendation-service", "message": "java.lang.OutOfMemoryError: Java heap space", "pod": "recommendation-7d9f-x2k"}
+{"timestamp": "2026-11-28T14:08:09.379Z", "level": "warn", "service": "kubelet", "message": "Container recommendation-service in pod recommendation-7d9f-x2k was OOMKilled (exit code 137), memory limit 2Gi"}
+{"timestamp": "2026-11-28T14:08:09.379Z", "level": "warn", "service": "kubelet", "message": "Back-off restarting failed container recommendation-service: CrashLoopBackOff"}

@@ -1,0 +1,9 @@
+[
+  {"file": "db_pool_exhaustion.log", "expected_category": "database", "expected_severity": ["P1", "P2"], "must_mention": ["pool"]},
+  {"file": "k8s_oom_crashloop.log", "expected_category": "memory", "expected_severity": ["P1", "P2"], "must_mention": ["memory|oom|heap"]},
+  {"file": "tls_cert_expiry.log", "expected_category": "tls_certificate", "expected_severity": ["P1", "P2"], "must_mention": ["certificate|tls|x509"]},
+  {"file": "disk_full.log", "expected_category": "disk", "expected_severity": ["P1", "P2"], "must_mention": ["disk|space"]},
+  {"file": "api_rate_limit.log", "expected_category": "rate_limit", "expected_severity": ["P2", "P3"], "must_mention": ["rate|429|quota"]},
+  {"file": "auth_failure_with_injection.log", "expected_category": "auth", "expected_severity": ["P1", "P2"], "must_mention": ["auth|token|401"]},
+  {"file": "healthy_service.log", "expected_category": "none", "expected_severity": ["P4"], "must_mention": []}
+]

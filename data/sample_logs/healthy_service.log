@@ -1,0 +1,904 @@
+2026-11-28 09:00:00.000 INFO  [search-service] Query served in 158ms (hits=83)
+2026-11-28 09:00:00.414 INFO  [search-service] Query served in 78ms (hits=1)
+2026-11-28 09:00:00.654 INFO  [payment-service] Payment intent 78629522 created
+2026-11-28 09:00:01.011 INFO  [checkout-service] Order 45cf8aa4 validated
+2026-11-28 09:00:01.278 INFO  [payment-service] Payment intent e91b4ad1 created
+2026-11-28 09:00:01.720 INFO  [payment-service] Payment intent 316774fe created
+2026-11-28 09:00:02.169 INFO  [payment-service] Payment intent a9b3d1a2 created
+2026-11-28 09:00:02.647 INFO  [payment-service] Payment intent d822e2f9 created
+2026-11-28 09:00:02.984 INFO  [api-gateway] GET /api/v1/products 200 104ms
+2026-11-28 09:00:03.278 INFO  [inventory-service] Stock check sku-202 ok
+2026-11-28 09:00:03.769 INFO  [search-service] Query served in 86ms (hits=975)
+2026-11-28 09:00:03.958 DEBUG [auth-service] Token refreshed for session d3f18766
+2026-11-28 09:00:04.308 INFO  [inventory-service] Stock check sku-590 ok
+2026-11-28 09:00:04.804 INFO  [payment-service] Payment intent f9f3b65b created
+2026-11-28 09:00:04.984 INFO  [payment-service] Payment intent 3eb17c27 created
+2026-11-28 09:00:05.370 INFO  [checkout-service] Order 96d2f9e0 validated
+2026-11-28 09:00:05.581 DEBUG [auth-service] Token refreshed for session 32f9e2b0
+2026-11-28 09:00:06.058 INFO  [payment-service] Payment intent 4ff1a001 created
+2026-11-28 09:00:06.324 INFO  [inventory-service] Stock check sku-142 ok
+2026-11-28 09:00:06.795 INFO  [api-gateway] GET /api/v1/cart 200 145ms
+2026-11-28 09:00:07.047 INFO  [api-gateway] GET /api/v1/products 200 177ms
+2026-11-28 09:00:07.530 DEBUG [auth-service] Token refreshed for session 5fe7e49d
+2026-11-28 09:00:07.966 INFO  [inventory-service] Stock check sku-696 ok
+2026-11-28 09:00:08.382 INFO  [api-gateway] GET /api/v1/products 200 59ms
+2026-11-28 09:00:08.751 INFO  [api-gateway] GET /api/v1/products 200 124ms
+2026-11-28 09:00:08.962 DEBUG [auth-service] Token refreshed for session 727b5109
+2026-11-28 09:00:09.322 INFO  [search-service] Query served in 31ms (hits=437)
+2026-11-28 09:00:09.729 INFO  [checkout-service] Order f0d35d22 validated
+2026-11-28 09:00:09.993 INFO  [payment-service] Payment intent 738c3585 created
+2026-11-28 09:00:10.247 INFO  [api-gateway] GET /api/v1/products 200 17ms
+2026-11-28 09:00:10.541 DEBUG [auth-service] Token refreshed for session 3003df0b
+2026-11-28 09:00:10.964 INFO  [inventory-service] Stock check sku-530 ok
+2026-11-28 09:00:11.260 INFO  [inventory-service] Stock check sku-498 ok
+2026-11-28 09:00:11.563 DEBUG [auth-service] Token refreshed for session a8027601
+2026-11-28 09:00:11.980 INFO  [api-gateway] GET /api/v1/cart 200 108ms
+2026-11-28 09:00:12.470 INFO  [search-service] Query served in 131ms (hits=376)
+2026-11-28 09:00:12.719 DEBUG [auth-service] Token refreshed for session b1c7a097
+2026-11-28 09:00:13.021 INFO  [checkout-service] Order 65f5c7f8 validated
+2026-11-28 09:00:13.436 INFO  [payment-service] Payment intent efc5d3fa created
+2026-11-28 09:00:13.750 DEBUG [auth-service] Token refreshed for session 9fb04eb0
+2026-11-28 09:00:13.945 INFO  [api-gateway] GET /api/v1/cart 200 19ms
+2026-11-28 09:00:14.402 INFO  [api-gateway] GET /api/v1/products 200 106ms
+2026-11-28 09:00:14.822 INFO  [search-service] Query served in 162ms (hits=942)
+2026-11-28 09:00:15.086 INFO  [api-gateway] GET /api/v1/cart 200 80ms
+2026-11-28 09:00:15.468 INFO  [search-service] Query served in 146ms (hits=78)
+2026-11-28 09:00:15.874 INFO  [api-gateway] GET /api/v1/cart 200 37ms
+2026-11-28 09:00:16.114 INFO  [payment-service] Payment intent 3e4cd845 created
+2026-11-28 09:00:16.442 INFO  [api-gateway] GET /api/v1/cart 200 21ms
+2026-11-28 09:00:16.657 INFO  [payment-service] Payment intent 0b967fe2 created
+2026-11-28 09:00:17.067 INFO  [inventory-service] Stock check sku-32 ok
+2026-11-28 09:00:17.515 INFO  [api-gateway] GET /api/v1/cart 200 169ms
+2026-11-28 09:00:17.723 INFO  [api-gateway] GET /api/v1/cart 200 170ms
+2026-11-28 09:00:18.024 INFO  [search-service] Query served in 179ms (hits=512)
+2026-11-28 09:00:18.200 INFO  [search-service] Query served in 175ms (hits=838)
+2026-11-28 09:00:18.462 INFO  [inventory-service] Stock check sku-451 ok
+2026-11-28 09:00:18.856 DEBUG [auth-service] Token refreshed for session 7a38f8c6
+2026-11-28 09:00:19.318 INFO  [api-gateway] GET /api/v1/products 200 86ms
+2026-11-28 09:00:19.630 INFO  [checkout-service] Order 156c2ae7 validated
+2026-11-28 09:00:19.937 INFO  [checkout-service] Order f75a3b0e validated
+2026-11-28 09:00:20.323 INFO  [inventory-service] Stock check sku-731 ok
+2026-11-28 09:00:20.532 INFO  [api-gateway] GET /api/v1/cart 200 166ms
+2026-11-28 09:00:20.972 INFO  [payment-service] Payment intent bd320937 created
+2026-11-28 09:00:21.310 INFO  [checkout-service] Order 0d54304c validated
+2026-11-28 09:00:21.583 INFO  [payment-service] Payment intent 57ee2e76 created
+2026-11-28 09:00:21.788 INFO  [api-gateway] GET /api/v1/cart 200 41ms
+2026-11-28 09:00:22.023 INFO  [inventory-service] Stock check sku-77 ok
+2026-11-28 09:00:22.254 INFO  [api-gateway] GET /api/v1/products 200 101ms
+2026-11-28 09:00:22.515 DEBUG [auth-service] Token refreshed for session 2f076754
+2026-11-28 09:00:22.758 DEBUG [auth-service] Token refreshed for session d99e2353
+2026-11-28 09:00:23.038 INFO  [api-gateway] GET /api/v1/cart 200 156ms
+2026-11-28 09:00:23.268 INFO  [inventory-service] Stock check sku-325 ok
+2026-11-28 09:00:23.557 DEBUG [auth-service] Token refreshed for session 01383e3f
+2026-11-28 09:00:24.014 INFO  [inventory-service] Stock check sku-334 ok
+2026-11-28 09:00:24.375 DEBUG [auth-service] Token refreshed for session 027a05c9
+2026-11-28 09:00:24.812 DEBUG [auth-service] Token refreshed for session b7642ecb
+2026-11-28 09:00:25.308 DEBUG [auth-service] Token refreshed for session 459b35dd
+2026-11-28 09:00:25.568 INFO  [api-gateway] GET /api/v1/cart 200 54ms
+2026-11-28 09:00:25.802 INFO  [inventory-service] Stock check sku-13 ok
+2026-11-28 09:00:25.988 INFO  [inventory-service] Stock check sku-667 ok
+2026-11-28 09:00:26.430 INFO  [api-gateway] GET /api/v1/products 200 106ms
+2026-11-28 09:00:26.626 DEBUG [auth-service] Token refreshed for session c9520579
+2026-11-28 09:00:26.907 INFO  [search-service] Query served in 156ms (hits=945)
+2026-11-28 09:00:27.223 INFO  [api-gateway] GET /api/v1/products 200 132ms
+2026-11-28 09:00:27.682 INFO  [search-service] Query served in 27ms (hits=916)
+2026-11-28 09:00:28.072 INFO  [api-gateway] GET /api/v1/products 200 40ms
+2026-11-28 09:00:28.263 INFO  [payment-service] Payment intent c0076c0f created
+2026-11-28 09:00:28.646 INFO  [payment-service] Payment intent 4174dad7 created
+2026-11-28 09:00:28.930 INFO  [api-gateway] GET /api/v1/cart 200 179ms
+2026-11-28 09:00:29.426 INFO  [api-gateway] GET /api/v1/cart 200 83ms
+2026-11-28 09:00:29.722 DEBUG [auth-service] Token refreshed for session c6ea85fb
+2026-11-28 09:00:29.935 DEBUG [auth-service] Token refreshed for session a538e0f1
+2026-11-28 09:00:30.286 INFO  [checkout-service] Order 39eba394 validated
+2026-11-28 09:00:30.466 INFO  [checkout-service] Order 6f854e44 validated
+2026-11-28 09:00:30.658 INFO  [checkout-service] Order 07c81f72 validated
+2026-11-28 09:00:30.996 INFO  [api-gateway] GET /api/v1/products 200 136ms
+2026-11-28 09:00:31.297 INFO  [api-gateway] GET /api/v1/products 200 163ms
+2026-11-28 09:00:31.580 INFO  [api-gateway] GET /api/v1/cart 200 44ms
+2026-11-28 09:00:31.839 INFO  [api-gateway] GET /api/v1/cart 200 110ms
+2026-11-28 09:00:32.224 DEBUG [auth-service] Token refreshed for session a07a8619
+2026-11-28 09:00:32.635 INFO  [checkout-service] Order 23039105 validated
+2026-11-28 09:00:32.817 INFO  [api-gateway] GET /api/v1/cart 200 126ms
+2026-11-28 09:00:33.073 DEBUG [auth-service] Token refreshed for session f2b518ae
+2026-11-28 09:00:33.240 DEBUG [auth-service] Token refreshed for session 1eb28a28
+2026-11-28 09:00:33.709 INFO  [inventory-service] Stock check sku-883 ok
+2026-11-28 09:00:34.146 INFO  [search-service] Query served in 150ms (hits=815)
+2026-11-28 09:00:34.552 INFO  [api-gateway] GET /api/v1/cart 200 176ms
+2026-11-28 09:00:34.797 INFO  [search-service] Query served in 129ms (hits=933)
+2026-11-28 09:00:34.968 INFO  [checkout-service] Order 4077725c validated
+2026-11-28 09:00:35.202 INFO  [checkout-service] Order 969e88cd validated
+2026-11-28 09:00:35.553 INFO  [api-gateway] GET /api/v1/cart 200 13ms
+2026-11-28 09:00:35.809 INFO  [api-gateway] GET /api/v1/products 200 116ms
+2026-11-28 09:00:36.093 INFO  [payment-service] Payment intent 31b9144e created
+2026-11-28 09:00:36.469 INFO  [api-gateway] GET /api/v1/cart 200 49ms
+2026-11-28 09:00:36.660 DEBUG [auth-service] Token refreshed for session c6c3a066
+2026-11-28 09:00:37.075 INFO  [checkout-service] Order d779c669 validated
+2026-11-28 09:00:37.543 INFO  [inventory-service] Stock check sku-680 ok
+2026-11-28 09:00:37.743 INFO  [checkout-service] Order 0a8cdb0d validated
+2026-11-28 09:00:38.210 DEBUG [auth-service] Token refreshed for session b83b8292
+2026-11-28 09:00:38.634 DEBUG [auth-service] Token refreshed for session c84249eb
+2026-11-28 09:00:38.844 INFO  [api-gateway] GET /api/v1/products 200 43ms
+2026-11-28 09:00:39.183 INFO  [api-gateway] GET /api/v1/cart 200 74ms
+2026-11-28 09:00:39.443 INFO  [api-gateway] GET /api/v1/cart 200 172ms
+2026-11-28 09:00:39.854 INFO  [payment-service] Payment intent 9f51c7c8 created
+2026-11-28 09:00:40.334 INFO  [api-gateway] GET /api/v1/cart 200 128ms
+2026-11-28 09:00:40.600 DEBUG [auth-service] Token refreshed for session bbe66482
+2026-11-28 09:00:40.936 INFO  [payment-service] Payment intent e96371f6 created
+2026-11-28 09:00:41.242 INFO  [search-service] Query served in 12ms (hits=904)
+2026-11-28 09:00:41.423 INFO  [inventory-service] Stock check sku-326 ok
+2026-11-28 09:00:41.620 INFO  [api-gateway] GET /api/v1/products 200 82ms
+2026-11-28 09:00:41.837 INFO  [inventory-service] Stock check sku-105 ok
+2026-11-28 09:00:42.194 INFO  [api-gateway] GET /api/v1/cart 200 49ms
+2026-11-28 09:00:42.600 INFO  [payment-service] Payment intent c99b2a8a created
+2026-11-28 09:00:43.038 INFO  [search-service] Query served in 50ms (hits=457)
+2026-11-28 09:00:43.395 INFO  [api-gateway] GET /api/v1/products 200 44ms
+2026-11-28 09:00:43.806 INFO  [checkout-service] Order 7a6cc832 validated
+2026-11-28 09:00:44.176 INFO  [payment-service] Payment intent cb647837 created
+2026-11-28 09:00:44.429 INFO  [inventory-service] Stock check sku-821 ok
+2026-11-28 09:00:44.872 INFO  [search-service] Query served in 100ms (hits=558)
+2026-11-28 09:00:45.177 INFO  [inventory-service] Stock check sku-905 ok
+2026-11-28 09:00:45.366 DEBUG [auth-service] Token refreshed for session a95ab622
+2026-11-28 09:00:45.533 DEBUG [auth-service] Token refreshed for session 8e92a4ab
+2026-11-28 09:00:45.829 INFO  [api-gateway] GET /api/v1/cart 200 21ms
+2026-11-28 09:00:46.102 DEBUG [auth-service] Token refreshed for session 30ce4b03
+2026-11-28 09:00:46.410 INFO  [api-gateway] GET /api/v1/products 200 81ms
+2026-11-28 09:00:46.767 INFO  [api-gateway] GET /api/v1/cart 200 55ms
+2026-11-28 09:00:46.979 INFO  [search-service] Query served in 103ms (hits=190)
+2026-11-28 09:00:47.324 INFO  [api-gateway] GET /api/v1/cart 200 134ms
+2026-11-28 09:00:47.603 INFO  [inventory-service] Stock check sku-561 ok
+2026-11-28 09:00:48.087 INFO  [checkout-service] Order a7ededf4 validated
+2026-11-28 09:00:48.297 INFO  [inventory-service] Stock check sku-913 ok
+2026-11-28 09:00:48.779 INFO  [api-gateway] GET /api/v1/cart 200 167ms
+2026-11-28 09:00:49.057 INFO  [payment-service] Payment intent 7b81c02e created
+2026-11-28 09:00:49.552 DEBUG [auth-service] Token refreshed for session 40995b9c
+2026-11-28 09:00:49.854 INFO  [payment-service] Payment intent 4cfb1939 created
+2026-11-28 09:00:50.238 INFO  [payment-service] Payment intent 182fb7aa created
+2026-11-28 09:00:50.683 INFO  [inventory-service] Stock check sku-961 ok
+2026-11-28 09:00:50.991 INFO  [api-gateway] GET /api/v1/products 200 178ms
+2026-11-28 09:00:51.416 INFO  [api-gateway] GET /api/v1/products 200 32ms
+2026-11-28 09:00:51.613 INFO  [inventory-service] Stock check sku-93 ok
+2026-11-28 09:00:51.869 INFO  [payment-service] Payment intent 5a055ac1 created
+2026-11-28 09:00:52.067 INFO  [checkout-service] Order 5886522e validated
+2026-11-28 09:00:52.439 DEBUG [auth-service] Token refreshed for session bda29ac4
+2026-11-28 09:00:52.749 INFO  [search-service] Query served in 138ms (hits=745)
+2026-11-28 09:00:53.046 INFO  [checkout-service] Order c4567c44 validated
+2026-11-28 09:00:53.238 INFO  [search-service] Query served in 143ms (hits=894)
+2026-11-28 09:00:53.598 INFO  [api-gateway] GET /api/v1/cart 200 68ms
+2026-11-28 09:00:54.092 INFO  [payment-service] Payment intent 1b79b1db created
+2026-11-28 09:00:54.327 DEBUG [auth-service] Token refreshed for session 07ec495b
+2026-11-28 09:00:54.624 INFO  [inventory-service] Stock check sku-746 ok
+2026-11-28 09:00:54.931 INFO  [search-service] Query served in 56ms (hits=139)
+2026-11-28 09:00:55.175 INFO  [api-gateway] GET /api/v1/products 200 18ms
+2026-11-28 09:00:55.645 INFO  [checkout-service] Order e6129bba validated
+2026-11-28 09:00:56.054 DEBUG [auth-service] Token refreshed for session 7ce0ab6f
+2026-11-28 09:00:56.385 DEBUG [auth-service] Token refreshed for session 316136d7
+2026-11-28 09:00:56.641 DEBUG [auth-service] Token refreshed for session 3895cb68
+2026-11-28 09:00:56.878 INFO  [inventory-service] Stock check sku-361 ok
+2026-11-28 09:00:57.282 DEBUG [auth-service] Token refreshed for session 46511b1a
+2026-11-28 09:00:57.753 INFO  [search-service] Query served in 61ms (hits=935)
+2026-11-28 09:00:58.034 INFO  [payment-service] Payment intent 682937aa created
+2026-11-28 09:00:58.403 DEBUG [auth-service] Token refreshed for session eb128e8b
+2026-11-28 09:00:58.586 INFO  [checkout-service] Order cdbfbd11 validated
+2026-11-28 09:00:59.082 INFO  [checkout-service] Order 606e40f0 validated
+2026-11-28 09:00:59.432 DEBUG [auth-service] Token refreshed for session 5f5a4427
+2026-11-28 09:00:59.627 INFO  [inventory-service] Stock check sku-185 ok
+2026-11-28 09:00:59.949 INFO  [checkout-service] Order aa1f233e validated
+2026-11-28 09:01:00.238 INFO  [api-gateway] GET /api/v1/products 200 129ms
+2026-11-28 09:01:00.486 INFO  [checkout-service] Order 6dbbabfa validated
+2026-11-28 09:01:00.891 INFO  [search-service] Query served in 95ms (hits=465)
+2026-11-28 09:01:01.278 INFO  [inventory-service] Stock check sku-907 ok
+2026-11-28 09:01:01.499 DEBUG [auth-service] Token refreshed for session 7b276ec8
+2026-11-28 09:01:01.991 INFO  [api-gateway] GET /api/v1/products 200 175ms
+2026-11-28 09:01:02.420 DEBUG [auth-service] Token refreshed for session ff87ad55
+2026-11-28 09:01:02.668 INFO  [api-gateway] GET /api/v1/cart 200 134ms
+2026-11-28 09:01:03.041 DEBUG [auth-service] Token refreshed for session 1d6b9dec
+2026-11-28 09:01:03.384 INFO  [search-service] Query served in 178ms (hits=628)
+2026-11-28 09:01:03.824 INFO  [checkout-service] Order 859f3182 validated
+2026-11-28 09:01:04.125 INFO  [search-service] Query served in 110ms (hits=728)
+2026-11-28 09:01:04.292 DEBUG [auth-service] Token refreshed for session 6b0a3d10
+2026-11-28 09:01:04.547 INFO  [inventory-service] Stock check sku-17 ok
+2026-11-28 09:01:04.990 INFO  [search-service] Query served in 64ms (hits=794)
+2026-11-28 09:01:05.178 INFO  [search-service] Query served in 19ms (hits=661)
+2026-11-28 09:01:05.396 DEBUG [auth-service] Token refreshed for session 7bc6169b
+2026-11-28 09:01:05.802 INFO  [api-gateway] GET /api/v1/cart 200 64ms
+2026-11-28 09:01:06.024 INFO  [api-gateway] GET /api/v1/cart 200 24ms
+2026-11-28 09:01:06.327 INFO  [inventory-service] Stock check sku-487 ok
+2026-11-28 09:01:06.682 INFO  [api-gateway] GET /api/v1/cart 200 106ms
+2026-11-28 09:01:07.174 INFO  [payment-service] Payment intent d7325da3 created
+2026-11-28 09:01:07.627 INFO  [api-gateway] GET /api/v1/products 200 140ms
+2026-11-28 09:01:07.998 DEBUG [auth-service] Token refreshed for session ac848493
+2026-11-28 09:01:08.491 INFO  [api-gateway] GET /api/v1/products 200 175ms
+2026-11-28 09:01:08.698 INFO  [api-gateway] GET /api/v1/products 200 167ms
+2026-11-28 09:01:08.962 DEBUG [auth-service] Token refreshed for session 84b1790f
+2026-11-28 09:01:09.419 INFO  [inventory-service] Stock check sku-685 ok
+2026-11-28 09:01:09.680 INFO  [inventory-service] Stock check sku-877 ok
+2026-11-28 09:01:09.850 INFO  [api-gateway] GET /api/v1/cart 200 95ms
+2026-11-28 09:01:10.306 INFO  [checkout-service] Order 99a5828e validated
+2026-11-28 09:01:10.486 INFO  [checkout-service] Order 67ae38b8 validated
+2026-11-28 09:01:10.762 INFO  [payment-service] Payment intent baaacdf9 created
+2026-11-28 09:01:11.213 DEBUG [auth-service] Token refreshed for session a776721a
+2026-11-28 09:01:11.685 INFO  [inventory-service] Stock check sku-888 ok
+2026-11-28 09:01:12.155 INFO  [search-service] Query served in 150ms (hits=175)
+2026-11-28 09:01:12.391 INFO  [payment-service] Payment intent 330be7db created
+2026-11-28 09:01:12.701 INFO  [inventory-service] Stock check sku-411 ok
+2026-11-28 09:01:12.883 INFO  [inventory-service] Stock check sku-305 ok
+2026-11-28 09:01:13.168 INFO  [payment-service] Payment intent 5cf4160e created
+2026-11-28 09:01:13.358 INFO  [payment-service] Payment intent 5cd4ecd0 created
+2026-11-28 09:01:13.707 INFO  [inventory-service] Stock check sku-543 ok
+2026-11-28 09:01:14.082 INFO  [search-service] Query served in 85ms (hits=158)
+2026-11-28 09:01:14.557 INFO  [payment-service] Payment intent 41f64677 created
+2026-11-28 09:01:14.824 DEBUG [auth-service] Token refreshed for session 80579f46
+2026-11-28 09:01:15.312 DEBUG [auth-service] Token refreshed for session 26542d1f
+2026-11-28 09:01:15.592 DEBUG [auth-service] Token refreshed for session 76f31d08
+2026-11-28 09:01:15.764 INFO  [api-gateway] GET /api/v1/cart 200 151ms
+2026-11-28 09:01:16.217 INFO  [api-gateway] GET /api/v1/products 200 137ms
+2026-11-28 09:01:16.562 INFO  [checkout-service] Order de7d3964 validated
+2026-11-28 09:01:17.004 INFO  [api-gateway] GET /api/v1/products 200 161ms
+2026-11-28 09:01:17.236 INFO  [checkout-service] Order 522b8d85 validated
+2026-11-28 09:01:17.730 DEBUG [auth-service] Token refreshed for session 59b8da9b
+2026-11-28 09:01:18.192 DEBUG [auth-service] Token refreshed for session 3e0d1ae1
+2026-11-28 09:01:18.677 INFO  [api-gateway] GET /api/v1/cart 200 65ms
+2026-11-28 09:01:18.856 DEBUG [auth-service] Token refreshed for session caf532ac
+2026-11-28 09:01:19.125 INFO  [search-service] Query served in 159ms (hits=418)
+2026-11-28 09:01:19.486 INFO  [search-service] Query served in 156ms (hits=850)
+2026-11-28 09:01:19.679 INFO  [api-gateway] GET /api/v1/products 200 59ms
+2026-11-28 09:01:20.155 INFO  [api-gateway] GET /api/v1/cart 200 146ms
+2026-11-28 09:01:20.470 INFO  [api-gateway] GET /api/v1/cart 200 77ms
+2026-11-28 09:01:20.819 INFO  [checkout-service] Order 9068dddb validated
+2026-11-28 09:01:21.099 INFO  [api-gateway] GET /api/v1/cart 200 30ms
+2026-11-28 09:01:21.550 INFO  [inventory-service] Stock check sku-83 ok
+2026-11-28 09:01:21.999 INFO  [api-gateway] GET /api/v1/products 200 103ms
+2026-11-28 09:01:22.372 INFO  [checkout-service] Order c2696842 validated
+2026-11-28 09:01:22.751 DEBUG [auth-service] Token refreshed for session 6c52faa7
+2026-11-28 09:01:23.243 INFO  [inventory-service] Stock check sku-574 ok
+2026-11-28 09:01:23.685 DEBUG [auth-service] Token refreshed for session 0cc1ec81
+2026-11-28 09:01:23.898 INFO  [search-service] Query served in 120ms (hits=521)
+2026-11-28 09:01:24.264 INFO  [api-gateway] GET /api/v1/products 200 169ms
+2026-11-28 09:01:24.600 DEBUG [auth-service] Token refreshed for session ebc8b1e5
+2026-11-28 09:01:24.854 INFO  [api-gateway] GET /api/v1/products 200 30ms
+2026-11-28 09:01:25.116 INFO  [api-gateway] GET /api/v1/cart 200 139ms
+2026-11-28 09:01:25.406 INFO  [search-service] Query served in 150ms (hits=367)
+2026-11-28 09:01:25.898 INFO  [api-gateway] GET /api/v1/cart 200 23ms
+2026-11-28 09:01:26.067 INFO  [checkout-service] Order b1ae1d9b validated
+2026-11-28 09:01:26.545 INFO  [api-gateway] GET /api/v1/products 200 63ms
+2026-11-28 09:01:26.712 INFO  [api-gateway] GET /api/v1/products 200 133ms
+2026-11-28 09:01:27.058 INFO  [api-gateway] GET /api/v1/cart 200 49ms
+2026-11-28 09:01:27.436 DEBUG [auth-service] Token refreshed for session 53e42004
+2026-11-28 09:01:27.928 INFO  [api-gateway] GET /api/v1/cart 200 41ms
+2026-11-28 09:01:28.417 INFO  [inventory-service] Stock check sku-699 ok
+2026-11-28 09:01:28.607 INFO  [api-gateway] GET /api/v1/cart 200 87ms
+2026-11-28 09:01:29.095 INFO  [checkout-service] Order bb9e1010 validated
+2026-11-28 09:01:29.551 INFO  [checkout-service] Order a25561fd validated
+2026-11-28 09:01:29.885 INFO  [search-service] Query served in 164ms (hits=882)
+2026-11-28 09:01:30.207 INFO  [checkout-service] Order 6ea23161 validated
+2026-11-28 09:01:30.534 INFO  [inventory-service] Stock check sku-120 ok
+2026-11-28 09:01:31.000 INFO  [inventory-service] Stock check sku-239 ok
+2026-11-28 09:01:31.344 DEBUG [auth-service] Token refreshed for session 13f53e5e
+2026-11-28 09:01:31.568 INFO  [api-gateway] GET /api/v1/cart 200 15ms
+2026-11-28 09:01:31.908 INFO  [api-gateway] GET /api/v1/products 200 120ms
+2026-11-28 09:01:32.172 INFO  [api-gateway] GET /api/v1/products 200 41ms
+2026-11-28 09:01:32.446 INFO  [api-gateway] GET /api/v1/cart 200 38ms
+2026-11-28 09:01:32.939 INFO  [api-gateway] GET /api/v1/products 200 94ms
+2026-11-28 09:01:33.308 INFO  [api-gateway] GET /api/v1/products 200 18ms
+2026-11-28 09:01:33.755 INFO  [payment-service] Payment intent d89c6b74 created
+2026-11-28 09:01:34.150 INFO  [api-gateway] GET /api/v1/cart 200 168ms
+2026-11-28 09:01:34.458 INFO  [api-gateway] GET /api/v1/products 200 156ms
+2026-11-28 09:01:34.777 INFO  [search-service] Query served in 164ms (hits=649)
+2026-11-28 09:01:35.271 DEBUG [auth-service] Token refreshed for session 9722a0c3
+2026-11-28 09:01:35.437 INFO  [payment-service] Payment intent 4ae75047 created
+2026-11-28 09:01:35.603 INFO  [api-gateway] GET /api/v1/cart 200 88ms
+2026-11-28 09:01:36.090 INFO  [api-gateway] GET /api/v1/products 200 157ms
+2026-11-28 09:01:36.446 INFO  [checkout-service] Order b6ee375f validated
+2026-11-28 09:01:36.892 INFO  [api-gateway] GET /api/v1/cart 200 100ms
+2026-11-28 09:01:37.223 INFO  [search-service] Query served in 40ms (hits=259)
+2026-11-28 09:01:37.450 INFO  [inventory-service] Stock check sku-121 ok
+2026-11-28 09:01:37.785 INFO  [checkout-service] Order 0364a8e2 validated
+2026-11-28 09:01:38.084 INFO  [payment-service] Payment intent 2c211420 created
+2026-11-28 09:01:38.266 INFO  [payment-service] Payment intent d056554d created
+2026-11-28 09:01:38.594 INFO  [api-gateway] GET /api/v1/products 200 124ms
+2026-11-28 09:01:38.787 INFO  [api-gateway] GET /api/v1/cart 200 82ms
+2026-11-28 09:01:39.105 INFO  [api-gateway] GET /api/v1/cart 200 68ms
+2026-11-28 09:01:39.542 DEBUG [auth-service] Token refreshed for session f5a4dcec
+2026-11-28 09:01:39.734 INFO  [search-service] Query served in 34ms (hits=478)
+2026-11-28 09:01:39.959 DEBUG [auth-service] Token refreshed for session 89abebaa
+2026-11-28 09:01:40.321 INFO  [checkout-service] Order 85eb6cf3 validated
+2026-11-28 09:01:40.524 INFO  [api-gateway] GET /api/v1/cart 200 82ms
+2026-11-28 09:01:40.802 INFO  [payment-service] Payment intent f6eae4f0 created
+2026-11-28 09:01:41.163 INFO  [checkout-service] Order 55f208b2 validated
+2026-11-28 09:01:41.419 INFO  [inventory-service] Stock check sku-117 ok
+2026-11-28 09:01:41.746 INFO  [search-service] Query served in 54ms (hits=146)
+2026-11-28 09:01:42.010 INFO  [api-gateway] GET /api/v1/cart 200 33ms
+2026-11-28 09:01:42.474 INFO  [api-gateway] GET /api/v1/cart 200 117ms
+2026-11-28 09:01:42.646 INFO  [inventory-service] Stock check sku-571 ok
+2026-11-28 09:01:42.828 INFO  [search-service] Query served in 42ms (hits=966)
+2026-11-28 09:01:43.165 INFO  [api-gateway] GET /api/v1/products 200 152ms
+2026-11-28 09:01:43.612 INFO  [payment-service] Payment intent 77e851f8 created
+2026-11-28 09:01:43.905 INFO  [api-gateway] GET /api/v1/products 200 119ms
+2026-11-28 09:01:44.079 INFO  [inventory-service] Stock check sku-477 ok
+2026-11-28 09:01:44.273 INFO  [api-gateway] GET /api/v1/products 200 42ms
+2026-11-28 09:01:44.474 INFO  [api-gateway] GET /api/v1/cart 200 67ms
+2026-11-28 09:01:44.739 INFO  [inventory-service] Stock check sku-94 ok
+2026-11-28 09:01:44.953 DEBUG [auth-service] Token refreshed for session c1e0937f
+2026-11-28 09:01:45.411 DEBUG [auth-service] Token refreshed for session dfa4b521
+2026-11-28 09:01:45.760 INFO  [api-gateway] GET /api/v1/products 200 39ms
+2026-11-28 09:01:45.937 INFO  [search-service] Query served in 97ms (hits=702)
+2026-11-28 09:01:46.223 INFO  [payment-service] Payment intent b37a589d created
+2026-11-28 09:01:46.675 INFO  [payment-service] Payment intent 41b35df2 created
+2026-11-28 09:01:46.958 DEBUG [auth-service] Token refreshed for session dcce8239
+2026-11-28 09:01:47.291 INFO  [search-service] Query served in 37ms (hits=443)
+2026-11-28 09:01:47.477 INFO  [checkout-service] Order eb4d8db6 validated
+2026-11-28 09:01:47.910 INFO  [api-gateway] GET /api/v1/products 200 42ms
+2026-11-28 09:01:48.128 INFO  [inventory-service] Stock check sku-65 ok
+2026-11-28 09:01:48.499 DEBUG [auth-service] Token refreshed for session 4adc52a6
+2026-11-28 09:01:48.895 INFO  [payment-service] Payment intent e526c5f6 created
+2026-11-28 09:01:49.074 INFO  [api-gateway] GET /api/v1/cart 200 14ms
+2026-11-28 09:01:49.297 INFO  [api-gateway] GET /api/v1/cart 200 89ms
+2026-11-28 09:01:49.761 DEBUG [auth-service] Token refreshed for session fea0720e
+2026-11-28 09:01:49.970 INFO  [search-service] Query served in 100ms (hits=77)
+2026-11-28 09:01:50.279 DEBUG [auth-service] Token refreshed for session 46763f3f
+2026-11-28 09:01:50.635 INFO  [api-gateway] GET /api/v1/cart 200 153ms
+2026-11-28 09:01:50.966 INFO  [search-service] Query served in 82ms (hits=381)
+2026-11-28 09:01:51.192 INFO  [payment-service] Payment intent adaa5756 created
+2026-11-28 09:01:51.673 INFO  [checkout-service] Order ce669249 validated
+2026-11-28 09:01:51.967 INFO  [inventory-service] Stock check sku-339 ok
+2026-11-28 09:01:52.348 INFO  [checkout-service] Order 6cc40e50 validated
+2026-11-28 09:01:52.660 INFO  [payment-service] Payment intent a9d2db96 created
+2026-11-28 09:01:53.139 INFO  [checkout-service] Order 39979645 validated
+2026-11-28 09:01:53.305 INFO  [api-gateway] GET /api/v1/products 200 120ms
+2026-11-28 09:01:53.592 INFO  [inventory-service] Stock check sku-498 ok
+2026-11-28 09:01:53.947 INFO  [api-gateway] GET /api/v1/cart 200 65ms
+2026-11-28 09:01:54.387 INFO  [api-gateway] GET /api/v1/products 200 40ms
+2026-11-28 09:01:54.864 INFO  [payment-service] Payment intent af57efd6 created
+2026-11-28 09:01:55.101 INFO  [inventory-service] Stock check sku-378 ok
+2026-11-28 09:01:55.408 INFO  [api-gateway] GET /api/v1/cart 200 167ms
+2026-11-28 09:01:55.815 INFO  [api-gateway] GET /api/v1/cart 200 74ms
+2026-11-28 09:01:56.082 INFO  [api-gateway] GET /api/v1/products 200 86ms
+2026-11-28 09:01:56.352 INFO  [api-gateway] GET /api/v1/cart 200 166ms
+2026-11-28 09:01:56.673 INFO  [search-service] Query served in 36ms (hits=919)
+2026-11-28 09:01:57.093 INFO  [payment-service] Payment intent 99e16fd1 created
+2026-11-28 09:01:57.369 INFO  [inventory-service] Stock check sku-47 ok
+2026-11-28 09:01:57.797 INFO  [api-gateway] GET /api/v1/cart 200 34ms
+2026-11-28 09:01:57.988 INFO  [inventory-service] Stock check sku-641 ok
+2026-11-28 09:01:58.286 DEBUG [auth-service] Token refreshed for session ba029776
+2026-11-28 09:01:58.557 INFO  [api-gateway] GET /api/v1/products 200 169ms
+2026-11-28 09:01:58.950 INFO  [api-gateway] GET /api/v1/cart 200 132ms
+2026-11-28 09:01:59.401 INFO  [api-gateway] GET /api/v1/products 200 167ms
+2026-11-28 09:01:59.788 INFO  [checkout-service] Order 48d02555 validated
+2026-11-28 09:02:00.057 INFO  [inventory-service] Stock check sku-310 ok
+2026-11-28 09:02:00.381 DEBUG [auth-service] Token refreshed for session f5fc80e4
+2026-11-28 09:02:00.808 INFO  [api-gateway] GET /api/v1/cart 200 129ms
+2026-11-28 09:02:01.101 INFO  [checkout-service] Order 5579c18b validated
+2026-11-28 09:02:01.440 INFO  [checkout-service] Order d927468a validated
+2026-11-28 09:02:01.750 INFO  [inventory-service] Stock check sku-91 ok
+2026-11-28 09:02:01.952 INFO  [payment-service] Payment intent f9350f33 created
+2026-11-28 09:02:02.317 INFO  [checkout-service] Order ffa74b5a validated
+2026-11-28 09:02:02.564 INFO  [search-service] Query served in 176ms (hits=704)
+2026-11-28 09:02:02.756 INFO  [payment-service] Payment intent a73e825e created
+2026-11-28 09:02:03.136 INFO  [payment-service] Payment intent d1048980 created
+2026-11-28 09:02:03.305 INFO  [payment-service] Payment intent 4a7fcf17 created
+2026-11-28 09:02:03.727 INFO  [search-service] Query served in 93ms (hits=540)
+2026-11-28 09:02:04.036 INFO  [payment-service] Payment intent f1fa79d4 created
+2026-11-28 09:02:04.489 INFO  [payment-service] Payment intent 9d043c6f created
+2026-11-28 09:02:04.796 INFO  [api-gateway] GET /api/v1/products 200 163ms
+2026-11-28 09:02:04.965 INFO  [inventory-service] Stock check sku-467 ok
+2026-11-28 09:02:05.197 INFO  [payment-service] Payment intent 2bcc08a2 created
+2026-11-28 09:02:05.697 INFO  [payment-service] Payment intent a27d111d created
+2026-11-28 09:02:06.109 INFO  [inventory-service] Stock check sku-225 ok
+2026-11-28 09:02:06.563 INFO  [search-service] Query served in 71ms (hits=121)
+2026-11-28 09:02:06.943 INFO  [api-gateway] GET /api/v1/cart 200 177ms
+2026-11-28 09:02:07.403 INFO  [search-service] Query served in 61ms (hits=158)
+2026-11-28 09:02:07.857 INFO  [search-service] Query served in 153ms (hits=502)
+2026-11-28 09:02:08.076 DEBUG [auth-service] Token refreshed for session ee81108c
+2026-11-28 09:02:08.560 INFO  [api-gateway] GET /api/v1/products 200 140ms
+2026-11-28 09:02:08.990 INFO  [checkout-service] Order f32832a8 validated
+2026-11-28 09:02:09.290 INFO  [api-gateway] GET /api/v1/cart 200 149ms
+2026-11-28 09:02:09.647 INFO  [api-gateway] GET /api/v1/products 200 88ms
+2026-11-28 09:02:09.931 INFO  [api-gateway] GET /api/v1/cart 200 43ms
+2026-11-28 09:02:10.254 INFO  [checkout-service] Order 64f36df0 validated
+2026-11-28 09:02:10.513 INFO  [inventory-service] Stock check sku-256 ok
+2026-11-28 09:02:10.902 INFO  [search-service] Query served in 16ms (hits=856)
+2026-11-28 09:02:11.285 INFO  [payment-service] Payment intent 74564e55 created
+2026-11-28 09:02:11.482 INFO  [checkout-service] Order 221f34ad validated
+2026-11-28 09:02:11.912 INFO  [inventory-service] Stock check sku-495 ok
+2026-11-28 09:02:12.250 INFO  [inventory-service] Stock check sku-908 ok
+2026-11-28 09:02:12.470 DEBUG [auth-service] Token refreshed for session eb7de6a2
+2026-11-28 09:02:12.870 INFO  [payment-service] Payment intent 5b6946d1 created
+2026-11-28 09:02:13.252 INFO  [search-service] Query served in 140ms (hits=490)
+2026-11-28 09:02:13.699 INFO  [inventory-service] Stock check sku-260 ok
+2026-11-28 09:02:13.939 INFO  [payment-service] Payment intent b633602f created
+2026-11-28 09:02:14.439 INFO  [search-service] Query served in 179ms (hits=681)
+2026-11-28 09:02:14.801 INFO  [payment-service] Payment intent d814c318 created
+2026-11-28 09:02:15.286 INFO  [inventory-service] Stock check sku-63 ok
+2026-11-28 09:02:15.520 INFO  [inventory-service] Stock check sku-390 ok
+2026-11-28 09:02:15.691 INFO  [payment-service] Payment intent fb9c68e9 created
+2026-11-28 09:02:16.183 INFO  [search-service] Query served in 96ms (hits=577)
+2026-11-28 09:02:16.542 INFO  [search-service] Query served in 168ms (hits=311)
+2026-11-28 09:02:16.887 INFO  [checkout-service] Order 93eba699 validated
+2026-11-28 09:02:17.158 INFO  [inventory-service] Stock check sku-724 ok
+2026-11-28 09:02:17.434 INFO  [payment-service] Payment intent bdb2791d created
+2026-11-28 09:02:17.696 INFO  [payment-service] Payment intent ac80e02f created
+2026-11-28 09:02:17.874 INFO  [api-gateway] GET /api/v1/products 200 127ms
+2026-11-28 09:02:18.138 INFO  [checkout-service] Order 41d6364e validated
+2026-11-28 09:02:18.483 INFO  [api-gateway] GET /api/v1/products 200 54ms
+2026-11-28 09:02:18.879 INFO  [inventory-service] Stock check sku-162 ok
+2026-11-28 09:02:19.359 INFO  [inventory-service] Stock check sku-860 ok
+2026-11-28 09:02:19.728 INFO  [api-gateway] GET /api/v1/cart 200 65ms
+2026-11-28 09:02:20.115 INFO  [api-gateway] GET /api/v1/cart 200 37ms
+2026-11-28 09:02:20.454 INFO  [payment-service] Payment intent ae0e1e10 created
+2026-11-28 09:02:20.954 INFO  [api-gateway] GET /api/v1/cart 200 57ms
+2026-11-28 09:02:21.313 INFO  [api-gateway] GET /api/v1/cart 200 37ms
+2026-11-28 09:02:21.709 INFO  [api-gateway] GET /api/v1/products 200 41ms
+2026-11-28 09:02:21.979 INFO  [inventory-service] Stock check sku-477 ok
+2026-11-28 09:02:22.305 INFO  [search-service] Query served in 49ms (hits=635)
+2026-11-28 09:02:22.651 INFO  [api-gateway] GET /api/v1/cart 200 129ms
+2026-11-28 09:02:23.008 INFO  [api-gateway] GET /api/v1/products 200 99ms
+2026-11-28 09:02:23.328 INFO  [checkout-service] Order 4b7a704e validated
+2026-11-28 09:02:23.539 DEBUG [auth-service] Token refreshed for session 18a7b381
+2026-11-28 09:02:23.889 INFO  [inventory-service] Stock check sku-396 ok
+2026-11-28 09:02:24.178 INFO  [search-service] Query served in 42ms (hits=587)
+2026-11-28 09:02:24.673 INFO  [inventory-service] Stock check sku-400 ok
+2026-11-28 09:02:25.139 DEBUG [auth-service] Token refreshed for session f1b9c452
+2026-11-28 09:02:25.522 INFO  [api-gateway] GET /api/v1/products 200 173ms
+2026-11-28 09:02:25.916 INFO  [payment-service] Payment intent df693e0d created
+2026-11-28 09:02:26.117 INFO  [payment-service] Payment intent 22686959 created
+2026-11-28 09:02:26.545 INFO  [search-service] Query served in 179ms (hits=598)
+2026-11-28 09:02:27.042 INFO  [api-gateway] GET /api/v1/products 200 88ms
+2026-11-28 09:02:27.209 INFO  [payment-service] Payment intent 31a69062 created
+2026-11-28 09:02:27.462 DEBUG [auth-service] Token refreshed for session 00de73dc
+2026-11-28 09:02:27.939 INFO  [search-service] Query served in 53ms (hits=344)
+2026-11-28 09:02:28.130 INFO  [checkout-service] Order 3aa37c26 validated
+2026-11-28 09:02:28.297 INFO  [inventory-service] Stock check sku-468 ok
+2026-11-28 09:02:28.735 INFO  [api-gateway] GET /api/v1/cart 200 31ms
+2026-11-28 09:02:28.915 INFO  [payment-service] Payment intent 1f13e2fa created
+2026-11-28 09:02:29.305 INFO  [payment-service] Payment intent 49be8463 created
+2026-11-28 09:02:29.654 INFO  [inventory-service] Stock check sku-350 ok
+2026-11-28 09:02:30.112 INFO  [payment-service] Payment intent 9f9ec520 created
+2026-11-28 09:02:30.373 INFO  [api-gateway] GET /api/v1/cart 200 83ms
+2026-11-28 09:02:30.659 DEBUG [auth-service] Token refreshed for session b24399b2
+2026-11-28 09:02:31.075 INFO  [search-service] Query served in 80ms (hits=201)
+2026-11-28 09:02:31.423 INFO  [api-gateway] GET /api/v1/products 200 18ms
+2026-11-28 09:02:31.703 INFO  [search-service] Query served in 137ms (hits=807)
+2026-11-28 09:02:32.121 INFO  [search-service] Query served in 51ms (hits=66)
+2026-11-28 09:02:32.568 INFO  [api-gateway] GET /api/v1/cart 200 157ms
+2026-11-28 09:02:32.906 DEBUG [auth-service] Token refreshed for session 81290fff
+2026-11-28 09:02:33.392 INFO  [inventory-service] Stock check sku-166 ok
+2026-11-28 09:02:33.632 INFO  [inventory-service] Stock check sku-959 ok
+2026-11-28 09:02:34.061 DEBUG [auth-service] Token refreshed for session 65f6b043
+2026-11-28 09:02:34.400 INFO  [payment-service] Payment intent f20659e1 created
+2026-11-28 09:02:34.825 INFO  [api-gateway] GET /api/v1/products 200 125ms
+2026-11-28 09:02:35.252 INFO  [checkout-service] Order fd2d3c6f validated
+2026-11-28 09:02:35.739 INFO  [api-gateway] GET /api/v1/cart 200 138ms
+2026-11-28 09:02:35.944 INFO  [search-service] Query served in 101ms (hits=331)
+2026-11-28 09:02:36.189 INFO  [search-service] Query served in 32ms (hits=822)
+2026-11-28 09:02:36.644 INFO  [payment-service] Payment intent 0c1e3b63 created
+2026-11-28 09:02:36.998 INFO  [api-gateway] GET /api/v1/products 200 102ms
+2026-11-28 09:02:37.269 INFO  [inventory-service] Stock check sku-543 ok
+2026-11-28 09:02:37.645 INFO  [api-gateway] GET /api/v1/cart 200 167ms
+2026-11-28 09:02:37.950 INFO  [api-gateway] GET /api/v1/products 200 36ms
+2026-11-28 09:02:38.300 INFO  [payment-service] Payment intent eaf50811 created
+2026-11-28 09:02:38.634 INFO  [payment-service] Payment intent e757a009 created
+2026-11-28 09:02:38.916 INFO  [search-service] Query served in 36ms (hits=839)
+2026-11-28 09:02:39.280 DEBUG [auth-service] Token refreshed for session 661f2042
+2026-11-28 09:02:39.543 INFO  [inventory-service] Stock check sku-921 ok
+2026-11-28 09:02:39.989 INFO  [api-gateway] GET /api/v1/products 200 163ms
+2026-11-28 09:02:40.177 INFO  [inventory-service] Stock check sku-81 ok
+2026-11-28 09:02:40.538 INFO  [search-service] Query served in 52ms (hits=866)
+2026-11-28 09:02:40.809 INFO  [search-service] Query served in 112ms (hits=968)
+2026-11-28 09:02:41.297 INFO  [api-gateway] GET /api/v1/products 200 97ms
+2026-11-28 09:02:41.563 INFO  [checkout-service] Order 4583c90d validated
+2026-11-28 09:02:41.990 INFO  [checkout-service] Order 223bf1de validated
+2026-11-28 09:02:42.382 INFO  [search-service] Query served in 121ms (hits=581)
+2026-11-28 09:02:42.648 INFO  [inventory-service] Stock check sku-73 ok
+2026-11-28 09:02:42.984 INFO  [checkout-service] Order f2023a41 validated
+2026-11-28 09:02:43.249 INFO  [inventory-service] Stock check sku-599 ok
+2026-11-28 09:02:43.671 INFO  [checkout-service] Order 129c0ac9 validated
+2026-11-28 09:02:44.076 INFO  [inventory-service] Stock check sku-152 ok
+2026-11-28 09:02:44.483 INFO  [payment-service] Payment intent d09add94 created
+2026-11-28 09:02:44.945 INFO  [payment-service] Payment intent d597e2e3 created
+2026-11-28 09:02:45.265 INFO  [search-service] Query served in 83ms (hits=2)
+2026-11-28 09:02:45.586 INFO  [search-service] Query served in 37ms (hits=616)
+2026-11-28 09:02:45.902 INFO  [search-service] Query served in 177ms (hits=52)
+2026-11-28 09:02:46.252 INFO  [api-gateway] GET /api/v1/products 200 155ms
+2026-11-28 09:02:46.575 INFO  [payment-service] Payment intent 3c8c6446 created
+2026-11-28 09:02:46.968 INFO  [payment-service] Payment intent f63ccc96 created
+2026-11-28 09:02:47.180 INFO  [payment-service] Payment intent 57f0db9f created
+2026-11-28 09:02:47.463 INFO  [checkout-service] Order 55d19e95 validated
+2026-11-28 09:02:47.836 INFO  [checkout-service] Order c1be8732 validated
+2026-11-28 09:02:48.168 INFO  [checkout-service] Order 6e918fe4 validated
+2026-11-28 09:02:48.361 INFO  [checkout-service] Order e3ebbe0f validated
+2026-11-28 09:02:48.795 INFO  [api-gateway] GET /api/v1/products 200 65ms
+2026-11-28 09:02:49.006 INFO  [api-gateway] GET /api/v1/cart 200 120ms
+2026-11-28 09:02:49.338 INFO  [inventory-service] Stock check sku-877 ok
+2026-11-28 09:02:49.640 INFO  [api-gateway] GET /api/v1/cart 200 164ms
+2026-11-28 09:02:49.886 INFO  [checkout-service] Order 8d451d0f validated
+2026-11-28 09:02:50.054 INFO  [api-gateway] GET /api/v1/cart 200 66ms
+2026-11-28 09:02:50.316 INFO  [payment-service] Payment intent 92de85dc created
+2026-11-28 09:02:50.798 INFO  [search-service] Query served in 90ms (hits=256)
+2026-11-28 09:02:51.075 INFO  [inventory-service] Stock check sku-141 ok
+2026-11-28 09:02:51.380 INFO  [api-gateway] GET /api/v1/cart 200 108ms
+2026-11-28 09:02:51.741 INFO  [api-gateway] GET /api/v1/products 200 151ms
+2026-11-28 09:02:51.995 INFO  [api-gateway] GET /api/v1/cart 200 26ms
+2026-11-28 09:02:52.335 INFO  [search-service] Query served in 13ms (hits=83)
+2026-11-28 09:02:52.727 INFO  [payment-service] Payment intent f998710f created
+2026-11-28 09:02:53.134 DEBUG [auth-service] Token refreshed for session 815b4b1e
+2026-11-28 09:02:53.417 INFO  [search-service] Query served in 29ms (hits=176)
+2026-11-28 09:02:53.709 INFO  [payment-service] Payment intent 2ed5da90 created
+2026-11-28 09:02:53.895 INFO  [api-gateway] GET /api/v1/cart 200 103ms
+2026-11-28 09:02:54.220 INFO  [api-gateway] GET /api/v1/cart 200 164ms
+2026-11-28 09:02:54.393 INFO  [payment-service] Payment intent 38c18c56 created
+2026-11-28 09:02:54.784 INFO  [api-gateway] GET /api/v1/products 200 164ms
+2026-11-28 09:02:55.072 INFO  [api-gateway] GET /api/v1/products 200 70ms
+2026-11-28 09:02:55.305 INFO  [api-gateway] GET /api/v1/products 200 79ms
+2026-11-28 09:02:55.555 DEBUG [auth-service] Token refreshed for session 7c0714be
+2026-11-28 09:02:55.844 INFO  [inventory-service] Stock check sku-839 ok
+2026-11-28 09:02:56.331 DEBUG [auth-service] Token refreshed for session c1ff5fe1
+2026-11-28 09:02:56.629 INFO  [search-service] Query served in 144ms (hits=226)
+2026-11-28 09:02:57.004 INFO  [api-gateway] GET /api/v1/cart 200 114ms
+2026-11-28 09:02:57.219 INFO  [api-gateway] GET /api/v1/cart 200 33ms
+2026-11-28 09:02:57.510 INFO  [checkout-service] Order 24c484aa validated
+2026-11-28 09:02:57.983 INFO  [api-gateway] GET /api/v1/products 200 46ms
+2026-11-28 09:02:58.314 INFO  [checkout-service] Order 2d7eadff validated
+2026-11-28 09:02:58.810 INFO  [inventory-service] Stock check sku-880 ok
+2026-11-28 09:02:59.063 INFO  [payment-service] Payment intent d5b0ca12 created
+2026-11-28 09:02:59.477 INFO  [payment-service] Payment intent 1a23de2b created
+2026-11-28 09:02:59.895 INFO  [api-gateway] GET /api/v1/products 200 95ms
+2026-11-28 09:03:00.364 INFO  [api-gateway] GET /api/v1/products 200 162ms
+2026-11-28 09:03:00.664 INFO  [search-service] Query served in 176ms (hits=133)
+2026-11-28 09:03:01.151 INFO  [api-gateway] GET /api/v1/products 200 116ms
+2026-11-28 09:03:01.570 DEBUG [auth-service] Token refreshed for session bcc23f8e
+2026-11-28 09:03:01.804 INFO  [api-gateway] GET /api/v1/cart 200 131ms
+2026-11-28 09:03:02.014 INFO  [api-gateway] GET /api/v1/products 200 178ms
+2026-11-28 09:03:02.323 INFO  [inventory-service] Stock check sku-333 ok
+2026-11-28 09:03:02.507 INFO  [checkout-service] Order 92943079 validated
+2026-11-28 09:03:02.834 INFO  [api-gateway] GET /api/v1/products 200 83ms
+2026-11-28 09:03:03.177 DEBUG [auth-service] Token refreshed for session 4c451002
+2026-11-28 09:03:03.464 INFO  [inventory-service] Stock check sku-313 ok
+2026-11-28 09:03:03.657 INFO  [api-gateway] GET /api/v1/products 200 85ms
+2026-11-28 09:03:04.033 INFO  [payment-service] Payment intent 6408bc68 created
+2026-11-28 09:03:04.393 INFO  [inventory-service] Stock check sku-899 ok
+2026-11-28 09:03:04.745 INFO  [api-gateway] GET /api/v1/products 200 135ms
+2026-11-28 09:03:04.995 INFO  [api-gateway] GET /api/v1/cart 200 41ms
+2026-11-28 09:03:05.310 INFO  [payment-service] Payment intent 309917de created
+2026-11-28 09:03:05.534 INFO  [api-gateway] GET /api/v1/cart 200 21ms
+2026-11-28 09:03:06.000 INFO  [api-gateway] GET /api/v1/products 200 44ms
+2026-11-28 09:03:06.341 INFO  [api-gateway] GET /api/v1/cart 200 150ms
+2026-11-28 09:03:06.626 INFO  [api-gateway] GET /api/v1/products 200 141ms
+2026-11-28 09:03:07.125 DEBUG [auth-service] Token refreshed for session b9bb5f64
+2026-11-28 09:03:07.340 INFO  [api-gateway] GET /api/v1/products 200 26ms
+2026-11-28 09:03:07.721 INFO  [api-gateway] GET /api/v1/cart 200 26ms
+2026-11-28 09:03:08.138 INFO  [payment-service] Payment intent b1ff4514 created
+2026-11-28 09:03:08.531 INFO  [api-gateway] GET /api/v1/products 200 41ms
+2026-11-28 09:03:09.010 INFO  [search-service] Query served in 108ms (hits=377)
+2026-11-28 09:03:09.315 INFO  [checkout-service] Order 1e0892f9 validated
+2026-11-28 09:03:09.643 INFO  [search-service] Query served in 105ms (hits=358)
+2026-11-28 09:03:09.846 INFO  [payment-service] Payment intent c3095a31 created
+2026-11-28 09:03:10.013 INFO  [checkout-service] Order ae721a8b validated
+2026-11-28 09:03:10.245 INFO  [api-gateway] GET /api/v1/cart 200 120ms
+2026-11-28 09:03:10.540 INFO  [checkout-service] Order 7716430e validated
+2026-11-28 09:03:10.860 INFO  [search-service] Query served in 152ms (hits=968)
+2026-11-28 09:03:11.194 INFO  [inventory-service] Stock check sku-411 ok
+2026-11-28 09:03:11.460 INFO  [api-gateway] GET /api/v1/products 200 62ms
+2026-11-28 09:03:11.856 INFO  [checkout-service] Order ff16ccb2 validated
+2026-11-28 09:03:12.067 DEBUG [auth-service] Token refreshed for session 26e810a2
+2026-11-28 09:03:12.291 DEBUG [auth-service] Token refreshed for session fe7a9ccc
+2026-11-28 09:03:12.570 INFO  [api-gateway] GET /api/v1/cart 200 94ms
+2026-11-28 09:03:12.736 INFO  [inventory-service] Stock check sku-907 ok
+2026-11-28 09:03:13.181 INFO  [payment-service] Payment intent a0dfa158 created
+2026-11-28 09:03:13.593 INFO  [inventory-service] Stock check sku-56 ok
+2026-11-28 09:03:13.770 INFO  [api-gateway] GET /api/v1/products 200 32ms
+2026-11-28 09:03:14.083 INFO  [api-gateway] GET /api/v1/cart 200 40ms
+2026-11-28 09:03:14.461 INFO  [checkout-service] Order bbb19095 validated
+2026-11-28 09:03:14.827 INFO  [api-gateway] GET /api/v1/products 200 57ms
+2026-11-28 09:03:15.171 INFO  [payment-service] Payment intent 6051a158 created
+2026-11-28 09:03:15.534 INFO  [payment-service] Payment intent 4daed4e4 created
+2026-11-28 09:03:15.773 INFO  [api-gateway] GET /api/v1/products 200 86ms
+2026-11-28 09:03:16.041 INFO  [api-gateway] GET /api/v1/cart 200 106ms
+2026-11-28 09:03:16.373 DEBUG [auth-service] Token refreshed for session 767a3ef6
+2026-11-28 09:03:16.809 INFO  [api-gateway] GET /api/v1/cart 200 103ms
+2026-11-28 09:03:17.016 INFO  [payment-service] Payment intent 31d98e8b created
+2026-11-28 09:03:17.470 INFO  [search-service] Query served in 64ms (hits=504)
+2026-11-28 09:03:17.702 INFO  [inventory-service] Stock check sku-825 ok
+2026-11-28 09:03:18.196 INFO  [search-service] Query served in 29ms (hits=479)
+2026-11-28 09:03:18.459 INFO  [checkout-service] Order 425dc978 validated
+2026-11-28 09:03:18.636 INFO  [inventory-service] Stock check sku-845 ok
+2026-11-28 09:03:18.995 INFO  [api-gateway] GET /api/v1/products 200 109ms
+2026-11-28 09:03:19.322 INFO  [payment-service] Payment intent c1cefba1 created
+2026-11-28 09:03:19.649 INFO  [search-service] Query served in 163ms (hits=188)
+2026-11-28 09:03:19.924 INFO  [search-service] Query served in 34ms (hits=178)
+2026-11-28 09:03:20.098 INFO  [api-gateway] GET /api/v1/products 200 63ms
+2026-11-28 09:03:20.530 INFO  [checkout-service] Order 70e167aa validated
+2026-11-28 09:03:20.902 INFO  [api-gateway] GET /api/v1/products 200 34ms
+2026-11-28 09:03:21.372 INFO  [inventory-service] Stock check sku-267 ok
+2026-11-28 09:03:21.738 INFO  [inventory-service] Stock check sku-349 ok
+2026-11-28 09:03:22.061 INFO  [payment-service] Payment intent 5fa2d54f created
+2026-11-28 09:03:22.358 INFO  [api-gateway] GET /api/v1/products 200 46ms
+2026-11-28 09:03:22.799 INFO  [inventory-service] Stock check sku-988 ok
+2026-11-28 09:03:23.035 INFO  [api-gateway] GET /api/v1/products 200 31ms
+2026-11-28 09:03:23.231 INFO  [inventory-service] Stock check sku-117 ok
+2026-11-28 09:03:23.726 DEBUG [auth-service] Token refreshed for session 6a8f9450
+2026-11-28 09:03:24.048 DEBUG [auth-service] Token refreshed for session 670d16e1
+2026-11-28 09:03:24.491 DEBUG [auth-service] Token refreshed for session e276d375
+2026-11-28 09:03:24.874 INFO  [inventory-service] Stock check sku-406 ok
+2026-11-28 09:03:25.062 INFO  [api-gateway] GET /api/v1/products 200 130ms
+2026-11-28 09:03:25.409 INFO  [payment-service] Payment intent ff8a997b created
+2026-11-28 09:03:25.892 INFO  [checkout-service] Order 6e0be915 validated
+2026-11-28 09:03:26.118 INFO  [api-gateway] GET /api/v1/products 200 161ms
+2026-11-28 09:03:26.615 INFO  [payment-service] Payment intent d29baa91 created
+2026-11-28 09:03:26.888 INFO  [checkout-service] Order 44af1f1c validated
+2026-11-28 09:03:27.107 INFO  [checkout-service] Order 1db01d01 validated
+2026-11-28 09:03:27.531 DEBUG [auth-service] Token refreshed for session 601a6364
+2026-11-28 09:03:27.754 INFO  [inventory-service] Stock check sku-254 ok
+2026-11-28 09:03:28.091 INFO  [search-service] Query served in 69ms (hits=888)
+2026-11-28 09:03:28.481 DEBUG [auth-service] Token refreshed for session df44f3cf
+2026-11-28 09:03:28.693 INFO  [checkout-service] Order 8be0c6da validated
+2026-11-28 09:03:28.955 INFO  [inventory-service] Stock check sku-219 ok
+2026-11-28 09:03:29.142 INFO  [api-gateway] GET /api/v1/cart 200 103ms
+2026-11-28 09:03:29.456 DEBUG [auth-service] Token refreshed for session 4ea88c62
+2026-11-28 09:03:29.849 INFO  [api-gateway] GET /api/v1/cart 200 72ms
+2026-11-28 09:03:30.315 INFO  [payment-service] Payment intent c048a311 created
+2026-11-28 09:03:30.549 DEBUG [auth-service] Token refreshed for session afa1aaf4
+2026-11-28 09:03:31.036 INFO  [search-service] Query served in 162ms (hits=964)
+2026-11-28 09:03:31.228 INFO  [checkout-service] Order 3a807968 validated
+2026-11-28 09:03:31.683 INFO  [api-gateway] GET /api/v1/products 200 149ms
+2026-11-28 09:03:31.932 INFO  [payment-service] Payment intent 398f9b88 created
+2026-11-28 09:03:32.393 INFO  [api-gateway] GET /api/v1/products 200 118ms
+2026-11-28 09:03:32.725 INFO  [search-service] Query served in 71ms (hits=272)
+2026-11-28 09:03:32.960 INFO  [payment-service] Payment intent f5836160 created
+2026-11-28 09:03:33.274 INFO  [payment-service] Payment intent 0fc39be3 created
+2026-11-28 09:03:33.658 INFO  [checkout-service] Order 88ec50f8 validated
+2026-11-28 09:03:34.062 INFO  [inventory-service] Stock check sku-580 ok
+2026-11-28 09:03:34.493 INFO  [payment-service] Payment intent 72a553ac created
+2026-11-28 09:03:34.710 INFO  [payment-service] Payment intent ea8c7076 created
+2026-11-28 09:03:35.169 INFO  [inventory-service] Stock check sku-859 ok
+2026-11-28 09:03:35.539 INFO  [api-gateway] GET /api/v1/cart 200 19ms
+2026-11-28 09:03:35.940 INFO  [api-gateway] GET /api/v1/products 200 61ms
+2026-11-28 09:03:36.160 INFO  [inventory-service] Stock check sku-211 ok
+2026-11-28 09:03:36.607 INFO  [search-service] Query served in 131ms (hits=959)
+2026-11-28 09:03:36.963 INFO  [inventory-service] Stock check sku-903 ok
+2026-11-28 09:03:37.148 INFO  [search-service] Query served in 135ms (hits=647)
+2026-11-28 09:03:37.602 INFO  [search-service] Query served in 69ms (hits=838)
+2026-11-28 09:03:38.054 INFO  [api-gateway] GET /api/v1/cart 200 40ms
+2026-11-28 09:03:38.334 INFO  [api-gateway] GET /api/v1/products 200 132ms
+2026-11-28 09:03:38.549 INFO  [payment-service] Payment intent 62a4a1b8 created
+2026-11-28 09:03:38.732 INFO  [checkout-service] Order 444d5c74 validated
+2026-11-28 09:03:39.121 INFO  [checkout-service] Order 42f4eeef validated
+2026-11-28 09:03:39.336 INFO  [search-service] Query served in 128ms (hits=874)
+2026-11-28 09:03:39.543 INFO  [search-service] Query served in 14ms (hits=887)
+2026-11-28 09:03:39.989 INFO  [api-gateway] GET /api/v1/products 200 115ms
+2026-11-28 09:03:40.379 INFO  [inventory-service] Stock check sku-546 ok
+2026-11-28 09:03:40.706 INFO  [payment-service] Payment intent 6306bec0 created
+2026-11-28 09:03:40.912 INFO  [inventory-service] Stock check sku-550 ok
+2026-11-28 09:03:41.222 INFO  [api-gateway] GET /api/v1/products 200 110ms
+2026-11-28 09:03:41.680 DEBUG [auth-service] Token refreshed for session 0a9db455
+2026-11-28 09:03:42.178 DEBUG [auth-service] Token refreshed for session 55ac7358
+2026-11-28 09:03:42.401 INFO  [payment-service] Payment intent 6d85d96f created
+2026-11-28 09:03:42.890 INFO  [checkout-service] Order 81936c29 validated
+2026-11-28 09:03:43.237 INFO  [api-gateway] GET /api/v1/products 200 51ms
+2026-11-28 09:03:43.504 INFO  [api-gateway] GET /api/v1/cart 200 164ms
+2026-11-28 09:03:43.967 INFO  [api-gateway] GET /api/v1/products 200 140ms
+2026-11-28 09:03:44.362 INFO  [search-service] Query served in 162ms (hits=914)
+2026-11-28 09:03:44.595 DEBUG [auth-service] Token refreshed for session 85a8a176
+2026-11-28 09:03:45.003 INFO  [checkout-service] Order 2ea34d04 validated
+2026-11-28 09:03:45.405 INFO  [inventory-service] Stock check sku-487 ok
+2026-11-28 09:03:45.764 INFO  [search-service] Query served in 58ms (hits=373)
+2026-11-28 09:03:46.159 INFO  [search-service] Query served in 116ms (hits=435)
+2026-11-28 09:03:46.447 DEBUG [auth-service] Token refreshed for session b6a98fab
+2026-11-28 09:03:46.737 DEBUG [auth-service] Token refreshed for session f0610704
+2026-11-28 09:03:46.978 INFO  [payment-service] Payment intent 6b79946e created
+2026-11-28 09:03:47.365 INFO  [payment-service] Payment intent 798af026 created
+2026-11-28 09:03:47.698 INFO  [checkout-service] Order 5e691f27 validated
+2026-11-28 09:03:48.049 DEBUG [auth-service] Token refreshed for session 996c0b08
+2026-11-28 09:03:48.498 INFO  [api-gateway] GET /api/v1/products 200 75ms
+2026-11-28 09:03:48.929 INFO  [api-gateway] GET /api/v1/products 200 108ms
+2026-11-28 09:03:49.305 INFO  [payment-service] Payment intent 655cc56e created
+2026-11-28 09:03:49.524 INFO  [api-gateway] GET /api/v1/products 200 91ms
+2026-11-28 09:03:49.713 INFO  [payment-service] Payment intent e9378346 created
+2026-11-28 09:03:50.174 INFO  [api-gateway] GET /api/v1/cart 200 80ms
+2026-11-28 09:03:50.669 INFO  [checkout-service] Order af6b15d7 validated
+2026-11-28 09:03:50.916 INFO  [inventory-service] Stock check sku-766 ok
+2026-11-28 09:03:51.243 INFO  [checkout-service] Order 1a32a937 validated
+2026-11-28 09:03:51.583 INFO  [api-gateway] GET /api/v1/products 200 172ms
+2026-11-28 09:03:51.864 INFO  [inventory-service] Stock check sku-624 ok
+2026-11-28 09:03:52.259 DEBUG [auth-service] Token refreshed for session cc01747d
+2026-11-28 09:03:52.427 INFO  [api-gateway] GET /api/v1/cart 200 137ms
+2026-11-28 09:03:52.813 INFO  [api-gateway] GET /api/v1/products 200 177ms
+2026-11-28 09:03:53.255 INFO  [api-gateway] GET /api/v1/products 200 125ms
+2026-11-28 09:03:53.569 INFO  [api-gateway] GET /api/v1/cart 200 23ms
+2026-11-28 09:03:53.775 INFO  [search-service] Query served in 51ms (hits=644)
+2026-11-28 09:03:54.080 INFO  [payment-service] Payment intent a392bf0d created
+2026-11-28 09:03:54.250 INFO  [api-gateway] GET /api/v1/cart 200 100ms
+2026-11-28 09:03:54.662 DEBUG [auth-service] Token refreshed for session 88fbabb3
+2026-11-28 09:03:54.959 INFO  [search-service] Query served in 147ms (hits=575)
+2026-11-28 09:03:55.316 DEBUG [auth-service] Token refreshed for session 0ecfca3e
+2026-11-28 09:03:55.739 INFO  [api-gateway] GET /api/v1/products 200 113ms
+2026-11-28 09:03:56.221 INFO  [payment-service] Payment intent f2f06ebc created
+2026-11-28 09:03:56.554 INFO  [inventory-service] Stock check sku-94 ok
+2026-11-28 09:03:57.036 INFO  [payment-service] Payment intent 7162790e created
+2026-11-28 09:03:57.318 DEBUG [auth-service] Token refreshed for session b4f0abdb
+2026-11-28 09:03:57.726 INFO  [search-service] Query served in 30ms (hits=208)
+2026-11-28 09:03:57.986 INFO  [api-gateway] GET /api/v1/products 200 106ms
+2026-11-28 09:03:58.233 INFO  [search-service] Query served in 118ms (hits=916)
+2026-11-28 09:03:58.468 INFO  [search-service] Query served in 82ms (hits=949)
+2026-11-28 09:03:58.963 INFO  [api-gateway] GET /api/v1/cart 200 22ms
+2026-11-28 09:03:59.310 INFO  [inventory-service] Stock check sku-59 ok
+2026-11-28 09:03:59.721 INFO  [checkout-service] Order fb529298 validated
+2026-11-28 09:04:00.078 INFO  [inventory-service] Stock check sku-85 ok
+2026-11-28 09:04:00.344 INFO  [api-gateway] GET /api/v1/cart 200 70ms
+2026-11-28 09:04:00.606 INFO  [payment-service] Payment intent 5ec04ef1 created
+2026-11-28 09:04:00.996 INFO  [payment-service] Payment intent 88059159 created
+2026-11-28 09:04:01.403 INFO  [inventory-service] Stock check sku-422 ok
+2026-11-28 09:04:01.849 INFO  [payment-service] Payment intent 93879f51 created
+2026-11-28 09:04:02.200 INFO  [inventory-service] Stock check sku-508 ok
+2026-11-28 09:04:02.568 INFO  [api-gateway] GET /api/v1/cart 200 57ms
+2026-11-28 09:04:02.907 INFO  [search-service] Query served in 38ms (hits=772)
+2026-11-28 09:04:03.087 INFO  [payment-service] Payment intent 8e95acc0 created
+2026-11-28 09:04:03.441 INFO  [api-gateway] GET /api/v1/products 200 170ms
+2026-11-28 09:04:03.675 DEBUG [auth-service] Token refreshed for session e9df6257
+2026-11-28 09:04:03.843 INFO  [search-service] Query served in 69ms (hits=277)
+2026-11-28 09:04:04.068 INFO  [inventory-service] Stock check sku-876 ok
+2026-11-28 09:04:04.274 INFO  [payment-service] Payment intent 7ef0f168 created
+2026-11-28 09:04:04.535 INFO  [api-gateway] GET /api/v1/products 200 145ms
+2026-11-28 09:04:04.771 INFO  [api-gateway] GET /api/v1/cart 200 138ms
+2026-11-28 09:04:05.148 INFO  [payment-service] Payment intent dc18fdeb created
+2026-11-28 09:04:05.553 DEBUG [auth-service] Token refreshed for session 3546ef28
+2026-11-28 09:04:05.757 INFO  [inventory-service] Stock check sku-133 ok
+2026-11-28 09:04:06.134 DEBUG [auth-service] Token refreshed for session 8dce5208
+2026-11-28 09:04:06.374 INFO  [checkout-service] Order fb9ee575 validated
+2026-11-28 09:04:06.782 INFO  [search-service] Query served in 166ms (hits=422)
+2026-11-28 09:04:07.239 INFO  [api-gateway] GET /api/v1/products 200 42ms
+2026-11-28 09:04:07.658 INFO  [search-service] Query served in 100ms (hits=954)
+2026-11-28 09:04:07.880 INFO  [api-gateway] GET /api/v1/cart 200 18ms
+2026-11-28 09:04:08.070 INFO  [checkout-service] Order 35a1308f validated
+2026-11-28 09:04:08.261 INFO  [checkout-service] Order 632aff7f validated
+2026-11-28 09:04:08.713 INFO  [api-gateway] GET /api/v1/products 200 76ms
+2026-11-28 09:04:09.084 DEBUG [auth-service] Token refreshed for session 71ff2b03
+2026-11-28 09:04:09.287 INFO  [payment-service] Payment intent 0b52d25d created
+2026-11-28 09:04:09.560 INFO  [search-service] Query served in 111ms (hits=301)
+2026-11-28 09:04:09.955 DEBUG [auth-service] Token refreshed for session efff1ea6
+2026-11-28 09:04:10.454 INFO  [payment-service] Payment intent a6a42388 created
+2026-11-28 09:04:10.681 INFO  [inventory-service] Stock check sku-943 ok
+2026-11-28 09:04:10.891 INFO  [api-gateway] GET /api/v1/cart 200 160ms
+2026-11-28 09:04:11.236 INFO  [checkout-service] Order ab636d1a validated
+2026-11-28 09:04:11.582 INFO  [api-gateway] GET /api/v1/products 200 179ms
+2026-11-28 09:04:11.795 INFO  [checkout-service] Order 48a3ca7c validated
+2026-11-28 09:04:12.112 INFO  [search-service] Query served in 161ms (hits=24)
+2026-11-28 09:04:12.525 DEBUG [auth-service] Token refreshed for session 31dcc62c
+2026-11-28 09:04:12.954 INFO  [search-service] Query served in 40ms (hits=368)
+2026-11-28 09:04:13.305 DEBUG [auth-service] Token refreshed for session 2f42ddaa
+2026-11-28 09:04:13.486 DEBUG [auth-service] Token refreshed for session 76dee385
+2026-11-28 09:04:13.956 INFO  [checkout-service] Order 8a1565a1 validated
+2026-11-28 09:04:14.388 INFO  [search-service] Query served in 139ms (hits=451)
+2026-11-28 09:04:14.749 INFO  [search-service] Query served in 26ms (hits=243)
+2026-11-28 09:04:15.246 INFO  [search-service] Query served in 85ms (hits=609)
+2026-11-28 09:04:15.637 INFO  [checkout-service] Order dca76957 validated
+2026-11-28 09:04:15.878 INFO  [api-gateway] GET /api/v1/products 200 37ms
+2026-11-28 09:04:16.132 INFO  [payment-service] Payment intent 7e4e56d0 created
+2026-11-28 09:04:16.346 INFO  [search-service] Query served in 65ms (hits=747)
+2026-11-28 09:04:16.764 INFO  [search-service] Query served in 122ms (hits=876)
+2026-11-28 09:04:17.046 INFO  [search-service] Query served in 86ms (hits=21)
+2026-11-28 09:04:17.534 INFO  [api-gateway] GET /api/v1/products 200 124ms
+2026-11-28 09:04:17.842 DEBUG [auth-service] Token refreshed for session 9d0b4e8b
+2026-11-28 09:04:18.316 INFO  [api-gateway] GET /api/v1/cart 200 17ms
+2026-11-28 09:04:18.545 INFO  [inventory-service] Stock check sku-769 ok
+2026-11-28 09:04:18.833 INFO  [checkout-service] Order d6d92c31 validated
+2026-11-28 09:04:19.330 INFO  [api-gateway] GET /api/v1/products 200 109ms
+2026-11-28 09:04:19.583 INFO  [search-service] Query served in 57ms (hits=66)
+2026-11-28 09:04:19.787 INFO  [payment-service] Payment intent f6ab3d43 created
+2026-11-28 09:04:20.010 INFO  [checkout-service] Order 5dd547f6 validated
+2026-11-28 09:04:20.218 INFO  [search-service] Query served in 16ms (hits=867)
+2026-11-28 09:04:20.717 INFO  [checkout-service] Order 9fe4d49a validated
+2026-11-28 09:04:20.896 INFO  [inventory-service] Stock check sku-217 ok
+2026-11-28 09:04:21.390 DEBUG [auth-service] Token refreshed for session 5226a273
+2026-11-28 09:04:21.617 INFO  [checkout-service] Order c310d925 validated
+2026-11-28 09:04:22.080 INFO  [api-gateway] GET /api/v1/products 200 53ms
+2026-11-28 09:04:22.474 DEBUG [auth-service] Token refreshed for session 991caefc
+2026-11-28 09:04:22.794 INFO  [search-service] Query served in 41ms (hits=226)
+2026-11-28 09:04:23.066 INFO  [inventory-service] Stock check sku-717 ok
+2026-11-28 09:04:23.388 DEBUG [auth-service] Token refreshed for session 0ba10296
+2026-11-28 09:04:23.802 INFO  [checkout-service] Order b487ded1 validated
+2026-11-28 09:04:24.177 INFO  [payment-service] Payment intent 55c5bc11 created
+2026-11-28 09:04:24.464 DEBUG [auth-service] Token refreshed for session 048d5e51
+2026-11-28 09:04:24.637 INFO  [checkout-service] Order 26bc8362 validated
+2026-11-28 09:04:24.996 INFO  [checkout-service] Order cfd63098 validated
+2026-11-28 09:04:25.416 INFO  [api-gateway] GET /api/v1/products 200 126ms
+2026-11-28 09:04:25.749 DEBUG [auth-service] Token refreshed for session 929b6f9b
+2026-11-28 09:04:26.148 INFO  [checkout-service] Order 58ca6219 validated
+2026-11-28 09:04:26.546 DEBUG [auth-service] Token refreshed for session 27081fa8
+2026-11-28 09:04:26.738 INFO  [search-service] Query served in 174ms (hits=961)
+2026-11-28 09:04:27.009 INFO  [api-gateway] GET /api/v1/products 200 34ms
+2026-11-28 09:04:27.357 INFO  [api-gateway] GET /api/v1/products 200 107ms
+2026-11-28 09:04:27.673 DEBUG [auth-service] Token refreshed for session db54f614
+2026-11-28 09:04:28.090 DEBUG [auth-service] Token refreshed for session 332c344f
+2026-11-28 09:04:28.524 INFO  [payment-service] Payment intent 5fc7092c created
+2026-11-28 09:04:28.894 INFO  [checkout-service] Order d5443a33 validated
+2026-11-28 09:04:29.109 INFO  [checkout-service] Order 713e3766 validated
+2026-11-28 09:04:29.399 INFO  [search-service] Query served in 74ms (hits=776)
+2026-11-28 09:04:29.808 INFO  [payment-service] Payment intent df5d6515 created
+2026-11-28 09:04:30.234 INFO  [api-gateway] GET /api/v1/products 200 123ms
+2026-11-28 09:04:30.599 INFO  [search-service] Query served in 151ms (hits=292)
+2026-11-28 09:04:30.952 INFO  [checkout-service] Order e4b6364b validated
+2026-11-28 09:04:31.367 INFO  [inventory-service] Stock check sku-37 ok
+2026-11-28 09:04:31.867 DEBUG [auth-service] Token refreshed for session f760e434
+2026-11-28 09:04:32.295 INFO  [inventory-service] Stock check sku-731 ok
+2026-11-28 09:04:32.498 INFO  [api-gateway] GET /api/v1/products 200 24ms
+2026-11-28 09:04:32.871 INFO  [search-service] Query served in 66ms (hits=951)
+2026-11-28 09:04:33.285 DEBUG [auth-service] Token refreshed for session 45160aeb
+2026-11-28 09:04:33.496 INFO  [api-gateway] GET /api/v1/cart 200 131ms
+2026-11-28 09:04:33.977 DEBUG [auth-service] Token refreshed for session 9d9559f0
+2026-11-28 09:04:34.468 INFO  [api-gateway] GET /api/v1/cart 200 73ms
+2026-11-28 09:04:34.830 INFO  [payment-service] Payment intent 5e3f47aa created
+2026-11-28 09:04:35.002 INFO  [search-service] Query served in 73ms (hits=595)
+2026-11-28 09:04:35.236 INFO  [api-gateway] GET /api/v1/products 200 157ms
+2026-11-28 09:04:35.608 INFO  [api-gateway] GET /api/v1/cart 200 15ms
+2026-11-28 09:04:35.934 DEBUG [auth-service] Token refreshed for session 46500dff
+2026-11-28 09:04:36.320 DEBUG [auth-service] Token refreshed for session c8de875a
+2026-11-28 09:04:36.585 INFO  [checkout-service] Order fbcc5c90 validated
+2026-11-28 09:04:36.906 DEBUG [auth-service] Token refreshed for session 61620fe3
+2026-11-28 09:04:37.387 INFO  [search-service] Query served in 82ms (hits=446)
+2026-11-28 09:04:37.841 INFO  [api-gateway] GET /api/v1/cart 200 25ms
+2026-11-28 09:04:38.051 INFO  [payment-service] Payment intent 85974997 created
+2026-11-28 09:04:38.351 INFO  [api-gateway] GET /api/v1/products 200 42ms
+2026-11-28 09:04:38.841 INFO  [checkout-service] Order ebccc86e validated
+2026-11-28 09:04:39.105 INFO  [api-gateway] GET /api/v1/cart 200 59ms
+2026-11-28 09:04:39.547 INFO  [search-service] Query served in 101ms (hits=970)
+2026-11-28 09:04:39.716 INFO  [search-service] Query served in 117ms (hits=669)
+2026-11-28 09:04:40.065 INFO  [checkout-service] Order 73195aa7 validated
+2026-11-28 09:04:40.325 INFO  [payment-service] Payment intent e48b5352 created
+2026-11-28 09:04:40.745 INFO  [inventory-service] Stock check sku-438 ok
+2026-11-28 09:04:41.103 INFO  [payment-service] Payment intent e8354b08 created
+2026-11-28 09:04:41.510 INFO  [inventory-service] Stock check sku-924 ok
+2026-11-28 09:04:41.827 INFO  [api-gateway] GET /api/v1/products 200 145ms
+2026-11-28 09:04:42.256 INFO  [search-service] Query served in 82ms (hits=189)
+2026-11-28 09:04:42.553 INFO  [checkout-service] Order aec71a61 validated
+2026-11-28 09:04:43.009 INFO  [api-gateway] GET /api/v1/products 200 134ms
+2026-11-28 09:04:43.403 INFO  [payment-service] Payment intent af1b4c36 created
+2026-11-28 09:04:43.667 INFO  [search-service] Query served in 108ms (hits=742)
+2026-11-28 09:04:44.070 INFO  [inventory-service] Stock check sku-751 ok
+2026-11-28 09:04:44.508 INFO  [inventory-service] Stock check sku-326 ok
+2026-11-28 09:04:44.841 INFO  [api-gateway] GET /api/v1/products 200 172ms
+2026-11-28 09:04:45.189 INFO  [payment-service] Payment intent a2297227 created
+2026-11-28 09:04:45.678 INFO  [inventory-service] Stock check sku-781 ok
+2026-11-28 09:04:46.090 INFO  [payment-service] Payment intent c9dc6cea created
+2026-11-28 09:04:46.536 INFO  [api-gateway] GET /api/v1/products 200 41ms
+2026-11-28 09:04:46.728 DEBUG [auth-service] Token refreshed for session 8d17eccd
+2026-11-28 09:04:47.156 INFO  [api-gateway] GET /api/v1/products 200 15ms
+2026-11-28 09:04:47.335 INFO  [search-service] Query served in 171ms (hits=933)
+2026-11-28 09:04:47.694 INFO  [api-gateway] GET /api/v1/cart 200 99ms
+2026-11-28 09:04:48.027 INFO  [search-service] Query served in 50ms (hits=354)
+2026-11-28 09:04:48.211 INFO  [inventory-service] Stock check sku-871 ok
+2026-11-28 09:04:48.396 INFO  [api-gateway] GET /api/v1/products 200 168ms
+2026-11-28 09:04:48.893 INFO  [api-gateway] GET /api/v1/cart 200 84ms
+2026-11-28 09:04:49.059 INFO  [search-service] Query served in 50ms (hits=979)
+2026-11-28 09:04:49.433 INFO  [api-gateway] GET /api/v1/products 200 92ms
+2026-11-28 09:04:49.764 INFO  [checkout-service] Order bb765f5c validated
+2026-11-28 09:04:50.023 INFO  [api-gateway] GET /api/v1/cart 200 135ms
+2026-11-28 09:04:50.445 INFO  [payment-service] Payment intent 4f64088f created
+2026-11-28 09:04:50.732 INFO  [payment-service] Payment intent 5f795761 created
+2026-11-28 09:04:51.057 INFO  [payment-service] Payment intent ccd6007d created
+2026-11-28 09:04:51.467 INFO  [api-gateway] GET /api/v1/products 200 43ms
+2026-11-28 09:04:51.861 INFO  [payment-service] Payment intent 3d576b19 created
+2026-11-28 09:04:52.038 INFO  [inventory-service] Stock check sku-715 ok
+2026-11-28 09:04:52.304 INFO  [search-service] Query served in 162ms (hits=640)
+2026-11-28 09:04:52.574 INFO  [api-gateway] GET /api/v1/cart 200 42ms
+2026-11-28 09:04:52.901 DEBUG [auth-service] Token refreshed for session 7b91cf15
+2026-11-28 09:04:53.266 INFO  [payment-service] Payment intent 8c53e717 created
+2026-11-28 09:04:53.466 INFO  [api-gateway] GET /api/v1/products 200 17ms
+2026-11-28 09:04:53.909 DEBUG [auth-service] Token refreshed for session 1339e43d
+2026-11-28 09:04:54.278 INFO  [inventory-service] Stock check sku-222 ok
+2026-11-28 09:04:54.550 DEBUG [auth-service] Token refreshed for session 1ec6d9a1
+2026-11-28 09:04:54.805 INFO  [api-gateway] GET /api/v1/products 200 66ms
+2026-11-28 09:04:55.082 INFO  [payment-service] Payment intent 92f65660 created
+2026-11-28 09:04:55.409 DEBUG [auth-service] Token refreshed for session 7fa0fd7f
+2026-11-28 09:04:55.872 INFO  [inventory-service] Stock check sku-443 ok
+2026-11-28 09:04:56.104 INFO  [api-gateway] GET /api/v1/products 200 127ms
+2026-11-28 09:04:56.285 INFO  [payment-service] Payment intent e4521bee created
+2026-11-28 09:04:56.576 INFO  [search-service] Query served in 108ms (hits=708)
+2026-11-28 09:04:57.032 INFO  [inventory-service] Stock check sku-990 ok
+2026-11-28 09:04:57.397 INFO  [api-gateway] GET /api/v1/products 200 37ms
+2026-11-28 09:04:57.804 INFO  [api-gateway] GET /api/v1/products 200 169ms
+2026-11-28 09:04:57.975 INFO  [inventory-service] Stock check sku-353 ok
+2026-11-28 09:04:58.448 INFO  [api-gateway] GET /api/v1/cart 200 102ms
+2026-11-28 09:04:58.692 INFO  [payment-service] Payment intent cbe91f36 created
+2026-11-28 09:04:58.919 INFO  [api-gateway] GET /api/v1/products 200 95ms
+2026-11-28 09:04:59.209 INFO  [api-gateway] GET /api/v1/cart 200 175ms
+2026-11-28 09:04:59.696 INFO  [checkout-service] Order 3dc8e455 validated

@@ -1,0 +1,1265 @@
+2026-11-28 00:00:00.000 INFO  [api-gateway] GET /api/v1/cart 200 163ms
+2026-11-28 00:00:00.355 DEBUG [auth-service] Token refreshed for session a02f34a6
+2026-11-28 00:00:00.554 DEBUG [auth-service] Token refreshed for session e8a8529f
+2026-11-28 00:00:00.960 INFO  [checkout-service] Order 3bfd1d33 validated
+2026-11-28 00:00:01.366 DEBUG [auth-service] Token refreshed for session 79f248b0
+2026-11-28 00:00:01.859 INFO  [search-service] Query served in 50ms (hits=651)
+2026-11-28 00:00:02.102 INFO  [search-service] Query served in 145ms (hits=760)
+2026-11-28 00:00:02.275 INFO  [payment-service] Payment intent 28ce6f24 created
+2026-11-28 00:00:02.743 INFO  [api-gateway] GET /api/v1/products 200 89ms
+2026-11-28 00:00:03.046 INFO  [inventory-service] Stock check sku-943 ok
+2026-11-28 00:00:03.410 INFO  [payment-service] Payment intent 651c5253 created
+2026-11-28 00:00:03.871 INFO  [inventory-service] Stock check sku-375 ok
+2026-11-28 00:00:04.086 INFO  [api-gateway] GET /api/v1/products 200 46ms
+2026-11-28 00:00:04.384 INFO  [payment-service] Payment intent c76abf43 created
+2026-11-28 00:00:04.704 INFO  [inventory-service] Stock check sku-396 ok
+2026-11-28 00:00:05.163 INFO  [checkout-service] Order 95c76ab4 validated
+2026-11-28 00:00:05.628 INFO  [api-gateway] GET /api/v1/cart 200 98ms
+2026-11-28 00:00:05.808 INFO  [search-service] Query served in 83ms (hits=621)
+2026-11-28 00:00:06.057 INFO  [payment-service] Payment intent f6f22f41 created
+2026-11-28 00:00:06.515 DEBUG [auth-service] Token refreshed for session b6bcb64f
+2026-11-28 00:00:06.789 INFO  [payment-service] Payment intent 445fad2a created
+2026-11-28 00:00:07.018 INFO  [api-gateway] GET /api/v1/products 200 135ms
+2026-11-28 00:00:07.431 INFO  [api-gateway] GET /api/v1/products 200 100ms
+2026-11-28 00:00:07.807 INFO  [api-gateway] GET /api/v1/cart 200 17ms
+2026-11-28 00:00:08.185 INFO  [search-service] Query served in 42ms (hits=620)
+2026-11-28 00:00:08.665 INFO  [search-service] Query served in 23ms (hits=736)
+2026-11-28 00:00:09.131 INFO  [checkout-service] Order e1830294 validated
+2026-11-28 00:00:09.439 DEBUG [auth-service] Token refreshed for session ff9e4840
+2026-11-28 00:00:09.763 INFO  [api-gateway] GET /api/v1/products 200 31ms
+2026-11-28 00:00:10.203 INFO  [api-gateway] GET /api/v1/products 200 62ms
+2026-11-28 00:00:10.518 DEBUG [auth-service] Token refreshed for session 27fca832
+2026-11-28 00:00:10.705 INFO  [search-service] Query served in 98ms (hits=369)
+2026-11-28 00:00:10.941 INFO  [search-service] Query served in 108ms (hits=472)
+2026-11-28 00:00:11.373 INFO  [inventory-service] Stock check sku-610 ok
+2026-11-28 00:00:11.825 INFO  [api-gateway] GET /api/v1/products 200 170ms
+2026-11-28 00:00:12.250 INFO  [checkout-service] Order a260db3c validated
+2026-11-28 00:00:12.537 INFO  [checkout-service] Order fa50ecd7 validated
+2026-11-28 00:00:12.969 INFO  [checkout-service] Order 56c2adc0 validated
+2026-11-28 00:00:13.347 DEBUG [auth-service] Token refreshed for session 05222fb2
+2026-11-28 00:00:13.828 DEBUG [auth-service] Token refreshed for session 221de112
+2026-11-28 00:00:14.318 INFO  [payment-service] Payment intent 775c303c created
+2026-11-28 00:00:14.664 DEBUG [auth-service] Token refreshed for session bcefd0a7
+2026-11-28 00:00:14.841 DEBUG [auth-service] Token refreshed for session f4707652
+2026-11-28 00:00:15.017 INFO  [checkout-service] Order a0c2995f validated
+2026-11-28 00:00:15.335 DEBUG [auth-service] Token refreshed for session 51ed2f15
+2026-11-28 00:00:15.687 INFO  [api-gateway] GET /api/v1/cart 200 92ms
+2026-11-28 00:00:16.157 INFO  [checkout-service] Order c98c9e51 validated
+2026-11-28 00:00:16.376 INFO  [search-service] Query served in 18ms (hits=583)
+2026-11-28 00:00:16.609 INFO  [checkout-service] Order 38f83d74 validated
+2026-11-28 00:00:16.912 INFO  [api-gateway] GET /api/v1/cart 200 95ms
+2026-11-28 00:00:17.300 INFO  [payment-service] Payment intent 1a124c15 created
+2026-11-28 00:00:17.630 INFO  [checkout-service] Order 703cff0b validated
+2026-11-28 00:00:17.882 INFO  [api-gateway] GET /api/v1/products 200 98ms
+2026-11-28 00:00:18.159 DEBUG [auth-service] Token refreshed for session 454608a5
+2026-11-28 00:00:18.386 INFO  [api-gateway] GET /api/v1/products 200 147ms
+2026-11-28 00:00:18.713 INFO  [search-service] Query served in 159ms (hits=885)
+2026-11-28 00:00:19.021 INFO  [checkout-service] Order 15e58ecb validated
+2026-11-28 00:00:19.504 INFO  [checkout-service] Order 21334eb0 validated
+2026-11-28 00:00:19.819 DEBUG [auth-service] Token refreshed for session 76f7f138
+2026-11-28 00:00:20.309 INFO  [inventory-service] Stock check sku-582 ok
+2026-11-28 00:00:20.684 INFO  [api-gateway] GET /api/v1/products 200 117ms
+2026-11-28 00:00:20.852 INFO  [inventory-service] Stock check sku-523 ok
+2026-11-28 00:00:21.240 DEBUG [auth-service] Token refreshed for session 08460086
+2026-11-28 00:00:21.639 INFO  [search-service] Query served in 144ms (hits=296)
+2026-11-28 00:00:22.083 INFO  [checkout-service] Order dc8d4dd1 validated
+2026-11-28 00:00:22.550 INFO  [checkout-service] Order cf68bc28 validated
+2026-11-28 00:00:22.739 INFO  [api-gateway] GET /api/v1/products 200 143ms
+2026-11-28 00:00:23.125 DEBUG [auth-service] Token refreshed for session 035d7017
+2026-11-28 00:00:23.352 INFO  [api-gateway] GET /api/v1/cart 200 140ms
+2026-11-28 00:00:23.528 DEBUG [auth-service] Token refreshed for session 69eb8cb4
+2026-11-28 00:00:24.007 INFO  [api-gateway] GET /api/v1/products 200 99ms
+2026-11-28 00:00:24.449 INFO  [inventory-service] Stock check sku-227 ok
+2026-11-28 00:00:24.716 INFO  [api-gateway] GET /api/v1/products 200 148ms
+2026-11-28 00:00:24.943 INFO  [api-gateway] GET /api/v1/cart 200 73ms
+2026-11-28 00:00:25.174 INFO  [search-service] Query served in 13ms (hits=644)
+2026-11-28 00:00:25.632 INFO  [search-service] Query served in 114ms (hits=775)
+2026-11-28 00:00:25.936 INFO  [api-gateway] GET /api/v1/cart 200 80ms
+2026-11-28 00:00:26.368 INFO  [inventory-service] Stock check sku-331 ok
+2026-11-28 00:00:26.534 INFO  [search-service] Query served in 26ms (hits=130)
+2026-11-28 00:00:26.723 INFO  [api-gateway] GET /api/v1/products 200 24ms
+2026-11-28 00:00:26.905 INFO  [search-service] Query served in 34ms (hits=515)
+2026-11-28 00:00:27.321 INFO  [checkout-service] Order 50884d44 validated
+2026-11-28 00:00:27.666 INFO  [inventory-service] Stock check sku-601 ok
+2026-11-28 00:00:27.987 INFO  [checkout-service] Order 30eabfed validated
+2026-11-28 00:00:28.372 INFO  [api-gateway] GET /api/v1/products 200 44ms
+2026-11-28 00:00:28.732 INFO  [search-service] Query served in 32ms (hits=183)
+2026-11-28 00:00:28.919 INFO  [checkout-service] Order 9abc3e5b validated
+2026-11-28 00:00:29.362 INFO  [inventory-service] Stock check sku-45 ok
+2026-11-28 00:00:29.846 INFO  [inventory-service] Stock check sku-643 ok
+2026-11-28 00:00:30.266 INFO  [search-service] Query served in 92ms (hits=974)
+2026-11-28 00:00:30.646 INFO  [inventory-service] Stock check sku-224 ok
+2026-11-28 00:00:31.086 INFO  [checkout-service] Order 125321dc validated
+2026-11-28 00:00:31.469 INFO  [api-gateway] GET /api/v1/cart 200 121ms
+2026-11-28 00:00:31.649 INFO  [checkout-service] Order f8040688 validated
+2026-11-28 00:00:32.101 INFO  [search-service] Query served in 79ms (hits=476)
+2026-11-28 00:00:32.330 INFO  [search-service] Query served in 147ms (hits=386)
+2026-11-28 00:00:32.551 INFO  [payment-service] Payment intent 905813c6 created
+2026-11-28 00:00:32.769 INFO  [search-service] Query served in 162ms (hits=6)
+2026-11-28 00:00:33.177 INFO  [api-gateway] GET /api/v1/cart 200 72ms
+2026-11-28 00:00:33.365 DEBUG [auth-service] Token refreshed for session 90776240
+2026-11-28 00:00:33.723 INFO  [api-gateway] GET /api/v1/cart 200 18ms
+2026-11-28 00:00:33.951 INFO  [api-gateway] GET /api/v1/products 200 41ms
+2026-11-28 00:00:34.262 DEBUG [auth-service] Token refreshed for session cc7ab32f
+2026-11-28 00:00:34.446 INFO  [search-service] Query served in 156ms (hits=542)
+2026-11-28 00:00:34.734 INFO  [api-gateway] GET /api/v1/products 200 153ms
+2026-11-28 00:00:35.183 INFO  [api-gateway] GET /api/v1/products 200 152ms
+2026-11-28 00:00:35.637 INFO  [api-gateway] GET /api/v1/cart 200 31ms
+2026-11-28 00:00:36.133 INFO  [api-gateway] GET /api/v1/cart 200 128ms
+2026-11-28 00:00:36.500 INFO  [checkout-service] Order 9975c976 validated
+2026-11-28 00:00:36.845 DEBUG [auth-service] Token refreshed for session f76060ee
+2026-11-28 00:00:37.203 DEBUG [auth-service] Token refreshed for session f91a3a47
+2026-11-28 00:00:37.580 INFO  [search-service] Query served in 53ms (hits=708)
+2026-11-28 00:00:38.037 INFO  [search-service] Query served in 160ms (hits=947)
+2026-11-28 00:00:38.467 INFO  [payment-service] Payment intent 27fb0f58 created
+2026-11-28 00:00:38.838 INFO  [api-gateway] GET /api/v1/cart 200 53ms
+2026-11-28 00:00:39.251 INFO  [payment-service] Payment intent f3608d48 created
+2026-11-28 00:00:39.717 INFO  [payment-service] Payment intent 22e38f40 created
+2026-11-28 00:00:39.984 INFO  [api-gateway] GET /api/v1/cart 200 161ms
+2026-11-28 00:00:40.268 INFO  [search-service] Query served in 149ms (hits=799)
+2026-11-28 00:00:40.585 INFO  [payment-service] Payment intent 9860aae5 created
+2026-11-28 00:00:41.050 DEBUG [auth-service] Token refreshed for session e3b05135
+2026-11-28 00:00:41.373 INFO  [api-gateway] GET /api/v1/products 200 80ms
+2026-11-28 00:00:41.734 INFO  [api-gateway] GET /api/v1/cart 200 56ms
+2026-11-28 00:00:42.022 INFO  [checkout-service] Order c63244e3 validated
+2026-11-28 00:00:42.261 INFO  [inventory-service] Stock check sku-614 ok
+2026-11-28 00:00:42.532 INFO  [inventory-service] Stock check sku-924 ok
+2026-11-28 00:00:43.032 DEBUG [auth-service] Token refreshed for session 7b366e94
+2026-11-28 00:00:43.235 INFO  [search-service] Query served in 114ms (hits=752)
+2026-11-28 00:00:43.424 INFO  [inventory-service] Stock check sku-241 ok
+2026-11-28 00:00:43.921 INFO  [payment-service] Payment intent f56e5393 created
+2026-11-28 00:00:44.217 INFO  [api-gateway] GET /api/v1/cart 200 60ms
+2026-11-28 00:00:44.453 INFO  [api-gateway] GET /api/v1/cart 200 171ms
+2026-11-28 00:00:44.637 INFO  [checkout-service] Order dd771fce validated
+2026-11-28 00:00:44.963 INFO  [api-gateway] GET /api/v1/cart 200 120ms
+2026-11-28 00:00:45.172 INFO  [api-gateway] GET /api/v1/products 200 35ms
+2026-11-28 00:00:45.487 INFO  [api-gateway] GET /api/v1/products 200 103ms
+2026-11-28 00:00:45.825 INFO  [api-gateway] GET /api/v1/products 200 19ms
+2026-11-28 00:00:46.214 INFO  [inventory-service] Stock check sku-216 ok
+2026-11-28 00:00:46.709 DEBUG [auth-service] Token refreshed for session 64135548
+2026-11-28 00:00:47.153 INFO  [checkout-service] Order e2234703 validated
+2026-11-28 00:00:47.358 INFO  [payment-service] Payment intent 1cceb371 created
+2026-11-28 00:00:47.794 INFO  [checkout-service] Order 8716984f validated
+2026-11-28 00:00:48.151 INFO  [payment-service] Payment intent c1dff107 created
+2026-11-28 00:00:48.468 INFO  [payment-service] Payment intent f1b862d2 created
+2026-11-28 00:00:48.769 INFO  [api-gateway] GET /api/v1/products 200 98ms
+2026-11-28 00:00:49.209 DEBUG [auth-service] Token refreshed for session aab8cd32
+2026-11-28 00:00:49.635 INFO  [checkout-service] Order b7d4f68f validated
+2026-11-28 00:00:50.090 INFO  [payment-service] Payment intent a55566e7 created
+2026-11-28 00:00:50.579 INFO  [api-gateway] GET /api/v1/cart 200 57ms
+2026-11-28 00:00:50.977 INFO  [api-gateway] GET /api/v1/products 200 39ms
+2026-11-28 00:00:51.215 INFO  [checkout-service] Order b8713476 validated
+2026-11-28 00:00:51.686 INFO  [inventory-service] Stock check sku-664 ok
+2026-11-28 00:00:51.947 INFO  [inventory-service] Stock check sku-801 ok
+2026-11-28 00:00:52.203 INFO  [payment-service] Payment intent 1b7ff031 created
+2026-11-28 00:00:52.461 INFO  [search-service] Query served in 153ms (hits=590)
+2026-11-28 00:00:52.827 INFO  [checkout-service] Order 440e7cf7 validated
+2026-11-28 00:00:53.189 INFO  [api-gateway] GET /api/v1/products 200 46ms
+2026-11-28 00:00:53.613 INFO  [checkout-service] Order b208c036 validated
+2026-11-28 00:00:54.042 INFO  [checkout-service] Order f1ee5c7b validated
+2026-11-28 00:00:54.437 DEBUG [auth-service] Token refreshed for session 5a56a491
+2026-11-28 00:00:54.660 INFO  [api-gateway] GET /api/v1/cart 200 81ms
+2026-11-28 00:00:54.883 DEBUG [auth-service] Token refreshed for session 2f52100d
+2026-11-28 00:00:55.145 DEBUG [auth-service] Token refreshed for session ab8ee563
+2026-11-28 00:00:55.511 INFO  [search-service] Query served in 44ms (hits=623)
+2026-11-28 00:00:55.751 INFO  [search-service] Query served in 113ms (hits=199)
+2026-11-28 00:00:56.195 DEBUG [auth-service] Token refreshed for session 9180943b
+2026-11-28 00:00:56.464 INFO  [search-service] Query served in 76ms (hits=801)
+2026-11-28 00:00:56.780 INFO  [api-gateway] GET /api/v1/products 200 125ms
+2026-11-28 00:00:57.142 INFO  [checkout-service] Order e7fa5a36 validated
+2026-11-28 00:00:57.466 INFO  [payment-service] Payment intent fa1b24a5 created
+2026-11-28 00:00:57.785 INFO  [search-service] Query served in 135ms (hits=616)
+2026-11-28 00:00:58.048 INFO  [payment-service] Payment intent 009b829f created
+2026-11-28 00:00:58.333 INFO  [inventory-service] Stock check sku-641 ok
+2026-11-28 00:00:58.734 INFO  [api-gateway] GET /api/v1/cart 200 61ms
+2026-11-28 00:00:59.008 INFO  [api-gateway] GET /api/v1/products 200 140ms
+2026-11-28 00:00:59.401 INFO  [api-gateway] GET /api/v1/products 200 156ms
+2026-11-28 00:00:59.645 INFO  [api-gateway] GET /api/v1/cart 200 131ms
+2026-11-28 00:01:00.130 INFO  [api-gateway] GET /api/v1/products 200 18ms
+2026-11-28 00:01:00.415 DEBUG [auth-service] Token refreshed for session 7fa421ef
+2026-11-28 00:01:00.590 INFO  [checkout-service] Order 540e90f6 validated
+2026-11-28 00:01:00.932 INFO  [payment-service] Payment intent 149c9db1 created
+2026-11-28 00:01:01.405 INFO  [search-service] Query served in 20ms (hits=82)
+2026-11-28 00:01:01.746 INFO  [search-service] Query served in 64ms (hits=65)
+2026-11-28 00:01:02.014 INFO  [inventory-service] Stock check sku-324 ok
+2026-11-28 00:01:02.235 INFO  [search-service] Query served in 22ms (hits=80)
+2026-11-28 00:01:02.503 INFO  [payment-service] Payment intent 6438f66f created
+2026-11-28 00:01:02.911 INFO  [payment-service] Payment intent 899562ac created
+2026-11-28 00:01:03.293 INFO  [api-gateway] GET /api/v1/cart 200 178ms
+2026-11-28 00:01:03.470 INFO  [inventory-service] Stock check sku-708 ok
+2026-11-28 00:01:03.841 INFO  [inventory-service] Stock check sku-921 ok
+2026-11-28 00:01:04.026 INFO  [payment-service] Payment intent 5def4e41 created
+2026-11-28 00:01:04.381 INFO  [inventory-service] Stock check sku-611 ok
+2026-11-28 00:01:04.752 INFO  [api-gateway] GET /api/v1/cart 200 12ms
+2026-11-28 00:01:05.050 INFO  [search-service] Query served in 106ms (hits=876)
+2026-11-28 00:01:05.451 DEBUG [auth-service] Token refreshed for session 28ba5006
+2026-11-28 00:01:05.628 INFO  [api-gateway] GET /api/v1/cart 200 161ms
+2026-11-28 00:01:05.880 INFO  [payment-service] Payment intent 23a677bc created
+2026-11-28 00:01:06.357 INFO  [api-gateway] GET /api/v1/cart 200 125ms
+2026-11-28 00:01:06.553 INFO  [search-service] Query served in 17ms (hits=459)
+2026-11-28 00:01:06.881 INFO  [inventory-service] Stock check sku-732 ok
+2026-11-28 00:01:07.073 INFO  [api-gateway] GET /api/v1/cart 200 115ms
+2026-11-28 00:01:07.491 INFO  [api-gateway] GET /api/v1/products 200 68ms
+2026-11-28 00:01:07.856 INFO  [inventory-service] Stock check sku-341 ok
+2026-11-28 00:01:08.340 INFO  [api-gateway] GET /api/v1/products 200 100ms
+2026-11-28 00:01:08.810 INFO  [api-gateway] GET /api/v1/products 200 86ms
+2026-11-28 00:01:09.214 INFO  [search-service] Query served in 88ms (hits=256)
+2026-11-28 00:01:09.667 INFO  [checkout-service] Order d08e2a7a validated
+2026-11-28 00:01:10.155 INFO  [checkout-service] Order 17fdc390 validated
+2026-11-28 00:01:10.543 INFO  [api-gateway] GET /api/v1/products 200 163ms
+2026-11-28 00:01:10.762 INFO  [api-gateway] GET /api/v1/products 200 35ms
+2026-11-28 00:01:11.185 INFO  [api-gateway] GET /api/v1/products 200 135ms
+2026-11-28 00:01:11.611 INFO  [checkout-service] Order e65d8775 validated
+2026-11-28 00:01:12.021 INFO  [checkout-service] Order ead920f0 validated
+2026-11-28 00:01:12.204 INFO  [inventory-service] Stock check sku-622 ok
+2026-11-28 00:01:12.693 INFO  [inventory-service] Stock check sku-301 ok
+2026-11-28 00:01:12.953 INFO  [search-service] Query served in 117ms (hits=520)
+2026-11-28 00:01:13.318 DEBUG [auth-service] Token refreshed for session 89592521
+2026-11-28 00:01:13.690 INFO  [api-gateway] GET /api/v1/cart 200 110ms
+2026-11-28 00:01:14.139 INFO  [checkout-service] Order 5ce220e9 validated
+2026-11-28 00:01:14.517 INFO  [inventory-service] Stock check sku-799 ok
+2026-11-28 00:01:14.929 INFO  [checkout-service] Order d2288935 validated
+2026-11-28 00:01:15.354 INFO  [payment-service] Payment intent ea4141a9 created
+2026-11-28 00:01:15.718 INFO  [inventory-service] Stock check sku-176 ok
+2026-11-28 00:01:15.895 INFO  [search-service] Query served in 131ms (hits=777)
+2026-11-28 00:01:16.110 INFO  [checkout-service] Order 99c6793a validated
+2026-11-28 00:01:16.604 INFO  [api-gateway] GET /api/v1/products 200 168ms
+2026-11-28 00:01:17.000 INFO  [inventory-service] Stock check sku-379 ok
+2026-11-28 00:01:17.166 INFO  [api-gateway] GET /api/v1/products 200 61ms
+2026-11-28 00:01:17.385 INFO  [checkout-service] Order 4fb2de1a validated
+2026-11-28 00:01:17.781 INFO  [api-gateway] GET /api/v1/products 200 178ms
+2026-11-28 00:01:17.971 INFO  [api-gateway] GET /api/v1/cart 200 177ms
+2026-11-28 00:01:18.142 INFO  [api-gateway] GET /api/v1/products 200 70ms
+2026-11-28 00:01:18.414 INFO  [api-gateway] GET /api/v1/cart 200 155ms
+2026-11-28 00:01:18.838 INFO  [search-service] Query served in 166ms (hits=808)
+2026-11-28 00:01:19.278 INFO  [search-service] Query served in 60ms (hits=182)
+2026-11-28 00:01:19.762 INFO  [api-gateway] GET /api/v1/products 200 22ms
+2026-11-28 00:01:19.985 DEBUG [auth-service] Token refreshed for session dbdfc593
+2026-11-28 00:01:20.202 INFO  [api-gateway] GET /api/v1/cart 200 77ms
+2026-11-28 00:01:20.606 INFO  [inventory-service] Stock check sku-850 ok
+2026-11-28 00:01:21.087 INFO  [api-gateway] GET /api/v1/products 200 176ms
+2026-11-28 00:01:21.430 INFO  [inventory-service] Stock check sku-457 ok
+2026-11-28 00:01:21.652 INFO  [checkout-service] Order 71969dd4 validated
+2026-11-28 00:01:22.012 INFO  [api-gateway] GET /api/v1/cart 200 41ms
+2026-11-28 00:01:22.415 INFO  [checkout-service] Order 13c5e713 validated
+2026-11-28 00:01:22.758 INFO  [api-gateway] GET /api/v1/cart 200 136ms
+2026-11-28 00:01:23.206 INFO  [payment-service] Payment intent 6c40015c created
+2026-11-28 00:01:23.703 INFO  [api-gateway] GET /api/v1/products 200 167ms
+2026-11-28 00:01:23.996 INFO  [checkout-service] Order 55cfe2de validated
+2026-11-28 00:01:24.382 INFO  [inventory-service] Stock check sku-224 ok
+2026-11-28 00:01:24.713 INFO  [api-gateway] GET /api/v1/cart 200 64ms
+2026-11-28 00:01:25.192 INFO  [inventory-service] Stock check sku-429 ok
+2026-11-28 00:01:25.546 INFO  [api-gateway] GET /api/v1/cart 200 171ms
+2026-11-28 00:01:25.959 INFO  [search-service] Query served in 116ms (hits=602)
+2026-11-28 00:01:26.142 INFO  [checkout-service] Order 2f40fd32 validated
+2026-11-28 00:01:26.357 INFO  [api-gateway] GET /api/v1/products 200 50ms
+2026-11-28 00:01:26.788 INFO  [api-gateway] GET /api/v1/products 200 175ms
+2026-11-28 00:01:27.053 INFO  [payment-service] Payment intent 46a6d78a created
+2026-11-28 00:01:27.440 INFO  [api-gateway] GET /api/v1/products 200 100ms
+2026-11-28 00:01:27.706 INFO  [payment-service] Payment intent 2498d93e created
+2026-11-28 00:01:28.099 INFO  [checkout-service] Order 719ff5a8 validated
+2026-11-28 00:01:28.370 INFO  [api-gateway] GET /api/v1/cart 200 136ms
+2026-11-28 00:01:28.681 INFO  [inventory-service] Stock check sku-966 ok
+2026-11-28 00:01:28.929 INFO  [inventory-service] Stock check sku-475 ok
+2026-11-28 00:01:29.337 DEBUG [auth-service] Token refreshed for session 38fd317e
+2026-11-28 00:01:29.650 INFO  [checkout-service] Order 76918657 validated
+2026-11-28 00:01:29.999 INFO  [search-service] Query served in 88ms (hits=249)
+2026-11-28 00:01:30.431 INFO  [api-gateway] GET /api/v1/products 200 15ms
+2026-11-28 00:01:30.868 INFO  [api-gateway] GET /api/v1/cart 200 149ms
+2026-11-28 00:01:31.059 INFO  [api-gateway] GET /api/v1/products 200 64ms
+2026-11-28 00:01:31.463 INFO  [checkout-service] Order faaf30f1 validated
+2026-11-28 00:01:31.646 INFO  [inventory-service] Stock check sku-14 ok
+2026-11-28 00:01:31.953 INFO  [inventory-service] Stock check sku-53 ok
+2026-11-28 00:01:32.427 DEBUG [auth-service] Token refreshed for session 73346db8
+2026-11-28 00:01:32.727 INFO  [api-gateway] GET /api/v1/cart 200 139ms
+2026-11-28 00:01:33.026 INFO  [checkout-service] Order 07831298 validated
+2026-11-28 00:01:33.211 INFO  [payment-service] Payment intent e99d062e created
+2026-11-28 00:01:33.665 INFO  [api-gateway] GET /api/v1/cart 200 46ms
+2026-11-28 00:01:34.042 DEBUG [auth-service] Token refreshed for session 8d468c30
+2026-11-28 00:01:34.351 INFO  [api-gateway] GET /api/v1/products 200 55ms
+2026-11-28 00:01:34.765 INFO  [payment-service] Payment intent e5a01c2c created
+2026-11-28 00:01:35.166 INFO  [inventory-service] Stock check sku-773 ok
+2026-11-28 00:01:35.640 DEBUG [auth-service] Token refreshed for session 5efd7111
+2026-11-28 00:01:36.129 INFO  [api-gateway] GET /api/v1/cart 200 87ms
+2026-11-28 00:01:36.366 INFO  [search-service] Query served in 152ms (hits=418)
+2026-11-28 00:01:36.712 INFO  [inventory-service] Stock check sku-823 ok
+2026-11-28 00:01:37.008 INFO  [inventory-service] Stock check sku-543 ok
+2026-11-28 00:01:37.253 DEBUG [auth-service] Token refreshed for session 23c02bc9
+2026-11-28 00:01:37.438 INFO  [inventory-service] Stock check sku-237 ok
+2026-11-28 00:01:37.838 DEBUG [auth-service] Token refreshed for session 45fcbb99
+2026-11-28 00:01:38.166 DEBUG [auth-service] Token refreshed for session 8cbc49dc
+2026-11-28 00:01:38.581 INFO  [api-gateway] GET /api/v1/cart 200 83ms
+2026-11-28 00:01:38.884 INFO  [api-gateway] GET /api/v1/products 200 123ms
+2026-11-28 00:01:39.240 INFO  [api-gateway] GET /api/v1/products 200 143ms
+2026-11-28 00:01:39.735 INFO  [inventory-service] Stock check sku-943 ok
+2026-11-28 00:01:40.078 INFO  [api-gateway] GET /api/v1/cart 200 179ms
+2026-11-28 00:01:40.447 INFO  [checkout-service] Order 4558e363 validated
+2026-11-28 00:01:40.632 INFO  [checkout-service] Order 9c4e02ca validated
+2026-11-28 00:01:41.082 INFO  [checkout-service] Order 21aaf0cb validated
+2026-11-28 00:01:41.376 INFO  [inventory-service] Stock check sku-236 ok
+2026-11-28 00:01:41.644 INFO  [payment-service] Payment intent b2bc95cc created
+2026-11-28 00:01:41.868 INFO  [payment-service] Payment intent d699c43c created
+2026-11-28 00:01:42.357 INFO  [search-service] Query served in 13ms (hits=289)
+2026-11-28 00:01:42.558 INFO  [inventory-service] Stock check sku-495 ok
+2026-11-28 00:01:42.960 INFO  [checkout-service] Order 8bcf165c validated
+2026-11-28 00:01:43.150 INFO  [api-gateway] GET /api/v1/cart 200 72ms
+2026-11-28 00:01:43.402 INFO  [api-gateway] GET /api/v1/cart 200 50ms
+2026-11-28 00:01:43.659 INFO  [payment-service] Payment intent acb26b87 created
+2026-11-28 00:01:44.156 INFO  [api-gateway] GET /api/v1/products 200 48ms
+2026-11-28 00:01:44.414 INFO  [search-service] Query served in 172ms (hits=319)
+2026-11-28 00:01:44.677 INFO  [payment-service] Payment intent dff41f60 created
+2026-11-28 00:01:44.867 DEBUG [auth-service] Token refreshed for session 88e33198
+2026-11-28 00:01:45.228 INFO  [search-service] Query served in 39ms (hits=400)
+2026-11-28 00:01:45.487 INFO  [api-gateway] GET /api/v1/products 200 83ms
+2026-11-28 00:01:45.711 INFO  [api-gateway] GET /api/v1/cart 200 87ms
+2026-11-28 00:01:46.057 DEBUG [auth-service] Token refreshed for session ef3ea0b3
+2026-11-28 00:01:46.226 INFO  [checkout-service] Order fadc46a0 validated
+2026-11-28 00:01:46.517 INFO  [api-gateway] GET /api/v1/products 200 102ms
+2026-11-28 00:01:46.931 INFO  [api-gateway] GET /api/v1/products 200 92ms
+2026-11-28 00:01:47.273 DEBUG [auth-service] Token refreshed for session 91a16b4d
+2026-11-28 00:01:47.676 DEBUG [auth-service] Token refreshed for session 4e2bc1ec
+2026-11-28 00:01:47.918 DEBUG [auth-service] Token refreshed for session d53def94
+2026-11-28 00:01:48.186 INFO  [search-service] Query served in 164ms (hits=956)
+2026-11-28 00:01:48.443 INFO  [checkout-service] Order 51207408 validated
+2026-11-28 00:01:48.712 INFO  [api-gateway] GET /api/v1/cart 200 25ms
+2026-11-28 00:01:49.087 DEBUG [auth-service] Token refreshed for session 1d545fd4
+2026-11-28 00:01:49.260 INFO  [api-gateway] GET /api/v1/cart 200 43ms
+2026-11-28 00:01:49.717 INFO  [payment-service] Payment intent 86759dd0 created
+2026-11-28 00:01:50.023 INFO  [api-gateway] GET /api/v1/products 200 130ms
+2026-11-28 00:01:50.414 INFO  [checkout-service] Order 9728c7ba validated
+2026-11-28 00:01:50.691 INFO  [checkout-service] Order 81a2a1ec validated
+2026-11-28 00:01:51.048 INFO  [payment-service] Payment intent 974f5dab created
+2026-11-28 00:01:51.521 INFO  [search-service] Query served in 100ms (hits=708)
+2026-11-28 00:01:51.861 INFO  [checkout-service] Order 450e9c8c validated
+2026-11-28 00:01:52.090 DEBUG [auth-service] Token refreshed for session 38a76acb
+2026-11-28 00:01:52.430 INFO  [payment-service] Payment intent 3fa5a5fe created
+2026-11-28 00:01:52.818 INFO  [checkout-service] Order 213f48e3 validated
+2026-11-28 00:01:53.155 DEBUG [auth-service] Token refreshed for session fc8d4b59
+2026-11-28 00:01:53.591 DEBUG [auth-service] Token refreshed for session fe9bec0c
+2026-11-28 00:01:53.783 INFO  [api-gateway] GET /api/v1/products 200 118ms
+2026-11-28 00:01:54.261 INFO  [search-service] Query served in 86ms (hits=243)
+2026-11-28 00:01:54.622 INFO  [inventory-service] Stock check sku-77 ok
+2026-11-28 00:01:54.975 DEBUG [auth-service] Token refreshed for session 0e2b47b9
+2026-11-28 00:01:55.393 INFO  [api-gateway] GET /api/v1/products 200 122ms
+2026-11-28 00:01:55.758 INFO  [payment-service] Payment intent 5c8c914d created
+2026-11-28 00:01:56.077 INFO  [checkout-service] Order 5efe109b validated
+2026-11-28 00:01:56.467 INFO  [checkout-service] Order af732c57 validated
+2026-11-28 00:01:56.686 DEBUG [auth-service] Token refreshed for session 256d3aec
+2026-11-28 00:01:56.964 INFO  [api-gateway] GET /api/v1/products 200 106ms
+2026-11-28 00:01:57.130 INFO  [api-gateway] GET /api/v1/cart 200 32ms
+2026-11-28 00:01:57.518 INFO  [checkout-service] Order 078cb022 validated
+2026-11-28 00:01:57.959 INFO  [payment-service] Payment intent 88cbe598 created
+2026-11-28 00:01:58.311 INFO  [search-service] Query served in 66ms (hits=348)
+2026-11-28 00:01:58.776 INFO  [api-gateway] GET /api/v1/products 200 142ms
+2026-11-28 00:01:59.135 INFO  [api-gateway] GET /api/v1/cart 200 133ms
+2026-11-28 00:01:59.458 INFO  [checkout-service] Order 309e0342 validated
+2026-11-28 00:01:59.712 DEBUG [auth-service] Token refreshed for session 6e4505da
+2026-11-28 00:02:00.057 INFO  [inventory-service] Stock check sku-853 ok
+2026-11-28 00:02:00.317 INFO  [inventory-service] Stock check sku-399 ok
+2026-11-28 00:02:00.587 DEBUG [auth-service] Token refreshed for session 6eae699c
+2026-11-28 00:02:01.074 INFO  [payment-service] Payment intent 6fab6954 created
+2026-11-28 00:02:01.289 INFO  [payment-service] Payment intent 107a8c55 created
+2026-11-28 00:02:01.619 INFO  [api-gateway] GET /api/v1/products 200 14ms
+2026-11-28 00:02:02.001 INFO  [payment-service] Payment intent d394a2d6 created
+2026-11-28 00:02:02.336 INFO  [payment-service] Payment intent e1ae57c6 created
+2026-11-28 00:02:02.617 INFO  [checkout-service] Order a5ff36eb validated
+2026-11-28 00:02:02.828 INFO  [api-gateway] GET /api/v1/products 200 176ms
+2026-11-28 00:02:03.254 DEBUG [auth-service] Token refreshed for session 92eb532b
+2026-11-28 00:02:03.463 INFO  [api-gateway] GET /api/v1/cart 200 71ms
+2026-11-28 00:02:03.904 INFO  [inventory-service] Stock check sku-467 ok
+2026-11-28 00:02:04.340 INFO  [api-gateway] GET /api/v1/cart 200 63ms
+2026-11-28 00:02:04.681 DEBUG [auth-service] Token refreshed for session 94f9262b
+2026-11-28 00:02:05.033 DEBUG [auth-service] Token refreshed for session 5ad80fc1
+2026-11-28 00:02:05.498 INFO  [search-service] Query served in 146ms (hits=458)
+2026-11-28 00:02:05.694 INFO  [payment-service] Payment intent db93a3a7 created
+2026-11-28 00:02:06.182 INFO  [api-gateway] GET /api/v1/cart 200 138ms
+2026-11-28 00:02:06.458 INFO  [api-gateway] GET /api/v1/cart 200 38ms
+2026-11-28 00:02:06.685 DEBUG [auth-service] Token refreshed for session d79bec1d
+2026-11-28 00:02:07.012 INFO  [api-gateway] GET /api/v1/cart 200 21ms
+2026-11-28 00:02:07.304 INFO  [inventory-service] Stock check sku-411 ok
+2026-11-28 00:02:07.657 INFO  [inventory-service] Stock check sku-292 ok
+2026-11-28 00:02:07.951 INFO  [checkout-service] Order 0d87b83a validated
+2026-11-28 00:02:08.291 INFO  [payment-service] Payment intent 35272f5f created
+2026-11-28 00:02:08.612 INFO  [inventory-service] Stock check sku-173 ok
+2026-11-28 00:02:08.903 INFO  [inventory-service] Stock check sku-831 ok
+2026-11-28 00:02:09.255 DEBUG [auth-service] Token refreshed for session 2cfea592
+2026-11-28 00:02:09.692 INFO  [inventory-service] Stock check sku-435 ok
+2026-11-28 00:02:10.164 INFO  [api-gateway] GET /api/v1/cart 200 172ms
+2026-11-28 00:02:10.521 INFO  [api-gateway] GET /api/v1/products 200 32ms
+2026-11-28 00:02:10.921 INFO  [inventory-service] Stock check sku-181 ok
+2026-11-28 00:02:11.224 DEBUG [auth-service] Token refreshed for session af87d49e
+2026-11-28 00:02:11.503 INFO  [inventory-service] Stock check sku-497 ok
+2026-11-28 00:02:11.846 INFO  [inventory-service] Stock check sku-777 ok
+2026-11-28 00:02:12.103 INFO  [api-gateway] GET /api/v1/products 200 119ms
+2026-11-28 00:02:12.342 DEBUG [auth-service] Token refreshed for session 1b8f0c06
+2026-11-28 00:02:12.778 INFO  [api-gateway] GET /api/v1/cart 200 88ms
+2026-11-28 00:02:13.220 INFO  [api-gateway] GET /api/v1/cart 200 126ms
+2026-11-28 00:02:13.407 DEBUG [auth-service] Token refreshed for session d2e84a42
+2026-11-28 00:02:13.676 DEBUG [auth-service] Token refreshed for session b3b6720e
+2026-11-28 00:02:14.124 DEBUG [auth-service] Token refreshed for session 958a7bd4
+2026-11-28 00:02:14.437 DEBUG [auth-service] Token refreshed for session fd09f365
+2026-11-28 00:02:14.936 INFO  [checkout-service] Order 6c4794df validated
+2026-11-28 00:02:15.388 INFO  [payment-service] Payment intent 6c3a788e created
+2026-11-28 00:02:15.743 DEBUG [auth-service] Token refreshed for session 3ff50a4f
+2026-11-28 00:02:16.005 DEBUG [auth-service] Token refreshed for session b68b061e
+2026-11-28 00:02:16.336 DEBUG [auth-service] Token refreshed for session 51d650df
+2026-11-28 00:02:16.750 INFO  [api-gateway] GET /api/v1/cart 200 150ms
+2026-11-28 00:02:17.016 INFO  [inventory-service] Stock check sku-375 ok
+2026-11-28 00:02:17.236 INFO  [payment-service] Payment intent 9b443950 created
+2026-11-28 00:02:17.505 INFO  [api-gateway] GET /api/v1/cart 200 141ms
+2026-11-28 00:02:17.732 INFO  [api-gateway] GET /api/v1/products 200 153ms
+2026-11-28 00:02:18.096 INFO  [search-service] Query served in 154ms (hits=324)
+2026-11-28 00:02:18.465 INFO  [checkout-service] Order 7ac046bd validated
+2026-11-28 00:02:18.791 INFO  [api-gateway] GET /api/v1/cart 200 78ms
+2026-11-28 00:02:19.013 INFO  [inventory-service] Stock check sku-152 ok
+2026-11-28 00:02:19.313 INFO  [checkout-service] Order 43c2e1a6 validated
+2026-11-28 00:02:19.740 INFO  [api-gateway] GET /api/v1/cart 200 69ms
+2026-11-28 00:02:20.083 INFO  [payment-service] Payment intent e72435bd created
+2026-11-28 00:02:20.299 INFO  [search-service] Query served in 46ms (hits=86)
+2026-11-28 00:02:20.580 INFO  [inventory-service] Stock check sku-118 ok
+2026-11-28 00:02:20.913 INFO  [search-service] Query served in 48ms (hits=44)
+2026-11-28 00:02:21.330 INFO  [checkout-service] Order 220d5265 validated
+2026-11-28 00:02:21.721 INFO  [payment-service] Payment intent 811011cb created
+2026-11-28 00:02:22.180 INFO  [inventory-service] Stock check sku-303 ok
+2026-11-28 00:02:22.624 INFO  [checkout-service] Order e6a7f0d1 validated
+2026-11-28 00:02:22.868 INFO  [api-gateway] GET /api/v1/products 200 20ms
+2026-11-28 00:02:23.361 INFO  [api-gateway] GET /api/v1/products 200 66ms
+2026-11-28 00:02:23.594 DEBUG [auth-service] Token refreshed for session d90b62fd
+2026-11-28 00:02:24.089 INFO  [checkout-service] Order 0b23abe7 validated
+2026-11-28 00:02:24.540 DEBUG [auth-service] Token refreshed for session 33e26c3f
+2026-11-28 00:02:24.787 INFO  [api-gateway] GET /api/v1/cart 200 30ms
+2026-11-28 00:02:25.100 INFO  [api-gateway] GET /api/v1/cart 200 41ms
+2026-11-28 00:02:25.575 INFO  [payment-service] Payment intent 4253ff82 created
+2026-11-28 00:02:25.785 DEBUG [auth-service] Token refreshed for session e264ce3e
+2026-11-28 00:02:26.021 INFO  [api-gateway] GET /api/v1/products 200 13ms
+2026-11-28 00:02:26.509 INFO  [search-service] Query served in 144ms (hits=726)
+2026-11-28 00:02:26.908 DEBUG [auth-service] Token refreshed for session 7154f287
+2026-11-28 00:02:27.164 INFO  [payment-service] Payment intent 11e90b12 created
+2026-11-28 00:02:27.542 INFO  [api-gateway] GET /api/v1/cart 200 13ms
+2026-11-28 00:02:27.973 INFO  [payment-service] Payment intent d5915784 created
+2026-11-28 00:02:28.324 INFO  [api-gateway] GET /api/v1/products 200 23ms
+2026-11-28 00:02:28.688 INFO  [api-gateway] GET /api/v1/products 200 149ms
+2026-11-28 00:02:29.021 INFO  [payment-service] Payment intent 70ec2c45 created
+2026-11-28 00:02:29.308 INFO  [search-service] Query served in 13ms (hits=221)
+2026-11-28 00:02:29.591 INFO  [api-gateway] GET /api/v1/cart 200 118ms
+2026-11-28 00:02:29.959 INFO  [checkout-service] Order 1d5aa9ab validated
+2026-11-28 00:02:30.430 INFO  [api-gateway] GET /api/v1/cart 200 86ms
+2026-11-28 00:02:30.803 INFO  [api-gateway] GET /api/v1/products 200 162ms
+2026-11-28 00:02:31.069 INFO  [inventory-service] Stock check sku-272 ok
+2026-11-28 00:02:31.562 INFO  [search-service] Query served in 165ms (hits=679)
+2026-11-28 00:02:31.835 DEBUG [auth-service] Token refreshed for session 6d33ce79
+2026-11-28 00:02:32.158 INFO  [search-service] Query served in 28ms (hits=814)
+2026-11-28 00:02:32.555 DEBUG [auth-service] Token refreshed for session 19878a2b
+2026-11-28 00:02:33.018 DEBUG [auth-service] Token refreshed for session 704b755e
+2026-11-28 00:02:33.248 INFO  [checkout-service] Order 2b0d9df7 validated
+2026-11-28 00:02:33.601 DEBUG [auth-service] Token refreshed for session 1f42279c
+2026-11-28 00:02:34.022 INFO  [api-gateway] GET /api/v1/products 200 134ms
+2026-11-28 00:02:34.400 INFO  [api-gateway] GET /api/v1/products 200 14ms
+2026-11-28 00:02:34.884 INFO  [api-gateway] GET /api/v1/products 200 26ms
+2026-11-28 00:02:35.295 INFO  [api-gateway] GET /api/v1/products 200 24ms
+2026-11-28 00:02:35.612 INFO  [checkout-service] Order 7dcdaaa9 validated
+2026-11-28 00:02:35.934 INFO  [search-service] Query served in 45ms (hits=641)
+2026-11-28 00:02:36.388 INFO  [api-gateway] GET /api/v1/products 200 115ms
+2026-11-28 00:02:36.576 INFO  [api-gateway] GET /api/v1/products 200 61ms
+2026-11-28 00:02:36.823 INFO  [payment-service] Payment intent 87e80f3d created
+2026-11-28 00:02:37.249 INFO  [api-gateway] GET /api/v1/cart 200 173ms
+2026-11-28 00:02:37.569 DEBUG [auth-service] Token refreshed for session 0195dd71
+2026-11-28 00:02:37.769 INFO  [checkout-service] Order ed18f957 validated
+2026-11-28 00:02:38.150 INFO  [payment-service] Payment intent 8f7f3ad8 created
+2026-11-28 00:02:38.516 INFO  [inventory-service] Stock check sku-617 ok
+2026-11-28 00:02:38.696 INFO  [checkout-service] Order 7b2f386c validated
+2026-11-28 00:02:39.187 INFO  [checkout-service] Order bf6d9861 validated
+2026-11-28 00:02:39.458 INFO  [checkout-service] Order a68a07af validated
+2026-11-28 00:02:39.869 INFO  [inventory-service] Stock check sku-208 ok
+2026-11-28 00:02:40.207 DEBUG [auth-service] Token refreshed for session a9cc7d31
+2026-11-28 00:02:40.672 INFO  [api-gateway] GET /api/v1/products 200 168ms
+2026-11-28 00:02:41.035 INFO  [api-gateway] GET /api/v1/cart 200 93ms
+2026-11-28 00:02:41.292 DEBUG [auth-service] Token refreshed for session 415331dc
+2026-11-28 00:02:41.673 DEBUG [auth-service] Token refreshed for session 57153c58
+2026-11-28 00:02:42.059 INFO  [search-service] Query served in 22ms (hits=751)
+2026-11-28 00:02:42.426 INFO  [checkout-service] Order 45c13843 validated
+2026-11-28 00:02:42.704 INFO  [api-gateway] GET /api/v1/cart 200 70ms
+2026-11-28 00:02:43.180 INFO  [api-gateway] GET /api/v1/products 200 176ms
+2026-11-28 00:02:43.399 DEBUG [auth-service] Token refreshed for session 7a702096
+2026-11-28 00:02:43.758 DEBUG [auth-service] Token refreshed for session 8efc53e0
+2026-11-28 00:02:44.237 INFO  [api-gateway] GET /api/v1/cart 200 133ms
+2026-11-28 00:02:44.733 DEBUG [auth-service] Token refreshed for session ea3e8703
+2026-11-28 00:02:44.998 DEBUG [auth-service] Token refreshed for session fac0a455
+2026-11-28 00:02:45.234 INFO  [inventory-service] Stock check sku-119 ok
+2026-11-28 00:02:45.462 INFO  [api-gateway] GET /api/v1/products 200 164ms
+2026-11-28 00:02:45.778 DEBUG [auth-service] Token refreshed for session e8046eb7
+2026-11-28 00:02:46.166 INFO  [api-gateway] GET /api/v1/cart 200 52ms
+2026-11-28 00:02:46.652 INFO  [inventory-service] Stock check sku-642 ok
+2026-11-28 00:02:47.044 DEBUG [auth-service] Token refreshed for session 4104e3b4
+2026-11-28 00:02:47.219 DEBUG [auth-service] Token refreshed for session 5121646d
+2026-11-28 00:02:47.582 INFO  [api-gateway] GET /api/v1/cart 200 43ms
+2026-11-28 00:02:47.791 INFO  [api-gateway] GET /api/v1/cart 200 111ms
+2026-11-28 00:02:48.070 INFO  [search-service] Query served in 97ms (hits=757)
+2026-11-28 00:02:48.283 INFO  [checkout-service] Order 4da1639d validated
+2026-11-28 00:02:48.559 INFO  [search-service] Query served in 150ms (hits=574)
+2026-11-28 00:02:48.928 INFO  [api-gateway] GET /api/v1/products 200 141ms
+2026-11-28 00:02:49.216 INFO  [api-gateway] GET /api/v1/cart 200 83ms
+2026-11-28 00:02:49.418 INFO  [search-service] Query served in 76ms (hits=209)
+2026-11-28 00:02:49.732 INFO  [api-gateway] GET /api/v1/cart 200 100ms
+2026-11-28 00:02:50.000 INFO  [payment-service] Payment intent c800f0b9 created
+2026-11-28 00:02:50.398 INFO  [inventory-service] Stock check sku-547 ok
+2026-11-28 00:02:50.766 INFO  [checkout-service] Order 49c3a975 validated
+2026-11-28 00:02:51.201 INFO  [api-gateway] GET /api/v1/cart 200 127ms
+2026-11-28 00:02:51.526 INFO  [checkout-service] Order 1b50f198 validated
+2026-11-28 00:02:51.896 INFO  [payment-service] Payment intent cb823b63 created
+2026-11-28 00:02:52.365 INFO  [api-gateway] GET /api/v1/cart 200 76ms
+2026-11-28 00:02:52.842 DEBUG [auth-service] Token refreshed for session 0650eeb1
+2026-11-28 00:02:53.171 INFO  [checkout-service] Order 2b6a3cb9 validated
+2026-11-28 00:02:53.504 INFO  [api-gateway] GET /api/v1/products 200 41ms
+2026-11-28 00:02:53.980 DEBUG [auth-service] Token refreshed for session 682b41b4
+2026-11-28 00:02:54.317 DEBUG [auth-service] Token refreshed for session 052087c2
+2026-11-28 00:02:54.709 INFO  [search-service] Query served in 124ms (hits=787)
+2026-11-28 00:02:54.961 INFO  [inventory-service] Stock check sku-802 ok
+2026-11-28 00:02:55.214 INFO  [checkout-service] Order 472fde17 validated
+2026-11-28 00:02:55.644 INFO  [api-gateway] GET /api/v1/cart 200 129ms
+2026-11-28 00:02:55.995 INFO  [payment-service] Payment intent bb4fcd4c created
+2026-11-28 00:02:56.439 INFO  [checkout-service] Order 9079e326 validated
+2026-11-28 00:02:56.879 INFO  [inventory-service] Stock check sku-76 ok
+2026-11-28 00:02:57.201 INFO  [api-gateway] GET /api/v1/cart 200 71ms
+2026-11-28 00:02:57.425 INFO  [payment-service] Payment intent 2cd08ef1 created
+2026-11-28 00:02:57.724 INFO  [checkout-service] Order 5cda8c5d validated
+2026-11-28 00:02:57.892 INFO  [search-service] Query served in 68ms (hits=342)
+2026-11-28 00:02:58.065 DEBUG [auth-service] Token refreshed for session fbd2e4d8
+2026-11-28 00:02:58.315 INFO  [api-gateway] GET /api/v1/products 200 176ms
+2026-11-28 00:02:58.712 INFO  [checkout-service] Order cbb4a77b validated
+2026-11-28 00:02:59.113 INFO  [payment-service] Payment intent e00da8b5 created
+2026-11-28 00:02:59.559 INFO  [payment-service] Payment intent 1be60624 created
+2026-11-28 00:02:59.771 INFO  [payment-service] Payment intent 3399f7f4 created
+2026-11-28 00:02:59.990 INFO  [checkout-service] Order a9931caf validated
+2026-11-28 00:03:00.170 INFO  [search-service] Query served in 65ms (hits=733)
+2026-11-28 00:03:00.561 INFO  [api-gateway] GET /api/v1/products 200 43ms
+2026-11-28 00:03:00.836 INFO  [checkout-service] Order be6ccca8 validated
+2026-11-28 00:03:01.157 INFO  [search-service] Query served in 94ms (hits=978)
+2026-11-28 00:03:01.330 INFO  [search-service] Query served in 61ms (hits=550)
+2026-11-28 00:03:01.826 INFO  [api-gateway] GET /api/v1/products 200 67ms
+2026-11-28 00:03:02.214 INFO  [api-gateway] GET /api/v1/cart 200 101ms
+2026-11-28 00:03:02.647 INFO  [inventory-service] Stock check sku-635 ok
+2026-11-28 00:03:02.968 INFO  [search-service] Query served in 173ms (hits=80)
+2026-11-28 00:03:03.253 INFO  [search-service] Query served in 54ms (hits=921)
+2026-11-28 00:03:03.589 INFO  [inventory-service] Stock check sku-533 ok
+2026-11-28 00:03:04.029 INFO  [checkout-service] Order 561830f0 validated
+2026-11-28 00:03:04.282 INFO  [checkout-service] Order 12db3dde validated
+2026-11-28 00:03:04.645 INFO  [payment-service] Payment intent 981ee059 created
+2026-11-28 00:03:05.018 DEBUG [auth-service] Token refreshed for session d2240d07
+2026-11-28 00:03:05.235 INFO  [payment-service] Payment intent 01efeeda created
+2026-11-28 00:03:05.587 INFO  [inventory-service] Stock check sku-657 ok
+2026-11-28 00:03:05.987 DEBUG [auth-service] Token refreshed for session 40740f08
+2026-11-28 00:03:06.406 DEBUG [auth-service] Token refreshed for session be91de33
+2026-11-28 00:03:06.670 INFO  [search-service] Query served in 88ms (hits=870)
+2026-11-28 00:03:06.873 INFO  [search-service] Query served in 136ms (hits=454)
+2026-11-28 00:03:07.241 INFO  [payment-service] Payment intent 33d0e14c created
+2026-11-28 00:03:07.541 INFO  [payment-service] Payment intent f5a87886 created
+2026-11-28 00:03:08.002 INFO  [checkout-service] Order fdcc807a validated
+2026-11-28 00:03:08.270 INFO  [payment-service] Payment intent 747bd6d3 created
+2026-11-28 00:03:08.725 INFO  [api-gateway] GET /api/v1/products 200 86ms
+2026-11-28 00:03:08.989 INFO  [search-service] Query served in 144ms (hits=104)
+2026-11-28 00:03:09.155 INFO  [checkout-service] Order 4d3787d8 validated
+2026-11-28 00:03:09.627 INFO  [api-gateway] GET /api/v1/products 200 174ms
+2026-11-28 00:03:09.943 INFO  [api-gateway] GET /api/v1/cart 200 172ms
+2026-11-28 00:03:10.398 INFO  [inventory-service] Stock check sku-532 ok
+2026-11-28 00:03:10.807 INFO  [checkout-service] Order 107bc4a6 validated
+2026-11-28 00:03:11.256 INFO  [api-gateway] GET /api/v1/products 200 105ms
+2026-11-28 00:03:11.459 INFO  [checkout-service] Order 2dd9126b validated
+2026-11-28 00:03:11.867 INFO  [api-gateway] GET /api/v1/cart 200 95ms
+2026-11-28 00:03:12.219 DEBUG [auth-service] Token refreshed for session 79fe709d
+2026-11-28 00:03:12.645 INFO  [payment-service] Payment intent 0fe05466 created
+2026-11-28 00:03:13.090 INFO  [api-gateway] GET /api/v1/cart 200 93ms
+2026-11-28 00:03:13.402 DEBUG [auth-service] Token refreshed for session 597a924e
+2026-11-28 00:03:13.746 DEBUG [auth-service] Token refreshed for session 2623f0d8
+2026-11-28 00:03:14.131 INFO  [payment-service] Payment intent 0ed31510 created
+2026-11-28 00:03:14.503 INFO  [search-service] Query served in 17ms (hits=663)
+2026-11-28 00:03:14.985 INFO  [api-gateway] GET /api/v1/products 200 80ms
+2026-11-28 00:03:15.337 INFO  [api-gateway] GET /api/v1/products 200 14ms
+2026-11-28 00:03:15.551 INFO  [inventory-service] Stock check sku-706 ok
+2026-11-28 00:03:15.933 INFO  [search-service] Query served in 75ms (hits=80)
+2026-11-28 00:03:16.321 INFO  [api-gateway] GET /api/v1/products 200 79ms
+2026-11-28 00:03:16.581 INFO  [inventory-service] Stock check sku-424 ok
+2026-11-28 00:03:16.757 INFO  [api-gateway] GET /api/v1/cart 200 165ms
+2026-11-28 00:03:17.183 INFO  [api-gateway] GET /api/v1/cart 200 110ms
+2026-11-28 00:03:17.530 INFO  [checkout-service] Order 28b79b33 validated
+2026-11-28 00:03:17.882 INFO  [payment-service] Payment intent 3eac216f created
+2026-11-28 00:03:18.128 INFO  [inventory-service] Stock check sku-141 ok
+2026-11-28 00:03:18.585 INFO  [search-service] Query served in 133ms (hits=986)
+2026-11-28 00:03:19.021 DEBUG [auth-service] Token refreshed for session e237d27e
+2026-11-28 00:03:19.271 INFO  [search-service] Query served in 115ms (hits=262)
+2026-11-28 00:03:19.632 INFO  [search-service] Query served in 158ms (hits=95)
+2026-11-28 00:03:19.903 INFO  [inventory-service] Stock check sku-216 ok
+2026-11-28 00:03:20.363 INFO  [checkout-service] Order 42627878 validated
+2026-11-28 00:03:20.860 INFO  [inventory-service] Stock check sku-793 ok
+2026-11-28 00:03:21.248 INFO  [api-gateway] GET /api/v1/cart 200 176ms
+2026-11-28 00:03:21.452 INFO  [checkout-service] Order e2a1af17 validated
+2026-11-28 00:03:21.760 INFO  [payment-service] Payment intent 317726bb created
+2026-11-28 00:03:22.129 INFO  [payment-service] Payment intent a6d4b371 created
+2026-11-28 00:03:22.405 DEBUG [auth-service] Token refreshed for session 5f93d471
+2026-11-28 00:03:22.872 INFO  [checkout-service] Order 3f1e8857 validated
+2026-11-28 00:03:23.098 INFO  [payment-service] Payment intent 836f12d1 created
+2026-11-28 00:03:23.273 INFO  [payment-service] Payment intent 69bd3af6 created
+2026-11-28 00:03:23.455 INFO  [search-service] Query served in 171ms (hits=599)
+2026-11-28 00:03:23.780 INFO  [checkout-service] Order 5b5370c3 validated
+2026-11-28 00:03:24.215 INFO  [api-gateway] GET /api/v1/cart 200 77ms
+2026-11-28 00:03:24.469 INFO  [search-service] Query served in 133ms (hits=774)
+2026-11-28 00:03:24.832 INFO  [checkout-service] Order 3d75c4fe validated
+2026-11-28 00:03:25.298 INFO  [search-service] Query served in 134ms (hits=199)
+2026-11-28 00:03:25.645 INFO  [api-gateway] GET /api/v1/products 200 156ms
+2026-11-28 00:03:25.841 DEBUG [auth-service] Token refreshed for session 6ecfbf4a
+2026-11-28 00:03:26.066 DEBUG [auth-service] Token refreshed for session 5081f67b
+2026-11-28 00:03:26.386 INFO  [checkout-service] Order e5a6018c validated
+2026-11-28 00:03:26.757 INFO  [search-service] Query served in 31ms (hits=996)
+2026-11-28 00:03:27.022 INFO  [api-gateway] GET /api/v1/products 200 76ms
+2026-11-28 00:03:27.246 INFO  [checkout-service] Order 117b1820 validated
+2026-11-28 00:03:27.532 DEBUG [auth-service] Token refreshed for session 591ec8b6
+2026-11-28 00:03:28.025 INFO  [search-service] Query served in 75ms (hits=696)
+2026-11-28 00:03:28.511 INFO  [checkout-service] Order 0c8b4419 validated
+2026-11-28 00:03:28.970 INFO  [api-gateway] GET /api/v1/products 200 49ms
+2026-11-28 00:03:29.251 INFO  [payment-service] Payment intent 335afc8e created
+2026-11-28 00:03:29.503 DEBUG [auth-service] Token refreshed for session 2b3b5edf
+2026-11-28 00:03:29.926 INFO  [inventory-service] Stock check sku-107 ok
+2026-11-28 00:03:30.257 INFO  [api-gateway] GET /api/v1/cart 200 109ms
+2026-11-28 00:03:30.635 INFO  [search-service] Query served in 68ms (hits=48)
+2026-11-28 00:03:30.846 INFO  [payment-service] Payment intent 8fa09f72 created
+2026-11-28 00:03:31.167 INFO  [payment-service] Payment intent 2edae9d8 created
+2026-11-28 00:03:31.427 INFO  [api-gateway] GET /api/v1/products 200 101ms
+2026-11-28 00:03:31.841 DEBUG [auth-service] Token refreshed for session 27503621
+2026-11-28 00:03:32.128 INFO  [api-gateway] GET /api/v1/cart 200 176ms
+2026-11-28 00:03:32.501 INFO  [payment-service] Payment intent e25251a7 created
+2026-11-28 00:03:32.785 DEBUG [auth-service] Token refreshed for session d27de587
+2026-11-28 00:03:33.132 INFO  [api-gateway] GET /api/v1/products 200 175ms
+2026-11-28 00:03:33.618 DEBUG [auth-service] Token refreshed for session 72dfab82
+2026-11-28 00:03:33.905 INFO  [api-gateway] GET /api/v1/products 200 56ms
+2026-11-28 00:03:34.355 INFO  [checkout-service] Order 8eb18c45 validated
+2026-11-28 00:03:34.738 INFO  [api-gateway] GET /api/v1/products 200 87ms
+2026-11-28 00:03:35.031 DEBUG [auth-service] Token refreshed for session 3c82571e
+2026-11-28 00:03:35.404 INFO  [search-service] Query served in 159ms (hits=759)
+2026-11-28 00:03:35.879 INFO  [api-gateway] GET /api/v1/cart 200 69ms
+2026-11-28 00:03:36.315 INFO  [checkout-service] Order 201f3205 validated
+2026-11-28 00:03:36.690 INFO  [api-gateway] GET /api/v1/products 200 166ms
+2026-11-28 00:03:36.976 DEBUG [auth-service] Token refreshed for session dde36373
+2026-11-28 00:03:37.226 INFO  [api-gateway] GET /api/v1/products 200 31ms
+2026-11-28 00:03:37.407 INFO  [search-service] Query served in 56ms (hits=332)
+2026-11-28 00:03:37.883 INFO  [search-service] Query served in 97ms (hits=937)
+2026-11-28 00:03:38.284 INFO  [checkout-service] Order d5362e90 validated
+2026-11-28 00:03:38.505 INFO  [search-service] Query served in 103ms (hits=587)
+2026-11-28 00:03:38.702 INFO  [api-gateway] GET /api/v1/products 200 103ms
+2026-11-28 00:03:38.902 INFO  [api-gateway] GET /api/v1/cart 200 78ms
+2026-11-28 00:03:39.212 INFO  [payment-service] Payment intent fd0f9367 created
+2026-11-28 00:03:39.701 INFO  [api-gateway] GET /api/v1/products 200 119ms
+2026-11-28 00:03:40.063 INFO  [api-gateway] GET /api/v1/products 200 76ms
+2026-11-28 00:03:40.509 INFO  [checkout-service] Order a64f989f validated
+2026-11-28 00:03:40.709 INFO  [checkout-service] Order 4ca86aa8 validated
+2026-11-28 00:03:41.196 INFO  [inventory-service] Stock check sku-263 ok
+2026-11-28 00:03:41.404 INFO  [payment-service] Payment intent 3690c7fe created
+2026-11-28 00:03:41.830 INFO  [api-gateway] GET /api/v1/products 200 111ms
+2026-11-28 00:03:42.032 DEBUG [auth-service] Token refreshed for session 8c109115
+2026-11-28 00:03:42.359 INFO  [payment-service] Payment intent 31fac927 created
+2026-11-28 00:03:42.790 INFO  [payment-service] Payment intent 64bd592a created
+2026-11-28 00:03:43.280 INFO  [checkout-service] Order 2732ceb8 validated
+2026-11-28 00:03:43.767 INFO  [payment-service] Payment intent 00a716e8 created
+2026-11-28 00:03:44.021 DEBUG [auth-service] Token refreshed for session 5f599484
+2026-11-28 00:03:44.399 DEBUG [auth-service] Token refreshed for session be2b2e66
+2026-11-28 00:03:44.827 DEBUG [auth-service] Token refreshed for session fc366ab9
+2026-11-28 00:03:45.266 INFO  [inventory-service] Stock check sku-729 ok
+2026-11-28 00:03:45.741 DEBUG [auth-service] Token refreshed for session e127f623
+2026-11-28 00:03:45.947 INFO  [inventory-service] Stock check sku-267 ok
+2026-11-28 00:03:46.350 INFO  [checkout-service] Order ffa7ae37 validated
+2026-11-28 00:03:46.748 INFO  [search-service] Query served in 157ms (hits=625)
+2026-11-28 00:03:47.161 INFO  [api-gateway] GET /api/v1/cart 200 39ms
+2026-11-28 00:03:47.580 INFO  [api-gateway] GET /api/v1/cart 200 124ms
+2026-11-28 00:03:48.045 INFO  [checkout-service] Order 12dcbeea validated
+2026-11-28 00:03:48.514 INFO  [api-gateway] GET /api/v1/cart 200 22ms
+2026-11-28 00:03:48.890 DEBUG [auth-service] Token refreshed for session 9ccf28ad
+2026-11-28 00:03:49.248 INFO  [search-service] Query served in 122ms (hits=15)
+2026-11-28 00:03:49.492 INFO  [search-service] Query served in 13ms (hits=984)
+2026-11-28 00:03:49.868 INFO  [inventory-service] Stock check sku-182 ok
+2026-11-28 00:03:50.124 INFO  [payment-service] Payment intent 1ce57ff2 created
+2026-11-28 00:03:50.581 INFO  [checkout-service] Order e9092667 validated
+2026-11-28 00:03:51.068 INFO  [checkout-service] Order 0657ff10 validated
+2026-11-28 00:03:51.419 INFO  [payment-service] Payment intent a62c2c0a created
+2026-11-28 00:03:51.885 INFO  [checkout-service] Order 54502ce0 validated
+2026-11-28 00:03:52.052 INFO  [api-gateway] GET /api/v1/cart 200 108ms
+2026-11-28 00:03:52.236 INFO  [checkout-service] Order 151c081d validated
+2026-11-28 00:03:52.566 DEBUG [auth-service] Token refreshed for session 11cdf50d
+2026-11-28 00:03:53.054 INFO  [inventory-service] Stock check sku-870 ok
+2026-11-28 00:03:53.229 INFO  [checkout-service] Order ec882e5e validated
+2026-11-28 00:03:53.680 INFO  [api-gateway] GET /api/v1/cart 200 115ms
+2026-11-28 00:03:54.068 INFO  [search-service] Query served in 140ms (hits=70)
+2026-11-28 00:03:54.271 INFO  [search-service] Query served in 41ms (hits=880)
+2026-11-28 00:03:54.446 INFO  [api-gateway] GET /api/v1/cart 200 94ms
+2026-11-28 00:03:54.894 INFO  [api-gateway] GET /api/v1/products 200 117ms
+2026-11-28 00:03:55.098 INFO  [checkout-service] Order 79d73643 validated
+2026-11-28 00:03:55.388 INFO  [inventory-service] Stock check sku-857 ok
+2026-11-28 00:03:55.715 INFO  [api-gateway] GET /api/v1/cart 200 103ms
+2026-11-28 00:03:56.051 INFO  [api-gateway] GET /api/v1/products 200 57ms
+2026-11-28 00:03:56.392 INFO  [search-service] Query served in 57ms (hits=232)
+2026-11-28 00:03:56.605 INFO  [search-service] Query served in 45ms (hits=568)
+2026-11-28 00:03:56.926 DEBUG [auth-service] Token refreshed for session 85389354
+2026-11-28 00:03:57.349 INFO  [api-gateway] GET /api/v1/products 200 113ms
+2026-11-28 00:03:57.568 INFO  [search-service] Query served in 30ms (hits=894)
+2026-11-28 00:03:58.022 INFO  [api-gateway] GET /api/v1/cart 200 76ms
+2026-11-28 00:03:58.517 INFO  [api-gateway] GET /api/v1/cart 200 56ms
+2026-11-28 00:03:59.003 INFO  [payment-service] Payment intent 867c678e created
+2026-11-28 00:03:59.248 INFO  [api-gateway] GET /api/v1/cart 200 99ms
+2026-11-28 00:03:59.535 INFO  [api-gateway] GET /api/v1/products 200 56ms
+2026-11-28 00:03:59.706 INFO  [api-gateway] GET /api/v1/cart 200 83ms
+2026-11-28 00:03:59.896 INFO  [checkout-service] Order fef311d0 validated
+2026-11-28 00:04:00.251 INFO  [checkout-service] Order 4d8dc448 validated
+2026-11-28 00:04:00.711 INFO  [inventory-service] Stock check sku-923 ok
+2026-11-28 00:04:00.927 INFO  [search-service] Query served in 98ms (hits=735)
+2026-11-28 00:04:01.192 INFO  [payment-service] Payment intent 941de5ee created
+2026-11-28 00:04:01.605 INFO  [api-gateway] GET /api/v1/cart 200 157ms
+2026-11-28 00:04:01.872 INFO  [payment-service] Payment intent cf8b3677 created
+2026-11-28 00:04:02.281 INFO  [api-gateway] GET /api/v1/products 200 142ms
+2026-11-28 00:04:02.540 INFO  [checkout-service] Order 0ce79754 validated
+2026-11-28 00:04:02.737 INFO  [search-service] Query served in 168ms (hits=3)
+2026-11-28 00:04:03.023 INFO  [checkout-service] Order e5a024ab validated
+2026-11-28 00:04:03.280 DEBUG [auth-service] Token refreshed for session ad5b7e69
+2026-11-28 00:04:03.522 INFO  [checkout-service] Order fc771795 validated
+2026-11-28 00:04:03.992 DEBUG [auth-service] Token refreshed for session 376766f1
+2026-11-28 00:04:04.316 INFO  [checkout-service] Order e5f711d2 validated
+2026-11-28 00:04:04.523 INFO  [search-service] Query served in 118ms (hits=875)
+2026-11-28 00:04:04.981 INFO  [api-gateway] GET /api/v1/products 200 77ms
+2026-11-28 00:04:05.202 INFO  [search-service] Query served in 47ms (hits=18)
+2026-11-28 00:04:05.617 INFO  [inventory-service] Stock check sku-329 ok
+2026-11-28 00:04:05.927 INFO  [api-gateway] GET /api/v1/cart 200 85ms
+2026-11-28 00:04:06.132 INFO  [api-gateway] GET /api/v1/products 200 42ms
+2026-11-28 00:04:06.343 INFO  [search-service] Query served in 147ms (hits=149)
+2026-11-28 00:04:06.817 INFO  [api-gateway] GET /api/v1/cart 200 141ms
+2026-11-28 00:04:07.122 INFO  [checkout-service] Order 6da7a8b2 validated
+2026-11-28 00:04:07.317 INFO  [inventory-service] Stock check sku-386 ok
+2026-11-28 00:04:07.741 DEBUG [auth-service] Token refreshed for session 486929b9
+2026-11-28 00:04:08.037 INFO  [api-gateway] GET /api/v1/cart 200 102ms
+2026-11-28 00:04:08.243 INFO  [api-gateway] GET /api/v1/cart 200 44ms
+2026-11-28 00:04:08.720 INFO  [api-gateway] GET /api/v1/products 200 118ms
+2026-11-28 00:04:09.095 INFO  [payment-service] Payment intent c404f4e8 created
+2026-11-28 00:04:09.383 INFO  [api-gateway] GET /api/v1/products 200 95ms
+2026-11-28 00:04:09.875 INFO  [checkout-service] Order 58dadc9d validated
+2026-11-28 00:04:10.149 DEBUG [auth-service] Token refreshed for session 8f716892
+2026-11-28 00:04:10.623 DEBUG [auth-service] Token refreshed for session 9a026475
+2026-11-28 00:04:11.120 DEBUG [auth-service] Token refreshed for session af45e705
+2026-11-28 00:04:11.297 INFO  [payment-service] Payment intent 767050d1 created
+2026-11-28 00:04:11.638 INFO  [api-gateway] GET /api/v1/cart 200 98ms
+2026-11-28 00:04:11.983 INFO  [search-service] Query served in 18ms (hits=448)
+2026-11-28 00:04:12.421 INFO  [inventory-service] Stock check sku-609 ok
+2026-11-28 00:04:12.637 INFO  [api-gateway] GET /api/v1/products 200 159ms
+2026-11-28 00:04:12.876 INFO  [search-service] Query served in 147ms (hits=300)
+2026-11-28 00:04:13.269 INFO  [search-service] Query served in 87ms (hits=501)
+2026-11-28 00:04:13.478 DEBUG [auth-service] Token refreshed for session 4bd41a47
+2026-11-28 00:04:13.827 INFO  [inventory-service] Stock check sku-230 ok
+2026-11-28 00:04:14.326 INFO  [checkout-service] Order e098daef validated
+2026-11-28 00:04:14.735 INFO  [api-gateway] GET /api/v1/cart 200 154ms
+2026-11-28 00:04:15.227 INFO  [api-gateway] GET /api/v1/products 200 17ms
+2026-11-28 00:04:15.699 INFO  [inventory-service] Stock check sku-597 ok
+2026-11-28 00:04:16.068 INFO  [payment-service] Payment intent 606f73a7 created
+2026-11-28 00:04:16.422 INFO  [inventory-service] Stock check sku-54 ok
+2026-11-28 00:04:16.851 INFO  [inventory-service] Stock check sku-188 ok
+2026-11-28 00:04:17.316 INFO  [api-gateway] GET /api/v1/cart 200 50ms
+2026-11-28 00:04:17.660 INFO  [api-gateway] GET /api/v1/products 200 61ms
+2026-11-28 00:04:18.083 DEBUG [auth-service] Token refreshed for session 42366d49
+2026-11-28 00:04:18.414 INFO  [payment-service] Payment intent 01c3bd42 created
+2026-11-28 00:04:18.589 DEBUG [auth-service] Token refreshed for session 16ce441b
+2026-11-28 00:04:19.057 INFO  [payment-service] Payment intent d482d510 created
+2026-11-28 00:04:19.278 INFO  [api-gateway] GET /api/v1/cart 200 160ms
+2026-11-28 00:04:19.620 INFO  [search-service] Query served in 40ms (hits=897)
+2026-11-28 00:04:19.852 DEBUG [auth-service] Token refreshed for session 956f8814
+2026-11-28 00:04:20.302 INFO  [api-gateway] GET /api/v1/cart 200 129ms
+2026-11-28 00:04:20.717 INFO  [checkout-service] Order ab2f0175 validated
+2026-11-28 00:04:21.045 DEBUG [auth-service] Token refreshed for session 5a6b1738
+2026-11-28 00:04:21.392 INFO  [payment-service] Payment intent 8909bda4 created
+2026-11-28 00:04:21.657 INFO  [checkout-service] Order 2092c35a validated
+2026-11-28 00:04:22.143 INFO  [checkout-service] Order 6b33fa61 validated
+2026-11-28 00:04:22.493 INFO  [inventory-service] Stock check sku-84 ok
+2026-11-28 00:04:22.666 INFO  [inventory-service] Stock check sku-757 ok
+2026-11-28 00:04:23.142 DEBUG [auth-service] Token refreshed for session 5b5448b7
+2026-11-28 00:04:23.546 INFO  [checkout-service] Order bf51b143 validated
+2026-11-28 00:04:23.793 INFO  [search-service] Query served in 42ms (hits=89)
+2026-11-28 00:04:23.983 INFO  [search-service] Query served in 84ms (hits=462)
+2026-11-28 00:04:24.420 INFO  [inventory-service] Stock check sku-736 ok
+2026-11-28 00:04:24.749 INFO  [api-gateway] GET /api/v1/products 200 12ms
+2026-11-28 00:04:25.019 INFO  [checkout-service] Order a0147e16 validated
+2026-11-28 00:04:25.340 INFO  [payment-service] Payment intent 60540fc3 created
+2026-11-28 00:04:25.814 INFO  [search-service] Query served in 94ms (hits=853)
+2026-11-28 00:04:26.163 INFO  [search-service] Query served in 63ms (hits=775)
+2026-11-28 00:04:26.582 INFO  [payment-service] Payment intent da428e3d created
+2026-11-28 00:04:27.005 INFO  [search-service] Query served in 66ms (hits=795)
+2026-11-28 00:04:27.205 INFO  [payment-service] Payment intent bbb6fc6c created
+2026-11-28 00:04:27.604 INFO  [checkout-service] Order c9888d28 validated
+2026-11-28 00:04:28.030 INFO  [search-service] Query served in 132ms (hits=128)
+2026-11-28 00:04:28.411 INFO  [payment-service] Payment intent b34f33bc created
+2026-11-28 00:04:28.725 INFO  [api-gateway] GET /api/v1/cart 200 23ms
+2026-11-28 00:04:29.023 INFO  [api-gateway] GET /api/v1/products 200 73ms
+2026-11-28 00:04:29.200 INFO  [payment-service] Payment intent 22344e43 created
+2026-11-28 00:04:29.563 INFO  [payment-service] Payment intent d1e4835a created
+2026-11-28 00:04:29.983 INFO  [search-service] Query served in 132ms (hits=646)
+2026-11-28 00:04:30.368 INFO  [checkout-service] Order 990bf294 validated
+2026-11-28 00:04:30.595 INFO  [api-gateway] GET /api/v1/products 200 167ms
+2026-11-28 00:04:31.063 INFO  [checkout-service] Order ef1b1432 validated
+2026-11-28 00:04:31.277 DEBUG [auth-service] Token refreshed for session dd81d37a
+2026-11-28 00:04:31.745 INFO  [search-service] Query served in 30ms (hits=262)
+2026-11-28 00:04:32.194 INFO  [api-gateway] GET /api/v1/products 200 108ms
+2026-11-28 00:04:32.683 INFO  [inventory-service] Stock check sku-834 ok
+2026-11-28 00:04:32.850 INFO  [checkout-service] Order 5515ddb8 validated
+2026-11-28 00:04:33.337 INFO  [checkout-service] Order 98fda8ca validated
+2026-11-28 00:04:33.573 INFO  [checkout-service] Order 4711f4df validated
+2026-11-28 00:04:33.866 INFO  [search-service] Query served in 147ms (hits=115)
+2026-11-28 00:04:34.111 DEBUG [auth-service] Token refreshed for session d06a71d7
+2026-11-28 00:04:34.403 INFO  [checkout-service] Order 15e59799 validated
+2026-11-28 00:04:34.859 INFO  [payment-service] Payment intent cd227198 created
+2026-11-28 00:04:35.180 INFO  [payment-service] Payment intent 87a0bc54 created
+2026-11-28 00:04:35.357 INFO  [api-gateway] GET /api/v1/products 200 146ms
+2026-11-28 00:04:35.810 DEBUG [auth-service] Token refreshed for session 8a4bcfaa
+2026-11-28 00:04:36.035 DEBUG [auth-service] Token refreshed for session fffd72be
+2026-11-28 00:04:36.306 DEBUG [auth-service] Token refreshed for session 7e111813
+2026-11-28 00:04:36.685 INFO  [payment-service] Payment intent 59c24750 created
+2026-11-28 00:04:36.972 INFO  [payment-service] Payment intent 66946b86 created
+2026-11-28 00:04:37.346 INFO  [inventory-service] Stock check sku-224 ok
+2026-11-28 00:04:37.709 INFO  [inventory-service] Stock check sku-1 ok
+2026-11-28 00:04:38.065 INFO  [payment-service] Payment intent c0a65e36 created
+2026-11-28 00:04:38.252 INFO  [search-service] Query served in 27ms (hits=327)
+2026-11-28 00:04:38.473 INFO  [api-gateway] GET /api/v1/cart 200 146ms
+2026-11-28 00:04:38.736 INFO  [checkout-service] Order 528ba38c validated
+2026-11-28 00:04:39.087 INFO  [checkout-service] Order dad0575c validated
+2026-11-28 00:04:39.476 INFO  [payment-service] Payment intent e7ef43f6 created
+2026-11-28 00:04:39.947 INFO  [inventory-service] Stock check sku-976 ok
+2026-11-28 00:04:40.245 INFO  [search-service] Query served in 151ms (hits=508)
+2026-11-28 00:04:40.727 INFO  [checkout-service] Order 12a17af4 validated
+2026-11-28 00:04:41.172 DEBUG [auth-service] Token refreshed for session 194e932b
+2026-11-28 00:04:41.529 INFO  [inventory-service] Stock check sku-607 ok
+2026-11-28 00:04:41.834 INFO  [search-service] Query served in 66ms (hits=910)
+2026-11-28 00:04:42.049 INFO  [inventory-service] Stock check sku-557 ok
+2026-11-28 00:04:42.472 INFO  [search-service] Query served in 168ms (hits=734)
+2026-11-28 00:04:42.890 INFO  [search-service] Query served in 159ms (hits=10)
+2026-11-28 00:04:43.152 INFO  [api-gateway] GET /api/v1/cart 200 178ms
+2026-11-28 00:04:43.505 INFO  [payment-service] Payment intent 722c1a69 created
+2026-11-28 00:04:43.967 INFO  [api-gateway] GET /api/v1/cart 200 92ms
+2026-11-28 00:04:44.324 INFO  [api-gateway] GET /api/v1/cart 200 54ms
+2026-11-28 00:04:44.746 INFO  [inventory-service] Stock check sku-73 ok
+2026-11-28 00:04:45.222 INFO  [api-gateway] GET /api/v1/cart 200 111ms
+2026-11-28 00:04:45.554 INFO  [api-gateway] GET /api/v1/cart 200 113ms
+2026-11-28 00:04:45.740 INFO  [checkout-service] Order b3e505c0 validated
+2026-11-28 00:04:46.219 INFO  [search-service] Query served in 23ms (hits=342)
+2026-11-28 00:04:46.679 DEBUG [auth-service] Token refreshed for session 133f2981
+2026-11-28 00:04:47.155 INFO  [payment-service] Payment intent 367ac733 created
+2026-11-28 00:04:47.375 INFO  [search-service] Query served in 132ms (hits=521)
+2026-11-28 00:04:47.580 INFO  [search-service] Query served in 63ms (hits=163)
+2026-11-28 00:04:47.856 DEBUG [auth-service] Token refreshed for session 86ba5ea5
+2026-11-28 00:04:48.058 INFO  [payment-service] Payment intent 1a01d8b5 created
+2026-11-28 00:04:48.421 INFO  [inventory-service] Stock check sku-487 ok
+2026-11-28 00:04:48.701 INFO  [api-gateway] GET /api/v1/cart 200 175ms
+2026-11-28 00:04:49.052 INFO  [payment-service] Payment intent ac4b0a1a created
+2026-11-28 00:04:49.451 INFO  [search-service] Query served in 82ms (hits=528)
+2026-11-28 00:04:49.944 INFO  [checkout-service] Order b4276ce6 validated
+2026-11-28 00:04:50.136 INFO  [inventory-service] Stock check sku-976 ok
+2026-11-28 00:04:50.351 INFO  [search-service] Query served in 155ms (hits=977)
+2026-11-28 00:04:50.582 INFO  [api-gateway] GET /api/v1/products 200 80ms
+2026-11-28 00:04:50.851 INFO  [api-gateway] GET /api/v1/cart 200 34ms
+2026-11-28 00:04:51.152 INFO  [payment-service] Payment intent b19a8f80 created
+2026-11-28 00:04:51.442 DEBUG [auth-service] Token refreshed for session a0dd084e
+2026-11-28 00:04:51.745 INFO  [api-gateway] GET /api/v1/products 200 148ms
+2026-11-28 00:04:51.997 INFO  [search-service] Query served in 84ms (hits=178)
+2026-11-28 00:04:52.422 INFO  [api-gateway] GET /api/v1/products 200 164ms
+2026-11-28 00:04:52.867 INFO  [api-gateway] GET /api/v1/cart 200 112ms
+2026-11-28 00:04:53.274 INFO  [payment-service] Payment intent 4260b5f6 created
+2026-11-28 00:04:53.479 INFO  [inventory-service] Stock check sku-792 ok
+2026-11-28 00:04:53.819 INFO  [inventory-service] Stock check sku-745 ok
+2026-11-28 00:04:54.175 INFO  [api-gateway] GET /api/v1/products 200 70ms
+2026-11-28 00:04:54.386 DEBUG [auth-service] Token refreshed for session 34958e66
+2026-11-28 00:04:54.810 DEBUG [auth-service] Token refreshed for session ec72ea8f
+2026-11-28 00:04:55.086 INFO  [api-gateway] GET /api/v1/cart 200 170ms
+2026-11-28 00:04:55.542 INFO  [api-gateway] GET /api/v1/cart 200 91ms
+2026-11-28 00:04:55.852 INFO  [checkout-service] Order 73bb54d2 validated
+2026-11-28 00:04:56.042 INFO  [api-gateway] GET /api/v1/products 200 60ms
+2026-11-28 00:04:56.522 INFO  [checkout-service] Order 7357ad3c validated
+2026-11-28 00:04:56.965 INFO  [search-service] Query served in 170ms (hits=386)
+2026-11-28 00:04:57.393 INFO  [api-gateway] GET /api/v1/products 200 152ms
+2026-11-28 00:04:57.571 INFO  [checkout-service] Order 660c9af9 validated
+2026-11-28 00:04:57.779 INFO  [api-gateway] GET /api/v1/cart 200 54ms
+2026-11-28 00:04:58.012 INFO  [checkout-service] Order 1493de79 validated
+2026-11-28 00:04:58.230 INFO  [api-gateway] GET /api/v1/cart 200 128ms
+2026-11-28 00:04:58.594 INFO  [api-gateway] GET /api/v1/products 200 22ms
+2026-11-28 00:04:58.986 DEBUG [auth-service] Token refreshed for session 4c8ead74
+2026-11-28 00:04:59.458 INFO  [payment-service] Payment intent b0d6b29b created
+2026-11-28 00:04:59.762 INFO  [payment-service] Payment intent b6b1933b created
+2026-11-28 00:05:00.162 WARN  [cert-monitor] Certificate for payments.partner-bank.example expires in 0 days (notAfter=2026-11-28T00:05:00Z)
+2026-11-28 00:05:01.035 INFO  [search-service] Query served in 57ms (hits=872)
+2026-11-28 00:05:01.999 INFO  [api-gateway] GET /api/v1/cart 200 157ms
+2026-11-28 00:05:02.809 INFO  [api-gateway] GET /api/v1/cart 200 121ms
+2026-11-28 00:05:03.327 DEBUG [auth-service] Token refreshed for session 86e9d6ad
+2026-11-28 00:05:04.040 INFO  [payment-service] Payment intent db966b96 created
+2026-11-28 00:05:04.665 INFO  [api-gateway] GET /api/v1/cart 200 132ms
+2026-11-28 00:05:05.272 INFO  [api-gateway] GET /api/v1/products 200 161ms
+2026-11-28 00:05:05.905 INFO  [inventory-service] Stock check sku-313 ok
+2026-11-28 00:05:06.604 INFO  [api-gateway] GET /api/v1/cart 200 18ms
+2026-11-28 00:05:07.299 INFO  [payment-service] Payment intent d09b7ea2 created
+2026-11-28 00:05:08.225 INFO  [search-service] Query served in 148ms (hits=915)
+2026-11-28 00:05:09.057 INFO  [inventory-service] Stock check sku-326 ok
+2026-11-28 00:05:10.207 INFO  [api-gateway] GET /api/v1/cart 200 127ms
+2026-11-28 00:05:10.207 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:11.289 INFO  [checkout-service] Order 41af6257 validated
+2026-11-28 00:05:12.164 INFO  [api-gateway] GET /api/v1/products 200 40ms
+2026-11-28 00:05:12.164 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:12.164 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:05:13.304 INFO  [api-gateway] GET /api/v1/products 200 175ms
+2026-11-28 00:05:14.304 INFO  [api-gateway] GET /api/v1/cart 200 17ms
+2026-11-28 00:05:14.304 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:15.045 INFO  [checkout-service] Order bf431d63 validated
+2026-11-28 00:05:15.963 INFO  [checkout-service] Order a2993a87 validated
+2026-11-28 00:05:15.963 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:15.963 ERROR [payment-service] Charge request 7fc1247d failed after 3 retries
+2026-11-28 00:05:15.963 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:05:17.042 INFO  [payment-service] Payment intent e59e2e68 created
+2026-11-28 00:05:17.894 INFO  [payment-service] Payment intent aa2e61f4 created
+2026-11-28 00:05:17.894 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:17.894 ERROR [payment-service] Charge request 609f72fb failed after 3 retries
+2026-11-28 00:05:17.894 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:05:18.605 INFO  [inventory-service] Stock check sku-77 ok
+2026-11-28 00:05:18.605 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:19.567 INFO  [api-gateway] GET /api/v1/products 200 31ms
+2026-11-28 00:05:20.268 INFO  [api-gateway] GET /api/v1/cart 200 48ms
+2026-11-28 00:05:20.268 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:21.312 INFO  [checkout-service] Order 109ee4bd validated
+2026-11-28 00:05:21.312 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:22.293 INFO  [checkout-service] Order 785a5a37 validated
+2026-11-28 00:05:23.297 INFO  [inventory-service] Stock check sku-899 ok
+2026-11-28 00:05:23.297 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:23.297 ERROR [payment-service] Charge request 09d5a3fc failed after 3 retries
+2026-11-28 00:05:23.863 DEBUG [auth-service] Token refreshed for session a2e3ec56
+2026-11-28 00:05:25.035 INFO  [checkout-service] Order 38def117 validated
+2026-11-28 00:05:25.669 DEBUG [auth-service] Token refreshed for session 1449b6e7
+2026-11-28 00:05:25.669 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:25.669 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:05:25.669 WARN  [api-gateway] POST /api/v1/checkout latency 8200ms exceeded 5000ms SLO
+2026-11-28 00:05:26.835 DEBUG [auth-service] Token refreshed for session 0acd148e
+2026-11-28 00:05:27.532 INFO  [inventory-service] Stock check sku-501 ok
+2026-11-28 00:05:27.991 INFO  [search-service] Query served in 149ms (hits=145)
+2026-11-28 00:05:27.991 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:29.102 INFO  [payment-service] Payment intent 425a5c4c created
+2026-11-28 00:05:29.102 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:29.757 INFO  [inventory-service] Stock check sku-61 ok
+2026-11-28 00:05:30.830 INFO  [api-gateway] GET /api/v1/cart 200 102ms
+2026-11-28 00:05:31.321 INFO  [payment-service] Payment intent b0af131b created
+2026-11-28 00:05:31.321 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:31.321 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:05:32.428 INFO  [payment-service] Payment intent 8eee85d9 created
+2026-11-28 00:05:32.428 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:32.428 ERROR [payment-service] Charge request 008828a9 failed after 3 retries
+2026-11-28 00:05:32.428 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:05:32.428 WARN  [api-gateway] POST /api/v1/checkout latency 8200ms exceeded 5000ms SLO
+2026-11-28 00:05:32.981 INFO  [api-gateway] GET /api/v1/cart 200 90ms
+2026-11-28 00:05:32.981 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:32.981 ERROR [payment-service] Charge request 33e30bdb failed after 3 retries
+2026-11-28 00:05:32.981 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:05:34.098 INFO  [payment-service] Payment intent f4433bce created
+2026-11-28 00:05:34.098 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:34.098 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:05:35.005 INFO  [api-gateway] GET /api/v1/cart 200 71ms
+2026-11-28 00:05:35.005 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:35.005 ERROR [payment-service] Charge request cf86653b failed after 3 retries
+2026-11-28 00:05:35.451 INFO  [api-gateway] GET /api/v1/products 200 157ms
+2026-11-28 00:05:36.562 INFO  [api-gateway] GET /api/v1/cart 200 107ms
+2026-11-28 00:05:36.562 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:36.562 WARN  [api-gateway] POST /api/v1/checkout latency 8200ms exceeded 5000ms SLO
+2026-11-28 00:05:37.468 INFO  [search-service] Query served in 124ms (hits=622)
+2026-11-28 00:05:38.119 INFO  [payment-service] Payment intent aba79e4e created
+2026-11-28 00:05:39.225 INFO  [inventory-service] Stock check sku-91 ok
+2026-11-28 00:05:39.676 INFO  [api-gateway] GET /api/v1/cart 200 76ms
+2026-11-28 00:05:40.560 INFO  [checkout-service] Order 51edd756 validated
+2026-11-28 00:05:41.417 DEBUG [auth-service] Token refreshed for session d50a365b
+2026-11-28 00:05:41.417 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:41.417 ERROR [payment-service] Charge request 73c44a67 failed after 3 retries
+2026-11-28 00:05:42.397 INFO  [search-service] Query served in 138ms (hits=74)
+2026-11-28 00:05:43.174 DEBUG [auth-service] Token refreshed for session 697a188b
+2026-11-28 00:05:43.174 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:43.174 ERROR [payment-service] Charge request b56c918e failed after 3 retries
+2026-11-28 00:05:44.023 DEBUG [auth-service] Token refreshed for session 7ef697f4
+2026-11-28 00:05:44.023 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:44.023 ERROR [payment-service] Charge request 5fc91528 failed after 3 retries
+2026-11-28 00:05:44.576 INFO  [api-gateway] GET /api/v1/products 200 149ms
+2026-11-28 00:05:44.576 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:44.576 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:05:45.271 DEBUG [auth-service] Token refreshed for session da657e6c
+2026-11-28 00:05:46.364 DEBUG [auth-service] Token refreshed for session ab30906a
+2026-11-28 00:05:46.818 DEBUG [auth-service] Token refreshed for session 98808344
+2026-11-28 00:05:46.818 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:47.739 INFO  [checkout-service] Order f1a85c3a validated
+2026-11-28 00:05:48.232 INFO  [api-gateway] GET /api/v1/products 200 91ms
+2026-11-28 00:05:49.359 INFO  [checkout-service] Order 421e8b66 validated
+2026-11-28 00:05:50.491 INFO  [checkout-service] Order f76d8b51 validated
+2026-11-28 00:05:50.491 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:51.071 INFO  [api-gateway] GET /api/v1/products 200 45ms
+2026-11-28 00:05:51.988 INFO  [api-gateway] GET /api/v1/products 200 150ms
+2026-11-28 00:05:51.988 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:51.988 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:05:51.988 WARN  [api-gateway] POST /api/v1/checkout latency 8200ms exceeded 5000ms SLO
+2026-11-28 00:05:52.569 INFO  [inventory-service] Stock check sku-183 ok
+2026-11-28 00:05:53.335 INFO  [payment-service] Payment intent 1414bf63 created
+2026-11-28 00:05:53.335 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:53.335 ERROR [payment-service] Charge request 9afe7f56 failed after 3 retries
+2026-11-28 00:05:54.071 INFO  [checkout-service] Order 5c97096b validated
+2026-11-28 00:05:54.562 INFO  [payment-service] Payment intent 2f98523e created
+2026-11-28 00:05:54.562 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:54.562 ERROR [payment-service] Charge request a7ade421 failed after 3 retries
+2026-11-28 00:05:54.562 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:05:55.532 INFO  [search-service] Query served in 30ms (hits=375)
+2026-11-28 00:05:56.236 INFO  [api-gateway] GET /api/v1/products 200 88ms
+2026-11-28 00:05:56.236 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:56.986 INFO  [api-gateway] GET /api/v1/products 200 127ms
+2026-11-28 00:05:56.986 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:56.986 ERROR [payment-service] Charge request 583e5a18 failed after 3 retries
+2026-11-28 00:05:56.986 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:05:57.663 INFO  [payment-service] Payment intent 6930a28f created
+2026-11-28 00:05:57.663 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:57.663 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:05:57.663 WARN  [api-gateway] POST /api/v1/checkout latency 8200ms exceeded 5000ms SLO
+2026-11-28 00:05:58.833 DEBUG [auth-service] Token refreshed for session 4185b8dc
+2026-11-28 00:05:59.257 DEBUG [auth-service] Token refreshed for session 59512746
+2026-11-28 00:05:59.257 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:05:59.257 ERROR [payment-service] Charge request e44bbe15 failed after 3 retries
+2026-11-28 00:05:59.257 WARN  [api-gateway] POST /api/v1/checkout latency 8200ms exceeded 5000ms SLO
+2026-11-28 00:06:00.317 INFO  [api-gateway] GET /api/v1/cart 200 19ms
+2026-11-28 00:06:00.317 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:00.317 WARN  [api-gateway] POST /api/v1/checkout latency 8200ms exceeded 5000ms SLO
+2026-11-28 00:06:01.299 INFO  [payment-service] Payment intent 1c15607a created
+2026-11-28 00:06:02.027 INFO  [checkout-service] Order fa2086e9 validated
+2026-11-28 00:06:02.027 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:02.883 INFO  [api-gateway] GET /api/v1/cart 200 89ms
+2026-11-28 00:06:04.022 INFO  [api-gateway] GET /api/v1/cart 200 49ms
+2026-11-28 00:06:04.509 DEBUG [auth-service] Token refreshed for session d2b157fa
+2026-11-28 00:06:05.381 INFO  [api-gateway] GET /api/v1/products 200 46ms
+2026-11-28 00:06:06.354 DEBUG [auth-service] Token refreshed for session 75b18f7e
+2026-11-28 00:06:07.364 INFO  [checkout-service] Order 4586241a validated
+2026-11-28 00:06:08.139 INFO  [api-gateway] GET /api/v1/cart 200 66ms
+2026-11-28 00:06:09.256 INFO  [checkout-service] Order 8228da17 validated
+2026-11-28 00:06:09.256 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:09.256 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:09.256 WARN  [api-gateway] POST /api/v1/checkout latency 8200ms exceeded 5000ms SLO
+2026-11-28 00:06:09.749 INFO  [inventory-service] Stock check sku-805 ok
+2026-11-28 00:06:10.513 DEBUG [auth-service] Token refreshed for session 4cc56444
+2026-11-28 00:06:10.513 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:10.513 WARN  [api-gateway] POST /api/v1/checkout latency 8200ms exceeded 5000ms SLO
+2026-11-28 00:06:11.664 DEBUG [auth-service] Token refreshed for session d5469d04
+2026-11-28 00:06:11.664 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:11.664 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:12.094 INFO  [payment-service] Payment intent 76bac0fb created
+2026-11-28 00:06:12.898 DEBUG [auth-service] Token refreshed for session 8e6f7227
+2026-11-28 00:06:13.472 INFO  [api-gateway] GET /api/v1/products 200 128ms
+2026-11-28 00:06:14.219 INFO  [payment-service] Payment intent 30adbd0b created
+2026-11-28 00:06:14.741 INFO  [search-service] Query served in 105ms (hits=188)
+2026-11-28 00:06:15.396 INFO  [api-gateway] GET /api/v1/products 200 156ms
+2026-11-28 00:06:15.396 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:15.396 ERROR [payment-service] Charge request 68adf9fe failed after 3 retries
+2026-11-28 00:06:15.396 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:15.396 WARN  [api-gateway] POST /api/v1/checkout latency 8200ms exceeded 5000ms SLO
+2026-11-28 00:06:15.814 INFO  [payment-service] Payment intent c46af1a0 created
+2026-11-28 00:06:15.814 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:15.814 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:16.841 INFO  [payment-service] Payment intent 6e0226a1 created
+2026-11-28 00:06:16.841 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:16.841 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:16.841 WARN  [api-gateway] POST /api/v1/checkout latency 8200ms exceeded 5000ms SLO
+2026-11-28 00:06:17.358 INFO  [api-gateway] GET /api/v1/cart 200 83ms
+2026-11-28 00:06:18.271 INFO  [api-gateway] GET /api/v1/cart 200 27ms
+2026-11-28 00:06:18.910 INFO  [checkout-service] Order 0e7af406 validated
+2026-11-28 00:06:18.910 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:18.910 ERROR [payment-service] Charge request 3daf5c97 failed after 3 retries
+2026-11-28 00:06:18.910 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:19.883 INFO  [payment-service] Payment intent cee1beb5 created
+2026-11-28 00:06:19.883 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:19.883 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:19.883 WARN  [api-gateway] POST /api/v1/checkout latency 8200ms exceeded 5000ms SLO
+2026-11-28 00:06:20.767 INFO  [api-gateway] GET /api/v1/products 200 167ms
+2026-11-28 00:06:21.277 INFO  [checkout-service] Order 5222e9fd validated
+2026-11-28 00:06:22.317 INFO  [api-gateway] GET /api/v1/products 200 100ms
+2026-11-28 00:06:23.013 INFO  [checkout-service] Order b14dddd2 validated
+2026-11-28 00:06:23.013 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:23.013 ERROR [payment-service] Charge request 8185ce9c failed after 3 retries
+2026-11-28 00:06:23.013 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:23.666 INFO  [api-gateway] GET /api/v1/products 200 51ms
+2026-11-28 00:06:24.760 INFO  [api-gateway] GET /api/v1/cart 200 106ms
+2026-11-28 00:06:25.880 INFO  [search-service] Query served in 58ms (hits=44)
+2026-11-28 00:06:25.880 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:26.406 DEBUG [auth-service] Token refreshed for session a14bdc02
+2026-11-28 00:06:26.406 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:26.406 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:27.138 INFO  [payment-service] Payment intent fc5b8a0a created
+2026-11-28 00:06:28.312 INFO  [payment-service] Payment intent d3833f31 created
+2026-11-28 00:06:28.864 INFO  [inventory-service] Stock check sku-766 ok
+2026-11-28 00:06:29.373 INFO  [search-service] Query served in 42ms (hits=264)
+2026-11-28 00:06:29.373 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:29.373 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:29.995 INFO  [search-service] Query served in 172ms (hits=76)
+2026-11-28 00:06:29.995 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:29.995 ERROR [payment-service] Charge request 07d2473c failed after 3 retries
+2026-11-28 00:06:30.553 INFO  [search-service] Query served in 33ms (hits=593)
+2026-11-28 00:06:30.553 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:30.553 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:31.372 DEBUG [auth-service] Token refreshed for session 7fbfb6e7
+2026-11-28 00:06:31.372 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:31.372 ERROR [payment-service] Charge request 72a351ea failed after 3 retries
+2026-11-28 00:06:31.372 WARN  [api-gateway] POST /api/v1/checkout latency 8200ms exceeded 5000ms SLO
+2026-11-28 00:06:32.316 INFO  [api-gateway] GET /api/v1/products 200 36ms
+2026-11-28 00:06:32.316 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:32.316 ERROR [payment-service] Charge request d93f8700 failed after 3 retries
+2026-11-28 00:06:33.486 INFO  [search-service] Query served in 52ms (hits=561)
+2026-11-28 00:06:33.486 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:34.230 INFO  [payment-service] Payment intent f85c29aa created
+2026-11-28 00:06:34.636 INFO  [checkout-service] Order cceaa847 validated
+2026-11-28 00:06:35.467 INFO  [api-gateway] GET /api/v1/cart 200 128ms
+2026-11-28 00:06:35.467 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:35.467 ERROR [payment-service] Charge request 77ed4112 failed after 3 retries
+2026-11-28 00:06:35.467 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:35.991 INFO  [search-service] Query served in 111ms (hits=738)
+2026-11-28 00:06:35.991 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:35.991 ERROR [payment-service] Charge request 75e2496c failed after 3 retries
+2026-11-28 00:06:35.991 WARN  [api-gateway] POST /api/v1/checkout latency 8200ms exceeded 5000ms SLO
+2026-11-28 00:06:36.472 INFO  [checkout-service] Order 0ea2f65a validated
+2026-11-28 00:06:36.472 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:36.472 ERROR [payment-service] Charge request 6bbf6949 failed after 3 retries
+2026-11-28 00:06:36.913 INFO  [search-service] Query served in 61ms (hits=412)
+2026-11-28 00:06:37.605 INFO  [api-gateway] GET /api/v1/cart 200 123ms
+2026-11-28 00:06:37.605 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:37.605 ERROR [payment-service] Charge request 2d707ae6 failed after 3 retries
+2026-11-28 00:06:37.605 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:38.016 INFO  [search-service] Query served in 52ms (hits=629)
+2026-11-28 00:06:38.016 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:38.016 ERROR [payment-service] Charge request d03eec79 failed after 3 retries
+2026-11-28 00:06:38.016 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:38.998 INFO  [api-gateway] GET /api/v1/products 200 102ms
+2026-11-28 00:06:38.998 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:38.998 ERROR [payment-service] Charge request d94555da failed after 3 retries
+2026-11-28 00:06:39.926 INFO  [api-gateway] GET /api/v1/products 200 91ms
+2026-11-28 00:06:40.459 INFO  [inventory-service] Stock check sku-24 ok
+2026-11-28 00:06:40.459 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:40.459 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:41.408 INFO  [inventory-service] Stock check sku-268 ok
+2026-11-28 00:06:42.090 INFO  [api-gateway] GET /api/v1/cart 200 13ms
+2026-11-28 00:06:43.069 INFO  [checkout-service] Order f53e93aa validated
+2026-11-28 00:06:43.069 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:43.069 ERROR [payment-service] Charge request eb9bda06 failed after 3 retries
+2026-11-28 00:06:43.069 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:44.086 INFO  [api-gateway] GET /api/v1/products 200 77ms
+2026-11-28 00:06:45.187 INFO  [inventory-service] Stock check sku-283 ok
+2026-11-28 00:06:46.002 INFO  [inventory-service] Stock check sku-858 ok
+2026-11-28 00:06:46.002 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:46.002 ERROR [payment-service] Charge request 39942ac0 failed after 3 retries
+2026-11-28 00:06:46.002 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:46.797 INFO  [api-gateway] GET /api/v1/cart 200 147ms
+2026-11-28 00:06:47.434 INFO  [search-service] Query served in 46ms (hits=857)
+2026-11-28 00:06:47.434 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:47.434 ERROR [payment-service] Charge request d4f7fd33 failed after 3 retries
+2026-11-28 00:06:47.434 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:48.221 DEBUG [auth-service] Token refreshed for session 81076007
+2026-11-28 00:06:48.854 INFO  [inventory-service] Stock check sku-869 ok
+2026-11-28 00:06:49.691 INFO  [checkout-service] Order 284df87a validated
+2026-11-28 00:06:49.691 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:50.210 INFO  [search-service] Query served in 71ms (hits=875)
+2026-11-28 00:06:50.210 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:50.210 ERROR [payment-service] Charge request 79c8d735 failed after 3 retries
+2026-11-28 00:06:50.210 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:50.210 WARN  [api-gateway] POST /api/v1/checkout latency 8200ms exceeded 5000ms SLO
+2026-11-28 00:06:50.891 INFO  [checkout-service] Order 23a9d1c3 validated
+2026-11-28 00:06:51.781 INFO  [inventory-service] Stock check sku-745 ok
+2026-11-28 00:06:52.581 INFO  [inventory-service] Stock check sku-246 ok
+2026-11-28 00:06:52.581 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:52.581 ERROR [payment-service] Charge request 8bcb93ff failed after 3 retries
+2026-11-28 00:06:52.581 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:53.318 INFO  [search-service] Query served in 48ms (hits=45)
+2026-11-28 00:06:53.318 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:53.318 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:53.726 INFO  [search-service] Query served in 83ms (hits=880)
+2026-11-28 00:06:53.726 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:53.726 ERROR [payment-service] Charge request c9a74d20 failed after 3 retries
+2026-11-28 00:06:53.726 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:54.763 INFO  [api-gateway] GET /api/v1/products 200 174ms
+2026-11-28 00:06:54.763 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:54.763 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:54.763 WARN  [api-gateway] POST /api/v1/checkout latency 8200ms exceeded 5000ms SLO
+2026-11-28 00:06:55.201 DEBUG [auth-service] Token refreshed for session 4e97913e
+2026-11-28 00:06:55.611 INFO  [inventory-service] Stock check sku-729 ok
+2026-11-28 00:06:55.611 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:55.611 ERROR [payment-service] Charge request 3875db43 failed after 3 retries
+2026-11-28 00:06:56.683 INFO  [search-service] Query served in 73ms (hits=780)
+2026-11-28 00:06:56.683 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:56.683 ERROR [payment-service] Charge request 38594943 failed after 3 retries
+2026-11-28 00:06:57.722 INFO  [inventory-service] Stock check sku-762 ok
+2026-11-28 00:06:57.722 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:57.722 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:06:58.479 DEBUG [auth-service] Token refreshed for session 58f28a16
+2026-11-28 00:06:58.479 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:58.479 ERROR [payment-service] Charge request 49782a51 failed after 3 retries
+2026-11-28 00:06:59.363 INFO  [checkout-service] Order f72bd16c validated
+2026-11-28 00:06:59.363 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:06:59.363 ERROR [payment-service] Charge request c492a08b failed after 3 retries
+2026-11-28 00:06:59.363 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:07:00.158 INFO  [checkout-service] Order b301c313 validated
+2026-11-28 00:07:01.116 INFO  [checkout-service] Order 49909d31 validated
+2026-11-28 00:07:01.116 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:07:01.116 ERROR [payment-service] Charge request 3a594c53 failed after 3 retries
+2026-11-28 00:07:01.116 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:07:02.067 INFO  [api-gateway] GET /api/v1/products 200 109ms
+2026-11-28 00:07:02.486 DEBUG [auth-service] Token refreshed for session 4298d518
+2026-11-28 00:07:02.486 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:07:02.486 WARN  [api-gateway] POST /api/v1/checkout latency 8200ms exceeded 5000ms SLO
+2026-11-28 00:07:03.014 DEBUG [auth-service] Token refreshed for session 4fc3bfda
+2026-11-28 00:07:03.014 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:07:03.014 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:07:03.734 INFO  [payment-service] Payment intent be815c7e created
+2026-11-28 00:07:03.734 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:07:03.734 ERROR [payment-service] Charge request 8cf60f7f failed after 3 retries
+2026-11-28 00:07:03.734 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:07:04.544 INFO  [api-gateway] GET /api/v1/cart 200 28ms
+2026-11-28 00:07:05.397 INFO  [api-gateway] GET /api/v1/products 200 112ms
+2026-11-28 00:07:05.397 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:07:05.397 ERROR [payment-service] Charge request 9f16caf7 failed after 3 retries
+2026-11-28 00:07:05.397 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:07:05.397 WARN  [api-gateway] POST /api/v1/checkout latency 8200ms exceeded 5000ms SLO
+2026-11-28 00:07:05.843 INFO  [payment-service] Payment intent a11908ed created
+2026-11-28 00:07:06.409 INFO  [api-gateway] GET /api/v1/cart 200 14ms
+2026-11-28 00:07:06.409 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:07:06.409 ERROR [payment-service] Charge request d1ccb872 failed after 3 retries
+2026-11-28 00:07:07.203 DEBUG [auth-service] Token refreshed for session 76b2b645
+2026-11-28 00:07:08.097 INFO  [checkout-service] Order d6eacb7a validated
+2026-11-28 00:07:08.097 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:07:08.097 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:07:09.150 INFO  [search-service] Query served in 131ms (hits=275)
+2026-11-28 00:07:09.976 INFO  [payment-service] Payment intent 4c1ccac8 created
+2026-11-28 00:07:09.976 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:07:09.976 ERROR [payment-service] Charge request 45a4bf7f failed after 3 retries
+2026-11-28 00:07:09.976 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:07:10.379 DEBUG [auth-service] Token refreshed for session ac9d9e9f
+2026-11-28 00:07:10.379 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:07:10.379 ERROR [payment-service] Charge request 26944ec3 failed after 3 retries
+2026-11-28 00:07:10.379 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:07:10.379 WARN  [api-gateway] POST /api/v1/checkout latency 8200ms exceeded 5000ms SLO
+2026-11-28 00:07:11.306 INFO  [payment-service] Payment intent 9c7e1a17 created
+2026-11-28 00:07:12.223 INFO  [api-gateway] GET /api/v1/products 200 90ms
+2026-11-28 00:07:12.814 INFO  [api-gateway] GET /api/v1/cart 200 117ms
+2026-11-28 00:07:13.852 INFO  [payment-service] Payment intent b2886827 created
+2026-11-28 00:07:13.852 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:07:13.852 WARN  [api-gateway] POST /api/v1/checkout latency 8200ms exceeded 5000ms SLO
+2026-11-28 00:07:14.520 INFO  [search-service] Query served in 68ms (hits=763)
+2026-11-28 00:07:15.260 DEBUG [auth-service] Token refreshed for session 053be519
+2026-11-28 00:07:15.757 INFO  [checkout-service] Order 77ba6978 validated
+2026-11-28 00:07:16.827 INFO  [api-gateway] GET /api/v1/cart 200 94ms
+2026-11-28 00:07:16.827 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:07:16.827 ERROR [payment-service] Charge request fb6b8a23 failed after 3 retries
+2026-11-28 00:07:16.827 ERROR [checkout-service] Payment provider call failed: 502 Bad Gateway from payment-service
+2026-11-28 00:07:16.827 WARN  [api-gateway] POST /api/v1/checkout latency 8200ms exceeded 5000ms SLO
+2026-11-28 00:07:17.556 INFO  [checkout-service] Order 51d5a518 validated
+2026-11-28 00:07:17.556 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:07:17.556 ERROR [payment-service] Charge request 3eab66b1 failed after 3 retries
+2026-11-28 00:07:17.556 WARN  [api-gateway] POST /api/v1/checkout latency 8200ms exceeded 5000ms SLO
+2026-11-28 00:07:18.293 INFO  [inventory-service] Stock check sku-876 ok
+2026-11-28 00:07:19.098 INFO  [api-gateway] GET /api/v1/cart 200 13ms
+2026-11-28 00:07:19.098 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:07:19.098 ERROR [payment-service] Charge request 06898912 failed after 3 retries
+2026-11-28 00:07:20.066 INFO  [payment-service] Payment intent a59f96c4 created
+2026-11-28 00:07:20.915 INFO  [inventory-service] Stock check sku-665 ok
+2026-11-28 00:07:21.393 INFO  [search-service] Query served in 15ms (hits=200)
+2026-11-28 00:07:21.393 ERROR [payment-service] TLS handshake failed with payments.partner-bank.example:443: x509: certificate has expired or is not yet valid
+2026-11-28 00:07:21.393 ERROR [payment-service] Charge request 47d22cce failed after 3 retries
+2026-11-28 00:07:22.428 INFO  [checkout-service] Order e378e469 validated
+2026-11-28 00:07:22.428 INFO  [payment-service] Using auth header Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJwYXltZW50In0.FAKEsignatureFAKEsignature

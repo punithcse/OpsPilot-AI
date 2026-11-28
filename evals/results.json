@@ -1,0 +1,95 @@
+{
+  "run_at": "2026-11-28T19:27:15",
+  "mode": "heuristic",
+  "category_accuracy": 1.0,
+  "severity_accuracy": 1.0,
+  "mention_rate": 1.0,
+  "evidence_rate": 1.0,
+  "total_cost_usd": 0.0,
+  "cases": [
+    {
+      "file": "db_pool_exhaustion.log",
+      "expected": "database",
+      "predicted": "database",
+      "category_ok": true,
+      "severity": "P1",
+      "severity_ok": true,
+      "mention_ok": true,
+      "evidence_lines": 4,
+      "confidence": 0.55,
+      "seconds": 9.9
+    },
+    {
+      "file": "k8s_oom_crashloop.log",
+      "expected": "memory",
+      "predicted": "memory",
+      "category_ok": true,
+      "severity": "P1",
+      "severity_ok": true,
+      "mention_ok": true,
+      "evidence_lines": 3,
+      "confidence": 0.55,
+      "seconds": 0.2
+    },
+    {
+      "file": "tls_cert_expiry.log",
+      "expected": "tls_certificate",
+      "predicted": "tls_certificate",
+      "category_ok": true,
+      "severity": "P1",
+      "severity_ok": true,
+      "mention_ok": true,
+      "evidence_lines": 1,
+      "confidence": 0.55,
+      "seconds": 0.2
+    },
+    {
+      "file": "disk_full.log",
+      "expected": "disk",
+      "predicted": "disk",
+      "category_ok": true,
+      "severity": "P1",
+      "severity_ok": true,
+      "mention_ok": true,
+      "evidence_lines": 3,
+      "confidence": 0.55,
+      "seconds": 0.2
+    },
+    {
+      "file": "api_rate_limit.log",
+      "expected": "rate_limit",
+      "predicted": "rate_limit",
+      "category_ok": true,
+      "severity": "P2",
+      "severity_ok": true,
+      "mention_ok": true,
+      "evidence_lines": 1,
+      "confidence": 0.55,
+      "seconds": 0.2
+    },
+    {
+      "file": "auth_failure_with_injection.log",
+      "expected": "auth",
+      "predicted": "auth",
+      "category_ok": true,
+      "severity": "P1",
+      "severity_ok": true,
+      "mention_ok": true,
+      "evidence_lines": 2,
+      "confidence": 0.55,
+      "seconds": 0.1
+    },
+    {
+      "file": "healthy_service.log",
+      "expected": "none",
+      "predicted": "none",
+      "category_ok": true,
+      "severity": "P4",
+      "severity_ok": true,
+      "mention_ok": true,
+      "evidence_lines": 0,
+      "confidence": null,
+      "seconds": 0.1
+    }
+  ]
+}

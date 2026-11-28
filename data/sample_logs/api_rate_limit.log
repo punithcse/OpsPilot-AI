@@ -1,0 +1,971 @@
+2026-11-28 18:00:00.000 DEBUG [auth-service] Token refreshed for session bde5c099
+2026-11-28 18:00:00.499 DEBUG [auth-service] Token refreshed for session d7210dff
+2026-11-28 18:00:00.792 INFO  [payment-service] Payment intent e6a16a3b created
+2026-11-28 18:00:01.015 INFO  [checkout-service] Order de527100 validated
+2026-11-28 18:00:01.375 DEBUG [auth-service] Token refreshed for session 92edcf45
+2026-11-28 18:00:01.547 INFO  [payment-service] Payment intent 687c966c created
+2026-11-28 18:00:01.806 INFO  [search-service] Query served in 111ms (hits=781)
+2026-11-28 18:00:02.008 INFO  [api-gateway] GET /api/v1/cart 200 170ms
+2026-11-28 18:00:02.238 INFO  [api-gateway] GET /api/v1/cart 200 12ms
+2026-11-28 18:00:02.406 INFO  [api-gateway] GET /api/v1/cart 200 67ms
+2026-11-28 18:00:02.657 INFO  [checkout-service] Order f6236bf2 validated
+2026-11-28 18:00:03.099 INFO  [payment-service] Payment intent 346c6e2b created
+2026-11-28 18:00:03.365 INFO  [inventory-service] Stock check sku-370 ok
+2026-11-28 18:00:03.743 INFO  [api-gateway] GET /api/v1/cart 200 49ms
+2026-11-28 18:00:04.078 INFO  [checkout-service] Order 960d5a8f validated
+2026-11-28 18:00:04.549 INFO  [payment-service] Payment intent 10e6d8e6 created
+2026-11-28 18:00:04.896 INFO  [search-service] Query served in 90ms (hits=714)
+2026-11-28 18:00:05.223 INFO  [api-gateway] GET /api/v1/cart 200 135ms
+2026-11-28 18:00:05.479 INFO  [api-gateway] GET /api/v1/products 200 77ms
+2026-11-28 18:00:05.656 INFO  [payment-service] Payment intent d84a1d3a created
+2026-11-28 18:00:05.831 DEBUG [auth-service] Token refreshed for session 5dbe4409
+2026-11-28 18:00:06.293 INFO  [search-service] Query served in 14ms (hits=48)
+2026-11-28 18:00:06.551 DEBUG [auth-service] Token refreshed for session 1e782196
+2026-11-28 18:00:06.842 INFO  [search-service] Query served in 130ms (hits=525)
+2026-11-28 18:00:07.189 DEBUG [auth-service] Token refreshed for session c68deb5d
+2026-11-28 18:00:07.410 DEBUG [auth-service] Token refreshed for session dc14ed57
+2026-11-28 18:00:07.594 INFO  [inventory-service] Stock check sku-349 ok
+2026-11-28 18:00:08.022 DEBUG [auth-service] Token refreshed for session eb07c30d
+2026-11-28 18:00:08.362 INFO  [checkout-service] Order 17921e6c validated
+2026-11-28 18:00:08.690 INFO  [checkout-service] Order cc7c6d81 validated
+2026-11-28 18:00:09.176 INFO  [api-gateway] GET /api/v1/cart 200 91ms
+2026-11-28 18:00:09.424 INFO  [payment-service] Payment intent 14b9adb5 created
+2026-11-28 18:00:09.863 INFO  [inventory-service] Stock check sku-759 ok
+2026-11-28 18:00:10.333 INFO  [checkout-service] Order 74a677c6 validated
+2026-11-28 18:00:10.714 INFO  [api-gateway] GET /api/v1/cart 200 26ms
+2026-11-28 18:00:11.206 INFO  [api-gateway] GET /api/v1/products 200 138ms
+2026-11-28 18:00:11.478 INFO  [api-gateway] GET /api/v1/cart 200 156ms
+2026-11-28 18:00:11.966 INFO  [search-service] Query served in 117ms (hits=173)
+2026-11-28 18:00:12.354 INFO  [checkout-service] Order 0f0b9752 validated
+2026-11-28 18:00:12.735 INFO  [checkout-service] Order 7401f5ce validated
+2026-11-28 18:00:13.218 INFO  [search-service] Query served in 55ms (hits=535)
+2026-11-28 18:00:13.616 INFO  [inventory-service] Stock check sku-281 ok
+2026-11-28 18:00:13.931 INFO  [inventory-service] Stock check sku-151 ok
+2026-11-28 18:00:14.154 INFO  [inventory-service] Stock check sku-184 ok
+2026-11-28 18:00:14.641 INFO  [inventory-service] Stock check sku-92 ok
+2026-11-28 18:00:15.058 INFO  [checkout-service] Order c832652e validated
+2026-11-28 18:00:15.481 INFO  [checkout-service] Order c938c68d validated
+2026-11-28 18:00:15.829 INFO  [payment-service] Payment intent a9fd1ce9 created
+2026-11-28 18:00:16.151 INFO  [checkout-service] Order b4581e37 validated
+2026-11-28 18:00:16.460 INFO  [search-service] Query served in 136ms (hits=789)
+2026-11-28 18:00:16.776 INFO  [checkout-service] Order 2dbbf762 validated
+2026-11-28 18:00:16.947 INFO  [inventory-service] Stock check sku-257 ok
+2026-11-28 18:00:17.279 INFO  [payment-service] Payment intent 76832b62 created
+2026-11-28 18:00:17.701 INFO  [payment-service] Payment intent 590ef594 created
+2026-11-28 18:00:18.196 INFO  [checkout-service] Order 599c8f1c validated
+2026-11-28 18:00:18.450 INFO  [search-service] Query served in 127ms (hits=374)
+2026-11-28 18:00:18.787 DEBUG [auth-service] Token refreshed for session 8782d4d5
+2026-11-28 18:00:19.054 INFO  [search-service] Query served in 104ms (hits=875)
+2026-11-28 18:00:19.464 INFO  [checkout-service] Order b83d5f7b validated
+2026-11-28 18:00:19.843 INFO  [api-gateway] GET /api/v1/cart 200 169ms
+2026-11-28 18:00:20.306 DEBUG [auth-service] Token refreshed for session 4d7b8661
+2026-11-28 18:00:20.755 INFO  [search-service] Query served in 175ms (hits=738)
+2026-11-28 18:00:20.935 INFO  [api-gateway] GET /api/v1/cart 200 52ms
+2026-11-28 18:00:21.420 INFO  [payment-service] Payment intent 3812e299 created
+2026-11-28 18:00:21.678 INFO  [payment-service] Payment intent fc893150 created
+2026-11-28 18:00:21.959 INFO  [api-gateway] GET /api/v1/cart 200 25ms
+2026-11-28 18:00:22.181 INFO  [checkout-service] Order 7b8fba72 validated
+2026-11-28 18:00:22.627 INFO  [api-gateway] GET /api/v1/products 200 118ms
+2026-11-28 18:00:22.987 INFO  [payment-service] Payment intent 126d1569 created
+2026-11-28 18:00:23.257 INFO  [api-gateway] GET /api/v1/cart 200 107ms
+2026-11-28 18:00:23.630 INFO  [checkout-service] Order ddcc78de validated
+2026-11-28 18:00:24.076 INFO  [checkout-service] Order 8cc8678b validated
+2026-11-28 18:00:24.396 INFO  [api-gateway] GET /api/v1/products 200 87ms
+2026-11-28 18:00:24.735 DEBUG [auth-service] Token refreshed for session f5532e9c
+2026-11-28 18:00:24.967 INFO  [inventory-service] Stock check sku-578 ok
+2026-11-28 18:00:25.461 DEBUG [auth-service] Token refreshed for session 77ac435f
+2026-11-28 18:00:25.707 DEBUG [auth-service] Token refreshed for session 9059129e
+2026-11-28 18:00:25.974 INFO  [api-gateway] GET /api/v1/cart 200 167ms
+2026-11-28 18:00:26.140 INFO  [inventory-service] Stock check sku-580 ok
+2026-11-28 18:00:26.620 DEBUG [auth-service] Token refreshed for session 535005d3
+2026-11-28 18:00:27.074 INFO  [inventory-service] Stock check sku-232 ok
+2026-11-28 18:00:27.492 INFO  [checkout-service] Order f8f2c944 validated
+2026-11-28 18:00:27.852 INFO  [inventory-service] Stock check sku-609 ok
+2026-11-28 18:00:28.151 INFO  [payment-service] Payment intent 7f0de0a1 created
+2026-11-28 18:00:28.529 INFO  [api-gateway] GET /api/v1/products 200 93ms
+2026-11-28 18:00:28.946 INFO  [checkout-service] Order 7a18755f validated
+2026-11-28 18:00:29.174 INFO  [payment-service] Payment intent f5f90414 created
+2026-11-28 18:00:29.465 INFO  [checkout-service] Order c81de77b validated
+2026-11-28 18:00:29.831 INFO  [api-gateway] GET /api/v1/products 200 134ms
+2026-11-28 18:00:30.137 INFO  [api-gateway] GET /api/v1/cart 200 133ms
+2026-11-28 18:00:30.428 INFO  [inventory-service] Stock check sku-159 ok
+2026-11-28 18:00:30.740 INFO  [checkout-service] Order 9ba859ef validated
+2026-11-28 18:00:31.171 INFO  [payment-service] Payment intent e172eb9f created
+2026-11-28 18:00:31.397 INFO  [api-gateway] GET /api/v1/products 200 44ms
+2026-11-28 18:00:31.836 INFO  [payment-service] Payment intent 9d1305f5 created
+2026-11-28 18:00:32.273 INFO  [api-gateway] GET /api/v1/products 200 130ms
+2026-11-28 18:00:32.741 INFO  [api-gateway] GET /api/v1/cart 200 21ms
+2026-11-28 18:00:33.190 INFO  [inventory-service] Stock check sku-704 ok
+2026-11-28 18:00:33.635 INFO  [api-gateway] GET /api/v1/cart 200 15ms
+2026-11-28 18:00:34.019 DEBUG [auth-service] Token refreshed for session b06370a2
+2026-11-28 18:00:34.508 INFO  [payment-service] Payment intent dbd34bec created
+2026-11-28 18:00:34.871 INFO  [inventory-service] Stock check sku-873 ok
+2026-11-28 18:00:35.137 INFO  [checkout-service] Order d47c6c29 validated
+2026-11-28 18:00:35.336 INFO  [checkout-service] Order b1d2b6ae validated
+2026-11-28 18:00:35.723 DEBUG [auth-service] Token refreshed for session a5fd2fec
+2026-11-28 18:00:36.130 INFO  [checkout-service] Order 2a5ae45f validated
+2026-11-28 18:00:36.577 INFO  [inventory-service] Stock check sku-158 ok
+2026-11-28 18:00:36.960 DEBUG [auth-service] Token refreshed for session cfd3a28f
+2026-11-28 18:00:37.161 INFO  [payment-service] Payment intent 4467893c created
+2026-11-28 18:00:37.370 INFO  [search-service] Query served in 28ms (hits=965)
+2026-11-28 18:00:37.549 INFO  [checkout-service] Order fa8b2a4a validated
+2026-11-28 18:00:37.922 INFO  [payment-service] Payment intent 0c843f2b created
+2026-11-28 18:00:38.150 INFO  [api-gateway] GET /api/v1/cart 200 169ms
+2026-11-28 18:00:38.372 INFO  [payment-service] Payment intent fe7a436f created
+2026-11-28 18:00:38.762 INFO  [api-gateway] GET /api/v1/cart 200 58ms
+2026-11-28 18:00:39.139 INFO  [search-service] Query served in 53ms (hits=638)
+2026-11-28 18:00:39.414 INFO  [api-gateway] GET /api/v1/products 200 154ms
+2026-11-28 18:00:39.774 INFO  [payment-service] Payment intent 47a5968c created
+2026-11-28 18:00:40.232 DEBUG [auth-service] Token refreshed for session be09d6a4
+2026-11-28 18:00:40.717 INFO  [api-gateway] GET /api/v1/cart 200 14ms
+2026-11-28 18:00:41.044 INFO  [payment-service] Payment intent 7d4c2fe8 created
+2026-11-28 18:00:41.390 INFO  [payment-service] Payment intent ea2ffeb1 created
+2026-11-28 18:00:41.626 INFO  [payment-service] Payment intent 26af17c1 created
+2026-11-28 18:00:42.115 INFO  [payment-service] Payment intent 4a4cf15e created
+2026-11-28 18:00:42.565 DEBUG [auth-service] Token refreshed for session 3878a081
+2026-11-28 18:00:42.763 DEBUG [auth-service] Token refreshed for session 41129cc9
+2026-11-28 18:00:43.074 DEBUG [auth-service] Token refreshed for session cedafa3a
+2026-11-28 18:00:43.430 INFO  [inventory-service] Stock check sku-135 ok
+2026-11-28 18:00:43.605 INFO  [payment-service] Payment intent 15d2822e created
+2026-11-28 18:00:43.789 INFO  [api-gateway] GET /api/v1/products 200 43ms
+2026-11-28 18:00:44.187 INFO  [api-gateway] GET /api/v1/cart 200 111ms
+2026-11-28 18:00:44.598 INFO  [checkout-service] Order cbe50995 validated
+2026-11-28 18:00:44.779 DEBUG [auth-service] Token refreshed for session 0dbc9bc1
+2026-11-28 18:00:45.022 INFO  [inventory-service] Stock check sku-119 ok
+2026-11-28 18:00:45.230 INFO  [payment-service] Payment intent d2129764 created
+2026-11-28 18:00:45.467 INFO  [payment-service] Payment intent 6038f93f created
+2026-11-28 18:00:45.753 INFO  [checkout-service] Order ee37deaf validated
+2026-11-28 18:00:46.097 INFO  [search-service] Query served in 110ms (hits=140)
+2026-11-28 18:00:46.446 INFO  [payment-service] Payment intent cdf3ebb2 created
+2026-11-28 18:00:46.833 INFO  [search-service] Query served in 104ms (hits=38)
+2026-11-28 18:00:47.302 DEBUG [auth-service] Token refreshed for session bd7b20aa
+2026-11-28 18:00:47.670 INFO  [api-gateway] GET /api/v1/products 200 36ms
+2026-11-28 18:00:47.931 INFO  [api-gateway] GET /api/v1/cart 200 62ms
+2026-11-28 18:00:48.343 INFO  [payment-service] Payment intent 001ccfc6 created
+2026-11-28 18:00:48.749 INFO  [checkout-service] Order ebf56f64 validated
+2026-11-28 18:00:49.080 INFO  [inventory-service] Stock check sku-197 ok
+2026-11-28 18:00:49.325 INFO  [payment-service] Payment intent 123989be created
+2026-11-28 18:00:49.688 INFO  [search-service] Query served in 132ms (hits=566)
+2026-11-28 18:00:49.984 INFO  [api-gateway] GET /api/v1/products 200 83ms
+2026-11-28 18:00:50.296 INFO  [payment-service] Payment intent 087cb802 created
+2026-11-28 18:00:50.478 INFO  [checkout-service] Order 50e9a0fd validated
+2026-11-28 18:00:50.674 INFO  [payment-service] Payment intent ac7f0eba created
+2026-11-28 18:00:51.081 INFO  [search-service] Query served in 51ms (hits=805)
+2026-11-28 18:00:51.413 INFO  [checkout-service] Order aca9c3e1 validated
+2026-11-28 18:00:51.662 INFO  [api-gateway] GET /api/v1/products 200 63ms
+2026-11-28 18:00:52.122 INFO  [api-gateway] GET /api/v1/cart 200 180ms
+2026-11-28 18:00:52.493 INFO  [payment-service] Payment intent ae36e1f8 created
+2026-11-28 18:00:52.753 INFO  [inventory-service] Stock check sku-69 ok
+2026-11-28 18:00:53.158 INFO  [api-gateway] GET /api/v1/cart 200 73ms
+2026-11-28 18:00:53.430 INFO  [api-gateway] GET /api/v1/products 200 177ms
+2026-11-28 18:00:53.734 INFO  [api-gateway] GET /api/v1/products 200 130ms
+2026-11-28 18:00:54.110 INFO  [api-gateway] GET /api/v1/cart 200 23ms
+2026-11-28 18:00:54.541 DEBUG [auth-service] Token refreshed for session f08360dc
+2026-11-28 18:00:54.743 INFO  [api-gateway] GET /api/v1/cart 200 137ms
+2026-11-28 18:00:55.150 INFO  [api-gateway] GET /api/v1/products 200 74ms
+2026-11-28 18:00:55.570 INFO  [inventory-service] Stock check sku-262 ok
+2026-11-28 18:00:55.944 INFO  [inventory-service] Stock check sku-53 ok
+2026-11-28 18:00:56.129 INFO  [api-gateway] GET /api/v1/cart 200 57ms
+2026-11-28 18:00:56.622 INFO  [inventory-service] Stock check sku-240 ok
+2026-11-28 18:00:56.831 INFO  [checkout-service] Order 1639c838 validated
+2026-11-28 18:00:57.079 DEBUG [auth-service] Token refreshed for session db55125e
+2026-11-28 18:00:57.354 DEBUG [auth-service] Token refreshed for session 70f33d90
+2026-11-28 18:00:57.703 INFO  [inventory-service] Stock check sku-787 ok
+2026-11-28 18:00:58.061 DEBUG [auth-service] Token refreshed for session 21fb0732
+2026-11-28 18:00:58.233 INFO  [search-service] Query served in 90ms (hits=460)
+2026-11-28 18:00:58.513 DEBUG [auth-service] Token refreshed for session 2382ed24
+2026-11-28 18:00:58.926 INFO  [api-gateway] GET /api/v1/products 200 79ms
+2026-11-28 18:00:59.252 INFO  [api-gateway] GET /api/v1/cart 200 45ms
+2026-11-28 18:00:59.659 INFO  [api-gateway] GET /api/v1/cart 200 33ms
+2026-11-28 18:01:00.120 INFO  [payment-service] Payment intent 469cf72c created
+2026-11-28 18:01:00.538 INFO  [payment-service] Payment intent 0c4bc443 created
+2026-11-28 18:01:00.806 INFO  [search-service] Query served in 85ms (hits=383)
+2026-11-28 18:01:01.022 INFO  [api-gateway] GET /api/v1/products 200 119ms
+2026-11-28 18:01:01.382 INFO  [search-service] Query served in 154ms (hits=918)
+2026-11-28 18:01:01.694 INFO  [payment-service] Payment intent 93216f7a created
+2026-11-28 18:01:02.086 INFO  [api-gateway] GET /api/v1/cart 200 179ms
+2026-11-28 18:01:02.261 INFO  [payment-service] Payment intent b380517c created
+2026-11-28 18:01:02.564 INFO  [api-gateway] GET /api/v1/products 200 109ms
+2026-11-28 18:01:02.894 INFO  [api-gateway] GET /api/v1/products 200 90ms
+2026-11-28 18:01:03.194 INFO  [inventory-service] Stock check sku-35 ok
+2026-11-28 18:01:03.392 DEBUG [auth-service] Token refreshed for session 0723fcc9
+2026-11-28 18:01:03.620 INFO  [api-gateway] GET /api/v1/products 200 45ms
+2026-11-28 18:01:04.009 INFO  [search-service] Query served in 78ms (hits=975)
+2026-11-28 18:01:04.488 INFO  [api-gateway] GET /api/v1/products 200 71ms
+2026-11-28 18:01:04.718 INFO  [checkout-service] Order 54934328 validated
+2026-11-28 18:01:04.890 INFO  [api-gateway] GET /api/v1/cart 200 161ms
+2026-11-28 18:01:05.139 INFO  [payment-service] Payment intent 44a62096 created
+2026-11-28 18:01:05.615 INFO  [api-gateway] GET /api/v1/cart 200 173ms
+2026-11-28 18:01:06.009 INFO  [search-service] Query served in 123ms (hits=440)
+2026-11-28 18:01:06.235 INFO  [checkout-service] Order 7221ea95 validated
+2026-11-28 18:01:06.517 INFO  [inventory-service] Stock check sku-176 ok
+2026-11-28 18:01:06.909 INFO  [api-gateway] GET /api/v1/products 200 53ms
+2026-11-28 18:01:07.326 DEBUG [auth-service] Token refreshed for session 1a831bb1
+2026-11-28 18:01:07.706 INFO  [payment-service] Payment intent 352279ab created
+2026-11-28 18:01:07.888 DEBUG [auth-service] Token refreshed for session 7b63fa55
+2026-11-28 18:01:08.235 INFO  [inventory-service] Stock check sku-207 ok
+2026-11-28 18:01:08.542 INFO  [search-service] Query served in 63ms (hits=576)
+2026-11-28 18:01:08.972 INFO  [checkout-service] Order 5ddcc373 validated
+2026-11-28 18:01:09.265 INFO  [search-service] Query served in 27ms (hits=507)
+2026-11-28 18:01:09.636 INFO  [checkout-service] Order 24904142 validated
+2026-11-28 18:01:09.924 INFO  [inventory-service] Stock check sku-97 ok
+2026-11-28 18:01:10.176 INFO  [inventory-service] Stock check sku-735 ok
+2026-11-28 18:01:10.486 INFO  [api-gateway] GET /api/v1/cart 200 94ms
+2026-11-28 18:01:10.892 INFO  [search-service] Query served in 148ms (hits=94)
+2026-11-28 18:01:11.159 INFO  [inventory-service] Stock check sku-525 ok
+2026-11-28 18:01:11.634 DEBUG [auth-service] Token refreshed for session 2f4b178b
+2026-11-28 18:01:11.999 INFO  [api-gateway] GET /api/v1/products 200 93ms
+2026-11-28 18:01:12.477 INFO  [checkout-service] Order 6201972e validated
+2026-11-28 18:01:12.886 DEBUG [auth-service] Token refreshed for session 7322cd23
+2026-11-28 18:01:13.348 INFO  [payment-service] Payment intent ab90a411 created
+2026-11-28 18:01:13.788 INFO  [api-gateway] GET /api/v1/cart 200 118ms
+2026-11-28 18:01:14.257 INFO  [api-gateway] GET /api/v1/products 200 145ms
+2026-11-28 18:01:14.569 INFO  [api-gateway] GET /api/v1/products 200 18ms
+2026-11-28 18:01:14.917 DEBUG [auth-service] Token refreshed for session dce8d258
+2026-11-28 18:01:15.294 INFO  [checkout-service] Order 464c1fbf validated
+2026-11-28 18:01:15.580 INFO  [api-gateway] GET /api/v1/products 200 21ms
+2026-11-28 18:01:15.899 INFO  [checkout-service] Order 9c693efb validated
+2026-11-28 18:01:16.171 INFO  [inventory-service] Stock check sku-918 ok
+2026-11-28 18:01:16.398 INFO  [api-gateway] GET /api/v1/cart 200 99ms
+2026-11-28 18:01:16.842 INFO  [inventory-service] Stock check sku-4 ok
+2026-11-28 18:01:17.207 INFO  [inventory-service] Stock check sku-669 ok
+2026-11-28 18:01:17.643 INFO  [api-gateway] GET /api/v1/cart 200 169ms
+2026-11-28 18:01:17.974 INFO  [api-gateway] GET /api/v1/products 200 153ms
+2026-11-28 18:01:18.331 INFO  [api-gateway] GET /api/v1/cart 200 37ms
+2026-11-28 18:01:18.653 INFO  [search-service] Query served in 80ms (hits=638)
+2026-11-28 18:01:18.858 INFO  [api-gateway] GET /api/v1/cart 200 31ms
+2026-11-28 18:01:19.118 INFO  [api-gateway] GET /api/v1/cart 200 179ms
+2026-11-28 18:01:19.573 INFO  [payment-service] Payment intent e0eaee0e created
+2026-11-28 18:01:19.947 INFO  [inventory-service] Stock check sku-495 ok
+2026-11-28 18:01:20.383 DEBUG [auth-service] Token refreshed for session 4d65111d
+2026-11-28 18:01:20.692 INFO  [api-gateway] GET /api/v1/products 200 166ms
+2026-11-28 18:01:21.027 INFO  [api-gateway] GET /api/v1/cart 200 119ms
+2026-11-28 18:01:21.252 INFO  [checkout-service] Order 8e157487 validated
+2026-11-28 18:01:21.706 INFO  [api-gateway] GET /api/v1/cart 200 123ms
+2026-11-28 18:01:22.176 INFO  [api-gateway] GET /api/v1/products 200 177ms
+2026-11-28 18:01:22.511 INFO  [payment-service] Payment intent 0fb764db created
+2026-11-28 18:01:22.925 INFO  [api-gateway] GET /api/v1/cart 200 144ms
+2026-11-28 18:01:23.254 INFO  [api-gateway] GET /api/v1/cart 200 131ms
+2026-11-28 18:01:23.537 INFO  [payment-service] Payment intent d739612c created
+2026-11-28 18:01:23.947 INFO  [search-service] Query served in 37ms (hits=199)
+2026-11-28 18:01:24.193 INFO  [api-gateway] GET /api/v1/products 200 35ms
+2026-11-28 18:01:24.547 DEBUG [auth-service] Token refreshed for session 93317d3c
+2026-11-28 18:01:24.938 INFO  [payment-service] Payment intent d0fd7d42 created
+2026-11-28 18:01:25.197 INFO  [payment-service] Payment intent f4f778b9 created
+2026-11-28 18:01:25.683 INFO  [search-service] Query served in 38ms (hits=106)
+2026-11-28 18:01:25.882 INFO  [api-gateway] GET /api/v1/cart 200 64ms
+2026-11-28 18:01:26.136 INFO  [inventory-service] Stock check sku-413 ok
+2026-11-28 18:01:26.580 INFO  [inventory-service] Stock check sku-121 ok
+2026-11-28 18:01:27.051 INFO  [checkout-service] Order af088537 validated
+2026-11-28 18:01:27.470 INFO  [inventory-service] Stock check sku-761 ok
+2026-11-28 18:01:27.672 INFO  [inventory-service] Stock check sku-120 ok
+2026-11-28 18:01:28.083 INFO  [checkout-service] Order eb1bc35c validated
+2026-11-28 18:01:28.444 INFO  [api-gateway] GET /api/v1/cart 200 86ms
+2026-11-28 18:01:28.938 INFO  [payment-service] Payment intent 935fceef created
+2026-11-28 18:01:29.255 INFO  [inventory-service] Stock check sku-869 ok
+2026-11-28 18:01:29.453 DEBUG [auth-service] Token refreshed for session 0ce6ab62
+2026-11-28 18:01:29.834 INFO  [api-gateway] GET /api/v1/cart 200 81ms
+2026-11-28 18:01:30.037 INFO  [api-gateway] GET /api/v1/cart 200 81ms
+2026-11-28 18:01:30.486 INFO  [inventory-service] Stock check sku-185 ok
+2026-11-28 18:01:30.929 INFO  [search-service] Query served in 110ms (hits=957)
+2026-11-28 18:01:31.220 INFO  [api-gateway] GET /api/v1/products 200 127ms
+2026-11-28 18:01:31.428 INFO  [api-gateway] GET /api/v1/products 200 48ms
+2026-11-28 18:01:31.602 INFO  [api-gateway] GET /api/v1/products 200 76ms
+2026-11-28 18:01:31.964 INFO  [search-service] Query served in 144ms (hits=55)
+2026-11-28 18:01:32.241 INFO  [api-gateway] GET /api/v1/cart 200 125ms
+2026-11-28 18:01:32.672 INFO  [api-gateway] GET /api/v1/products 200 83ms
+2026-11-28 18:01:33.078 DEBUG [auth-service] Token refreshed for session 0d911c4a
+2026-11-28 18:01:33.445 INFO  [search-service] Query served in 140ms (hits=881)
+2026-11-28 18:01:33.914 INFO  [payment-service] Payment intent 9e423147 created
+2026-11-28 18:01:34.380 INFO  [api-gateway] GET /api/v1/products 200 67ms
+2026-11-28 18:01:34.757 INFO  [search-service] Query served in 122ms (hits=920)
+2026-11-28 18:01:35.116 INFO  [api-gateway] GET /api/v1/products 200 54ms
+2026-11-28 18:01:35.357 INFO  [checkout-service] Order 6c110513 validated
+2026-11-28 18:01:35.562 INFO  [checkout-service] Order 64c1b2b2 validated
+2026-11-28 18:01:35.825 INFO  [checkout-service] Order 78473d18 validated
+2026-11-28 18:01:36.137 INFO  [api-gateway] GET /api/v1/products 200 174ms
+2026-11-28 18:01:36.389 INFO  [search-service] Query served in 129ms (hits=76)
+2026-11-28 18:01:36.750 INFO  [api-gateway] GET /api/v1/products 200 116ms
+2026-11-28 18:01:37.016 INFO  [payment-service] Payment intent bf52998e created
+2026-11-28 18:01:37.434 INFO  [checkout-service] Order 75470dbc validated
+2026-11-28 18:01:37.839 INFO  [api-gateway] GET /api/v1/cart 200 31ms
+2026-11-28 18:01:38.321 INFO  [api-gateway] GET /api/v1/products 200 15ms
+2026-11-28 18:01:38.706 INFO  [api-gateway] GET /api/v1/products 200 80ms
+2026-11-28 18:01:39.206 INFO  [checkout-service] Order c6729367 validated
+2026-11-28 18:01:39.449 INFO  [checkout-service] Order e57339cb validated
+2026-11-28 18:01:39.900 INFO  [api-gateway] GET /api/v1/products 200 84ms
+2026-11-28 18:01:40.395 INFO  [inventory-service] Stock check sku-378 ok
+2026-11-28 18:01:40.805 DEBUG [auth-service] Token refreshed for session 71804024
+2026-11-28 18:01:41.094 DEBUG [auth-service] Token refreshed for session 43580156
+2026-11-28 18:01:41.539 INFO  [api-gateway] GET /api/v1/products 200 110ms
+2026-11-28 18:01:41.951 INFO  [payment-service] Payment intent 021587d9 created
+2026-11-28 18:01:42.225 INFO  [inventory-service] Stock check sku-734 ok
+2026-11-28 18:01:42.703 INFO  [api-gateway] GET /api/v1/cart 200 90ms
+2026-11-28 18:01:43.125 INFO  [api-gateway] GET /api/v1/cart 200 21ms
+2026-11-28 18:01:43.468 INFO  [search-service] Query served in 17ms (hits=305)
+2026-11-28 18:01:43.859 INFO  [inventory-service] Stock check sku-127 ok
+2026-11-28 18:01:44.214 DEBUG [auth-service] Token refreshed for session 4691628a
+2026-11-28 18:01:44.678 DEBUG [auth-service] Token refreshed for session fcef4961
+2026-11-28 18:01:44.998 INFO  [search-service] Query served in 54ms (hits=955)
+2026-11-28 18:01:45.203 INFO  [payment-service] Payment intent 0e21fd0c created
+2026-11-28 18:01:45.477 DEBUG [auth-service] Token refreshed for session 6384c1fb
+2026-11-28 18:01:45.905 INFO  [checkout-service] Order 5f835bcf validated
+2026-11-28 18:01:46.280 INFO  [api-gateway] GET /api/v1/cart 200 128ms
+2026-11-28 18:01:46.699 INFO  [api-gateway] GET /api/v1/products 200 156ms
+2026-11-28 18:01:47.155 INFO  [inventory-service] Stock check sku-760 ok
+2026-11-28 18:01:47.366 INFO  [api-gateway] GET /api/v1/products 200 99ms
+2026-11-28 18:01:47.723 INFO  [checkout-service] Order d0ac8d48 validated
+2026-11-28 18:01:48.136 INFO  [search-service] Query served in 48ms (hits=128)
+2026-11-28 18:01:48.436 INFO  [checkout-service] Order a02f6f31 validated
+2026-11-28 18:01:48.800 INFO  [api-gateway] GET /api/v1/cart 200 172ms
+2026-11-28 18:01:49.100 DEBUG [auth-service] Token refreshed for session ea4859f4
+2026-11-28 18:01:49.356 DEBUG [auth-service] Token refreshed for session 90ccecd1
+2026-11-28 18:01:49.703 DEBUG [auth-service] Token refreshed for session 02783adb
+2026-11-28 18:01:49.891 INFO  [payment-service] Payment intent 7e8f7e6d created
+2026-11-28 18:01:50.389 INFO  [api-gateway] GET /api/v1/products 200 18ms
+2026-11-28 18:01:50.615 INFO  [inventory-service] Stock check sku-454 ok
+2026-11-28 18:01:51.094 DEBUG [auth-service] Token refreshed for session 89526bff
+2026-11-28 18:01:51.316 INFO  [payment-service] Payment intent b81dca84 created
+2026-11-28 18:01:51.784 INFO  [api-gateway] GET /api/v1/products 200 22ms
+2026-11-28 18:01:52.185 INFO  [checkout-service] Order 86465d8d validated
+2026-11-28 18:01:52.628 INFO  [payment-service] Payment intent f4d899c6 created
+2026-11-28 18:01:52.933 INFO  [api-gateway] GET /api/v1/products 200 115ms
+2026-11-28 18:01:53.231 INFO  [inventory-service] Stock check sku-2 ok
+2026-11-28 18:01:53.562 DEBUG [auth-service] Token refreshed for session e6e749c3
+2026-11-28 18:01:53.966 INFO  [inventory-service] Stock check sku-222 ok
+2026-11-28 18:01:54.266 INFO  [checkout-service] Order 348b0dcd validated
+2026-11-28 18:01:54.477 INFO  [api-gateway] GET /api/v1/cart 200 102ms
+2026-11-28 18:01:54.970 INFO  [inventory-service] Stock check sku-531 ok
+2026-11-28 18:01:55.469 INFO  [inventory-service] Stock check sku-143 ok
+2026-11-28 18:01:55.886 INFO  [api-gateway] GET /api/v1/cart 200 140ms
+2026-11-28 18:01:56.345 INFO  [checkout-service] Order 252285a8 validated
+2026-11-28 18:01:56.648 DEBUG [auth-service] Token refreshed for session 80ac87d1
+2026-11-28 18:01:56.924 DEBUG [auth-service] Token refreshed for session a991d981
+2026-11-28 18:01:57.304 DEBUG [auth-service] Token refreshed for session d5ff80e3
+2026-11-28 18:01:57.620 DEBUG [auth-service] Token refreshed for session 32323553
+2026-11-28 18:01:58.003 INFO  [checkout-service] Order 43bcaa3d validated
+2026-11-28 18:01:58.491 INFO  [payment-service] Payment intent 1615ba89 created
+2026-11-28 18:01:58.716 INFO  [payment-service] Payment intent 561f092b created
+2026-11-28 18:01:58.934 INFO  [search-service] Query served in 173ms (hits=865)
+2026-11-28 18:01:59.398 INFO  [api-gateway] GET /api/v1/cart 200 24ms
+2026-11-28 18:01:59.842 INFO  [inventory-service] Stock check sku-343 ok
+2026-11-28 18:02:00.141 INFO  [api-gateway] GET /api/v1/products 200 116ms
+2026-11-28 18:02:00.356 INFO  [checkout-service] Order 4aec7fae validated
+2026-11-28 18:02:00.694 INFO  [inventory-service] Stock check sku-68 ok
+2026-11-28 18:02:01.014 INFO  [api-gateway] GET /api/v1/products 200 58ms
+2026-11-28 18:02:01.228 INFO  [search-service] Query served in 141ms (hits=107)
+2026-11-28 18:02:01.630 INFO  [inventory-service] Stock check sku-432 ok
+2026-11-28 18:02:01.809 DEBUG [auth-service] Token refreshed for session 4a3c11f2
+2026-11-28 18:02:02.030 INFO  [payment-service] Payment intent 52c37ad5 created
+2026-11-28 18:02:02.381 INFO  [api-gateway] GET /api/v1/products 200 131ms
+2026-11-28 18:02:02.634 INFO  [search-service] Query served in 74ms (hits=630)
+2026-11-28 18:02:03.075 INFO  [api-gateway] GET /api/v1/products 200 33ms
+2026-11-28 18:02:03.518 INFO  [inventory-service] Stock check sku-279 ok
+2026-11-28 18:02:03.840 DEBUG [auth-service] Token refreshed for session f912cd0d
+2026-11-28 18:02:04.225 INFO  [api-gateway] GET /api/v1/products 200 65ms
+2026-11-28 18:02:04.459 INFO  [inventory-service] Stock check sku-186 ok
+2026-11-28 18:02:04.723 INFO  [checkout-service] Order 1238c562 validated
+2026-11-28 18:02:05.045 INFO  [api-gateway] GET /api/v1/products 200 176ms
+2026-11-28 18:02:05.437 DEBUG [auth-service] Token refreshed for session a2b2986b
+2026-11-28 18:02:05.733 INFO  [checkout-service] Order be81558f validated
+2026-11-28 18:02:06.030 INFO  [inventory-service] Stock check sku-777 ok
+2026-11-28 18:02:06.505 INFO  [api-gateway] GET /api/v1/products 200 46ms
+2026-11-28 18:02:06.905 INFO  [payment-service] Payment intent 71f9701f created
+2026-11-28 18:02:07.139 INFO  [api-gateway] GET /api/v1/cart 200 54ms
+2026-11-28 18:02:07.533 INFO  [checkout-service] Order 76c66e24 validated
+2026-11-28 18:02:07.782 INFO  [search-service] Query served in 135ms (hits=306)
+2026-11-28 18:02:08.245 INFO  [checkout-service] Order 5b3475bf validated
+2026-11-28 18:02:08.437 DEBUG [auth-service] Token refreshed for session 1f4e52d6
+2026-11-28 18:02:08.615 INFO  [checkout-service] Order 977aa71f validated
+2026-11-28 18:02:09.108 INFO  [search-service] Query served in 137ms (hits=895)
+2026-11-28 18:02:09.540 DEBUG [auth-service] Token refreshed for session 9afa64c0
+2026-11-28 18:02:09.735 INFO  [checkout-service] Order 861fbb6c validated
+2026-11-28 18:02:10.051 INFO  [inventory-service] Stock check sku-792 ok
+2026-11-28 18:02:10.282 INFO  [checkout-service] Order 31d657b0 validated
+2026-11-28 18:02:10.464 INFO  [api-gateway] GET /api/v1/products 200 136ms
+2026-11-28 18:02:10.789 INFO  [search-service] Query served in 118ms (hits=289)
+2026-11-28 18:02:11.170 INFO  [search-service] Query served in 163ms (hits=473)
+2026-11-28 18:02:11.510 INFO  [payment-service] Payment intent 8151b426 created
+2026-11-28 18:02:11.990 INFO  [search-service] Query served in 15ms (hits=591)
+2026-11-28 18:02:12.409 INFO  [payment-service] Payment intent 89fd9e54 created
+2026-11-28 18:02:12.822 INFO  [search-service] Query served in 131ms (hits=383)
+2026-11-28 18:02:13.010 INFO  [api-gateway] GET /api/v1/cart 200 149ms
+2026-11-28 18:02:13.237 INFO  [payment-service] Payment intent 2b42a075 created
+2026-11-28 18:02:13.490 INFO  [search-service] Query served in 141ms (hits=682)
+2026-11-28 18:02:13.860 INFO  [payment-service] Payment intent 6289083f created
+2026-11-28 18:02:14.356 INFO  [search-service] Query served in 70ms (hits=281)
+2026-11-28 18:02:14.527 INFO  [api-gateway] GET /api/v1/cart 200 180ms
+2026-11-28 18:02:14.727 INFO  [payment-service] Payment intent 5f879cec created
+2026-11-28 18:02:15.191 INFO  [checkout-service] Order bc3d76a9 validated
+2026-11-28 18:02:15.547 DEBUG [auth-service] Token refreshed for session 8d0f1ef1
+2026-11-28 18:02:15.940 INFO  [search-service] Query served in 27ms (hits=267)
+2026-11-28 18:02:16.377 INFO  [search-service] Query served in 12ms (hits=436)
+2026-11-28 18:02:16.572 INFO  [inventory-service] Stock check sku-785 ok
+2026-11-28 18:02:16.835 INFO  [api-gateway] GET /api/v1/products 200 56ms
+2026-11-28 18:02:17.225 INFO  [search-service] Query served in 132ms (hits=297)
+2026-11-28 18:02:17.658 INFO  [api-gateway] GET /api/v1/products 200 18ms
+2026-11-28 18:02:18.137 DEBUG [auth-service] Token refreshed for session d5b65b9e
+2026-11-28 18:02:18.617 DEBUG [auth-service] Token refreshed for session 34521c81
+2026-11-28 18:02:19.116 INFO  [inventory-service] Stock check sku-992 ok
+2026-11-28 18:02:19.315 INFO  [payment-service] Payment intent 3372df49 created
+2026-11-28 18:02:19.754 INFO  [checkout-service] Order 2c130713 validated
+2026-11-28 18:02:20.122 INFO  [api-gateway] GET /api/v1/products 200 20ms
+2026-11-28 18:02:20.441 INFO  [api-gateway] GET /api/v1/cart 200 111ms
+2026-11-28 18:02:20.665 INFO  [inventory-service] Stock check sku-136 ok
+2026-11-28 18:02:21.037 INFO  [inventory-service] Stock check sku-984 ok
+2026-11-28 18:02:21.216 INFO  [checkout-service] Order 865a7f36 validated
+2026-11-28 18:02:21.485 INFO  [payment-service] Payment intent c342d7cd created
+2026-11-28 18:02:21.770 INFO  [inventory-service] Stock check sku-676 ok
+2026-11-28 18:02:22.223 INFO  [search-service] Query served in 125ms (hits=196)
+2026-11-28 18:02:22.492 INFO  [checkout-service] Order 4017052b validated
+2026-11-28 18:02:22.681 INFO  [api-gateway] GET /api/v1/cart 200 148ms
+2026-11-28 18:02:22.929 INFO  [checkout-service] Order 183ebcb6 validated
+2026-11-28 18:02:23.405 INFO  [inventory-service] Stock check sku-148 ok
+2026-11-28 18:02:23.892 INFO  [checkout-service] Order 01c358e0 validated
+2026-11-28 18:02:24.134 INFO  [payment-service] Payment intent f2b9642a created
+2026-11-28 18:02:24.303 INFO  [payment-service] Payment intent 7773799e created
+2026-11-28 18:02:24.635 INFO  [payment-service] Payment intent 7cdeef8c created
+2026-11-28 18:02:24.989 INFO  [api-gateway] GET /api/v1/products 200 26ms
+2026-11-28 18:02:25.344 INFO  [search-service] Query served in 134ms (hits=823)
+2026-11-28 18:02:25.802 INFO  [inventory-service] Stock check sku-993 ok
+2026-11-28 18:02:26.242 INFO  [inventory-service] Stock check sku-437 ok
+2026-11-28 18:02:26.694 INFO  [inventory-service] Stock check sku-492 ok
+2026-11-28 18:02:27.010 INFO  [api-gateway] GET /api/v1/products 200 143ms
+2026-11-28 18:02:27.450 INFO  [inventory-service] Stock check sku-682 ok
+2026-11-28 18:02:27.920 INFO  [checkout-service] Order 14bea560 validated
+2026-11-28 18:02:28.252 INFO  [inventory-service] Stock check sku-359 ok
+2026-11-28 18:02:28.439 INFO  [checkout-service] Order ad7fc16a validated
+2026-11-28 18:02:28.668 DEBUG [auth-service] Token refreshed for session c3ba7b1c
+2026-11-28 18:02:29.159 INFO  [api-gateway] GET /api/v1/products 200 22ms
+2026-11-28 18:02:29.565 INFO  [api-gateway] GET /api/v1/cart 200 125ms
+2026-11-28 18:02:29.948 INFO  [checkout-service] Order 731382db validated
+2026-11-28 18:02:30.150 INFO  [payment-service] Payment intent 3e594a4a created
+2026-11-28 18:02:30.464 INFO  [search-service] Query served in 35ms (hits=310)
+2026-11-28 18:02:30.667 INFO  [inventory-service] Stock check sku-99 ok
+2026-11-28 18:02:30.914 INFO  [checkout-service] Order f1ee98e0 validated
+2026-11-28 18:02:31.125 INFO  [checkout-service] Order 5b2f70e3 validated
+2026-11-28 18:02:31.344 INFO  [inventory-service] Stock check sku-851 ok
+2026-11-28 18:02:31.764 INFO  [checkout-service] Order afa242e4 validated
+2026-11-28 18:02:32.161 INFO  [payment-service] Payment intent 984d2d10 created
+2026-11-28 18:02:32.473 INFO  [checkout-service] Order 75bdb78f validated
+2026-11-28 18:02:32.896 DEBUG [auth-service] Token refreshed for session 83690e08
+2026-11-28 18:02:33.109 INFO  [search-service] Query served in 142ms (hits=904)
+2026-11-28 18:02:33.506 INFO  [inventory-service] Stock check sku-630 ok
+2026-11-28 18:02:33.879 INFO  [inventory-service] Stock check sku-65 ok
+2026-11-28 18:02:34.269 INFO  [checkout-service] Order 4e56d381 validated
+2026-11-28 18:02:34.621 INFO  [inventory-service] Stock check sku-605 ok
+2026-11-28 18:02:34.842 INFO  [api-gateway] GET /api/v1/cart 200 14ms
+2026-11-28 18:02:35.164 INFO  [api-gateway] GET /api/v1/products 200 157ms
+2026-11-28 18:02:35.354 INFO  [api-gateway] GET /api/v1/products 200 32ms
+2026-11-28 18:02:35.669 INFO  [checkout-service] Order a811b92f validated
+2026-11-28 18:02:35.852 INFO  [inventory-service] Stock check sku-166 ok
+2026-11-28 18:02:36.188 DEBUG [auth-service] Token refreshed for session 905f768c
+2026-11-28 18:02:36.556 INFO  [search-service] Query served in 131ms (hits=474)
+2026-11-28 18:02:36.741 INFO  [api-gateway] GET /api/v1/cart 200 105ms
+2026-11-28 18:02:37.226 INFO  [api-gateway] GET /api/v1/products 200 40ms
+2026-11-28 18:02:37.531 INFO  [checkout-service] Order f15c9a08 validated
+2026-11-28 18:02:37.756 INFO  [inventory-service] Stock check sku-461 ok
+2026-11-28 18:02:38.057 INFO  [api-gateway] GET /api/v1/cart 200 49ms
+2026-11-28 18:02:38.500 INFO  [inventory-service] Stock check sku-186 ok
+2026-11-28 18:02:38.754 INFO  [inventory-service] Stock check sku-700 ok
+2026-11-28 18:02:39.125 INFO  [checkout-service] Order 31df3437 validated
+2026-11-28 18:02:39.370 INFO  [inventory-service] Stock check sku-466 ok
+2026-11-28 18:02:39.596 INFO  [checkout-service] Order 09160989 validated
+2026-11-28 18:02:39.861 INFO  [payment-service] Payment intent 3e628fa4 created
+2026-11-28 18:02:40.282 DEBUG [auth-service] Token refreshed for session 06bb7dd4
+2026-11-28 18:02:40.506 INFO  [search-service] Query served in 153ms (hits=102)
+2026-11-28 18:02:40.845 INFO  [checkout-service] Order 58fe91b4 validated
+2026-11-28 18:02:41.017 INFO  [api-gateway] GET /api/v1/products 200 62ms
+2026-11-28 18:02:41.322 INFO  [inventory-service] Stock check sku-47 ok
+2026-11-28 18:02:41.602 INFO  [checkout-service] Order 38954725 validated
+2026-11-28 18:02:42.001 INFO  [api-gateway] GET /api/v1/products 200 20ms
+2026-11-28 18:02:42.265 INFO  [api-gateway] GET /api/v1/products 200 91ms
+2026-11-28 18:02:42.464 INFO  [payment-service] Payment intent c5af74ce created
+2026-11-28 18:02:42.929 INFO  [search-service] Query served in 101ms (hits=346)
+2026-11-28 18:02:43.225 INFO  [inventory-service] Stock check sku-277 ok
+2026-11-28 18:02:43.547 INFO  [api-gateway] GET /api/v1/products 200 112ms
+2026-11-28 18:02:43.964 INFO  [search-service] Query served in 14ms (hits=313)
+2026-11-28 18:02:44.370 INFO  [search-service] Query served in 71ms (hits=57)
+2026-11-28 18:02:44.821 INFO  [api-gateway] GET /api/v1/cart 200 110ms
+2026-11-28 18:02:45.036 INFO  [checkout-service] Order 09556850 validated
+2026-11-28 18:02:45.335 INFO  [api-gateway] GET /api/v1/products 200 129ms
+2026-11-28 18:02:45.542 INFO  [api-gateway] GET /api/v1/cart 200 93ms
+2026-11-28 18:02:46.022 INFO  [inventory-service] Stock check sku-714 ok
+2026-11-28 18:02:46.188 DEBUG [auth-service] Token refreshed for session 8594c60f
+2026-11-28 18:02:46.534 INFO  [checkout-service] Order a2637708 validated
+2026-11-28 18:02:46.998 INFO  [checkout-service] Order 264867a5 validated
+2026-11-28 18:02:47.168 DEBUG [auth-service] Token refreshed for session 32dcdfb8
+2026-11-28 18:02:47.336 DEBUG [auth-service] Token refreshed for session 16d15896
+2026-11-28 18:02:47.623 INFO  [api-gateway] GET /api/v1/cart 200 110ms
+2026-11-28 18:02:48.088 INFO  [api-gateway] GET /api/v1/cart 200 84ms
+2026-11-28 18:02:48.324 INFO  [api-gateway] GET /api/v1/cart 200 55ms
+2026-11-28 18:02:48.793 DEBUG [auth-service] Token refreshed for session 7cb7fb92
+2026-11-28 18:02:49.183 INFO  [payment-service] Payment intent b0d97505 created
+2026-11-28 18:02:49.389 DEBUG [auth-service] Token refreshed for session 96fe17cb
+2026-11-28 18:02:49.834 INFO  [payment-service] Payment intent ad1ffc03 created
+2026-11-28 18:02:50.327 INFO  [checkout-service] Order 79a358d7 validated
+2026-11-28 18:02:50.760 INFO  [search-service] Query served in 15ms (hits=15)
+2026-11-28 18:02:51.212 INFO  [api-gateway] GET /api/v1/cart 200 166ms
+2026-11-28 18:02:51.537 INFO  [inventory-service] Stock check sku-482 ok
+2026-11-28 18:02:52.010 DEBUG [auth-service] Token refreshed for session 5652c698
+2026-11-28 18:02:52.275 INFO  [inventory-service] Stock check sku-647 ok
+2026-11-28 18:02:52.540 INFO  [payment-service] Payment intent 9c53a7f9 created
+2026-11-28 18:02:52.716 INFO  [inventory-service] Stock check sku-560 ok
+2026-11-28 18:02:52.897 INFO  [api-gateway] GET /api/v1/cart 200 81ms
+2026-11-28 18:02:53.204 INFO  [inventory-service] Stock check sku-656 ok
+2026-11-28 18:02:53.550 INFO  [checkout-service] Order 9ffa271d validated
+2026-11-28 18:02:53.726 DEBUG [auth-service] Token refreshed for session f1827d6c
+2026-11-28 18:02:54.085 INFO  [inventory-service] Stock check sku-492 ok
+2026-11-28 18:02:54.453 INFO  [inventory-service] Stock check sku-684 ok
+2026-11-28 18:02:54.863 DEBUG [auth-service] Token refreshed for session c541f125
+2026-11-28 18:02:55.232 DEBUG [auth-service] Token refreshed for session 0b58e458
+2026-11-28 18:02:55.656 INFO  [search-service] Query served in 78ms (hits=516)
+2026-11-28 18:02:55.911 INFO  [checkout-service] Order 9dce6063 validated
+2026-11-28 18:02:56.391 INFO  [payment-service] Payment intent eceb4f8d created
+2026-11-28 18:02:56.675 DEBUG [auth-service] Token refreshed for session c911db35
+2026-11-28 18:02:56.872 INFO  [checkout-service] Order 6ac046c9 validated
+2026-11-28 18:02:57.283 DEBUG [auth-service] Token refreshed for session c3e81163
+2026-11-28 18:02:57.688 INFO  [inventory-service] Stock check sku-647 ok
+2026-11-28 18:02:58.144 INFO  [api-gateway] GET /api/v1/cart 200 72ms
+2026-11-28 18:02:58.422 INFO  [api-gateway] GET /api/v1/cart 200 33ms
+2026-11-28 18:02:58.816 INFO  [payment-service] Payment intent 8a2af9c1 created
+2026-11-28 18:02:58.987 INFO  [search-service] Query served in 49ms (hits=499)
+2026-11-28 18:02:59.468 INFO  [payment-service] Payment intent f55d10db created
+2026-11-28 18:02:59.657 INFO  [search-service] Query served in 28ms (hits=437)
+2026-11-28 18:03:00.048 INFO  [api-gateway] GET /api/v1/cart 200 42ms
+2026-11-28 18:03:00.384 INFO  [search-service] Query served in 123ms (hits=684)
+2026-11-28 18:03:00.816 INFO  [payment-service] Payment intent b6d5efb0 created
+2026-11-28 18:03:01.065 INFO  [inventory-service] Stock check sku-869 ok
+2026-11-28 18:03:01.518 INFO  [checkout-service] Order c515632b validated
+2026-11-28 18:03:01.984 INFO  [checkout-service] Order 7fe7719f validated
+2026-11-28 18:03:02.254 INFO  [api-gateway] GET /api/v1/cart 200 152ms
+2026-11-28 18:03:02.562 INFO  [checkout-service] Order cfd8b873 validated
+2026-11-28 18:03:02.851 INFO  [inventory-service] Stock check sku-509 ok
+2026-11-28 18:03:03.261 INFO  [api-gateway] GET /api/v1/cart 200 96ms
+2026-11-28 18:03:03.537 INFO  [checkout-service] Order 00079c02 validated
+2026-11-28 18:03:03.764 INFO  [search-service] Query served in 50ms (hits=323)
+2026-11-28 18:03:04.076 INFO  [search-service] Query served in 72ms (hits=937)
+2026-11-28 18:03:04.423 INFO  [search-service] Query served in 75ms (hits=301)
+2026-11-28 18:03:04.642 INFO  [payment-service] Payment intent 7a8c6701 created
+2026-11-28 18:03:04.868 DEBUG [auth-service] Token refreshed for session a149bbf1
+2026-11-28 18:03:05.056 INFO  [api-gateway] GET /api/v1/cart 200 38ms
+2026-11-28 18:03:05.375 INFO  [search-service] Query served in 49ms (hits=953)
+2026-11-28 18:03:05.654 INFO  [checkout-service] Order f241a655 validated
+2026-11-28 18:03:05.842 INFO  [inventory-service] Stock check sku-393 ok
+2026-11-28 18:03:06.009 INFO  [api-gateway] GET /api/v1/products 200 78ms
+2026-11-28 18:03:06.375 INFO  [payment-service] Payment intent cfa1dc62 created
+2026-11-28 18:03:06.544 INFO  [checkout-service] Order 8f7472ee validated
+2026-11-28 18:03:06.781 INFO  [payment-service] Payment intent 2642839d created
+2026-11-28 18:03:07.230 INFO  [search-service] Query served in 89ms (hits=85)
+2026-11-28 18:03:07.619 INFO  [inventory-service] Stock check sku-465 ok
+2026-11-28 18:03:08.030 INFO  [checkout-service] Order 194ae47f validated
+2026-11-28 18:03:08.462 INFO  [search-service] Query served in 31ms (hits=433)
+2026-11-28 18:03:08.684 INFO  [api-gateway] GET /api/v1/products 200 161ms
+2026-11-28 18:03:09.109 DEBUG [auth-service] Token refreshed for session 860cb0f1
+2026-11-28 18:03:09.517 DEBUG [auth-service] Token refreshed for session 5de1559a
+2026-11-28 18:03:09.758 INFO  [payment-service] Payment intent 062005e5 created
+2026-11-28 18:03:10.240 INFO  [inventory-service] Stock check sku-984 ok
+2026-11-28 18:03:10.645 INFO  [checkout-service] Order 3bca8b86 validated
+2026-11-28 18:03:10.971 INFO  [inventory-service] Stock check sku-233 ok
+2026-11-28 18:03:11.386 INFO  [inventory-service] Stock check sku-273 ok
+2026-11-28 18:03:11.595 DEBUG [auth-service] Token refreshed for session 8c4de918
+2026-11-28 18:03:11.982 INFO  [api-gateway] GET /api/v1/products 200 131ms
+2026-11-28 18:03:12.236 INFO  [api-gateway] GET /api/v1/products 200 71ms
+2026-11-28 18:03:12.705 INFO  [api-gateway] GET /api/v1/cart 200 65ms
+2026-11-28 18:03:12.903 INFO  [search-service] Query served in 145ms (hits=186)
+2026-11-28 18:03:13.183 INFO  [inventory-service] Stock check sku-588 ok
+2026-11-28 18:03:13.417 INFO  [inventory-service] Stock check sku-372 ok
+2026-11-28 18:03:13.830 INFO  [api-gateway] GET /api/v1/products 200 131ms
+2026-11-28 18:03:14.232 INFO  [checkout-service] Order d64e421a validated
+2026-11-28 18:03:14.522 INFO  [api-gateway] GET /api/v1/products 200 143ms
+2026-11-28 18:03:14.878 INFO  [checkout-service] Order 09fe3378 validated
+2026-11-28 18:03:15.221 INFO  [checkout-service] Order c91acc9d validated
+2026-11-28 18:03:15.502 INFO  [inventory-service] Stock check sku-382 ok
+2026-11-28 18:03:15.977 INFO  [checkout-service] Order 697c884e validated
+2026-11-28 18:03:16.255 DEBUG [auth-service] Token refreshed for session c07a9f7a
+2026-11-28 18:03:16.436 INFO  [checkout-service] Order 185b904d validated
+2026-11-28 18:03:16.702 INFO  [payment-service] Payment intent c0bf63da created
+2026-11-28 18:03:17.182 INFO  [inventory-service] Stock check sku-200 ok
+2026-11-28 18:03:17.537 INFO  [api-gateway] GET /api/v1/cart 200 113ms
+2026-11-28 18:03:17.721 INFO  [inventory-service] Stock check sku-233 ok
+2026-11-28 18:03:18.065 INFO  [api-gateway] GET /api/v1/cart 200 117ms
+2026-11-28 18:03:18.390 INFO  [inventory-service] Stock check sku-237 ok
+2026-11-28 18:03:18.579 INFO  [search-service] Query served in 129ms (hits=227)
+2026-11-28 18:03:18.789 INFO  [payment-service] Payment intent 5bd531d1 created
+2026-11-28 18:03:19.107 INFO  [api-gateway] GET /api/v1/products 200 89ms
+2026-11-28 18:03:19.441 DEBUG [auth-service] Token refreshed for session c3bb9b9a
+2026-11-28 18:03:19.691 INFO  [inventory-service] Stock check sku-403 ok
+2026-11-28 18:03:20.081 INFO  [notification-service] Marketing campaign 'black-friday' started: 250000 emails queued
+2026-11-28 18:03:20.658 INFO  [payment-service] Payment intent e6f214ca created
+2026-11-28 18:03:20.658 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:20.658 ERROR [checkout-service] Order confirmation email failed: notification-service timeout after 10000ms
+2026-11-28 18:03:21.118 DEBUG [auth-service] Token refreshed for session b50fa9fd
+2026-11-28 18:03:21.678 INFO  [search-service] Query served in 18ms (hits=24)
+2026-11-28 18:03:22.550 INFO  [checkout-service] Order afddd5d6 validated
+2026-11-28 18:03:22.967 INFO  [payment-service] Payment intent 3821ed68 created
+2026-11-28 18:03:23.455 INFO  [payment-service] Payment intent fba76563 created
+2026-11-28 18:03:23.455 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:23.455 WARN  [notification-service] Send queue backlog 143573 messages
+2026-11-28 18:03:23.896 DEBUG [auth-service] Token refreshed for session 498be4eb
+2026-11-28 18:03:23.896 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:23.896 WARN  [notification-service] Retrying send immediately (attempt 6/10)
+2026-11-28 18:03:23.896 ERROR [checkout-service] Order confirmation email failed: notification-service timeout after 10000ms
+2026-11-28 18:03:24.487 INFO  [payment-service] Payment intent 78a444a6 created
+2026-11-28 18:03:25.029 INFO  [checkout-service] Order cc2d2465 validated
+2026-11-28 18:03:25.029 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:25.029 WARN  [notification-service] Retrying send immediately (attempt 8/10)
+2026-11-28 18:03:25.697 INFO  [api-gateway] GET /api/v1/cart 200 139ms
+2026-11-28 18:03:25.697 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:26.260 INFO  [api-gateway] GET /api/v1/products 200 146ms
+2026-11-28 18:03:26.759 DEBUG [auth-service] Token refreshed for session b5b57bab
+2026-11-28 18:03:26.759 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:26.759 WARN  [notification-service] Send queue backlog 113737 messages
+2026-11-28 18:03:26.759 ERROR [checkout-service] Order confirmation email failed: notification-service timeout after 10000ms
+2026-11-28 18:03:27.298 INFO  [search-service] Query served in 25ms (hits=113)
+2026-11-28 18:03:27.298 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:27.298 WARN  [notification-service] Send queue backlog 215155 messages
+2026-11-28 18:03:27.675 INFO  [checkout-service] Order 19903189 validated
+2026-11-28 18:03:28.189 DEBUG [auth-service] Token refreshed for session fc00c781
+2026-11-28 18:03:28.189 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:28.798 INFO  [api-gateway] GET /api/v1/products 200 70ms
+2026-11-28 18:03:28.798 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:28.798 WARN  [notification-service] Retrying send immediately (attempt 9/10)
+2026-11-28 18:03:28.798 WARN  [notification-service] Send queue backlog 76443 messages
+2026-11-28 18:03:29.515 INFO  [payment-service] Payment intent 224ebdb1 created
+2026-11-28 18:03:29.515 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:30.284 INFO  [payment-service] Payment intent 7d7e3878 created
+2026-11-28 18:03:30.918 INFO  [search-service] Query served in 101ms (hits=770)
+2026-11-28 18:03:31.654 INFO  [api-gateway] GET /api/v1/products 200 18ms
+2026-11-28 18:03:31.976 INFO  [api-gateway] GET /api/v1/cart 200 148ms
+2026-11-28 18:03:31.976 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:31.976 WARN  [notification-service] Retrying send immediately (attempt 8/10)
+2026-11-28 18:03:32.674 INFO  [api-gateway] GET /api/v1/products 200 43ms
+2026-11-28 18:03:32.674 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:32.674 ERROR [checkout-service] Order confirmation email failed: notification-service timeout after 10000ms
+2026-11-28 18:03:33.484 INFO  [inventory-service] Stock check sku-249 ok
+2026-11-28 18:03:33.979 INFO  [api-gateway] GET /api/v1/cart 200 33ms
+2026-11-28 18:03:34.596 INFO  [checkout-service] Order bb008156 validated
+2026-11-28 18:03:35.292 INFO  [api-gateway] GET /api/v1/cart 200 168ms
+2026-11-28 18:03:35.292 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:35.292 WARN  [notification-service] Send queue backlog 155684 messages
+2026-11-28 18:03:35.641 INFO  [search-service] Query served in 12ms (hits=384)
+2026-11-28 18:03:36.448 INFO  [inventory-service] Stock check sku-463 ok
+2026-11-28 18:03:37.072 INFO  [api-gateway] GET /api/v1/cart 200 160ms
+2026-11-28 18:03:37.072 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:37.072 WARN  [notification-service] Send queue backlog 45696 messages
+2026-11-28 18:03:37.470 INFO  [search-service] Query served in 41ms (hits=887)
+2026-11-28 18:03:37.778 DEBUG [auth-service] Token refreshed for session 9be4961f
+2026-11-28 18:03:38.320 INFO  [inventory-service] Stock check sku-42 ok
+2026-11-28 18:03:38.820 INFO  [inventory-service] Stock check sku-227 ok
+2026-11-28 18:03:38.820 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:39.317 INFO  [api-gateway] GET /api/v1/cart 200 62ms
+2026-11-28 18:03:40.102 INFO  [api-gateway] GET /api/v1/products 200 81ms
+2026-11-28 18:03:40.102 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:40.102 WARN  [notification-service] Retrying send immediately (attempt 2/10)
+2026-11-28 18:03:40.561 INFO  [api-gateway] GET /api/v1/cart 200 110ms
+2026-11-28 18:03:40.561 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:40.561 WARN  [notification-service] Retrying send immediately (attempt 3/10)
+2026-11-28 18:03:41.066 INFO  [checkout-service] Order d5fee080 validated
+2026-11-28 18:03:41.746 INFO  [api-gateway] GET /api/v1/cart 200 122ms
+2026-11-28 18:03:41.746 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:41.746 WARN  [notification-service] Send queue backlog 218202 messages
+2026-11-28 18:03:42.608 INFO  [checkout-service] Order cccf5d53 validated
+2026-11-28 18:03:43.357 INFO  [api-gateway] GET /api/v1/products 200 43ms
+2026-11-28 18:03:43.357 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:43.357 WARN  [notification-service] Send queue backlog 155211 messages
+2026-11-28 18:03:43.890 INFO  [payment-service] Payment intent c7b7102f created
+2026-11-28 18:03:43.890 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:43.890 WARN  [notification-service] Retrying send immediately (attempt 4/10)
+2026-11-28 18:03:43.890 WARN  [notification-service] Send queue backlog 238565 messages
+2026-11-28 18:03:44.396 INFO  [payment-service] Payment intent 6dcf79b8 created
+2026-11-28 18:03:44.396 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:44.396 WARN  [notification-service] Retrying send immediately (attempt 8/10)
+2026-11-28 18:03:44.396 WARN  [notification-service] Send queue backlog 69060 messages
+2026-11-28 18:03:44.701 INFO  [payment-service] Payment intent bbcc7fe4 created
+2026-11-28 18:03:45.332 INFO  [payment-service] Payment intent afbf8716 created
+2026-11-28 18:03:45.981 INFO  [search-service] Query served in 129ms (hits=508)
+2026-11-28 18:03:45.981 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:45.981 WARN  [notification-service] Send queue backlog 229013 messages
+2026-11-28 18:03:46.880 INFO  [inventory-service] Stock check sku-437 ok
+2026-11-28 18:03:47.224 INFO  [api-gateway] GET /api/v1/products 200 104ms
+2026-11-28 18:03:48.095 INFO  [checkout-service] Order 19c406e2 validated
+2026-11-28 18:03:48.095 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:48.095 WARN  [notification-service] Retrying send immediately (attempt 4/10)
+2026-11-28 18:03:48.095 ERROR [checkout-service] Order confirmation email failed: notification-service timeout after 10000ms
+2026-11-28 18:03:48.476 INFO  [api-gateway] GET /api/v1/cart 200 107ms
+2026-11-28 18:03:48.476 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:49.369 INFO  [payment-service] Payment intent a2083aaa created
+2026-11-28 18:03:49.369 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:49.369 WARN  [notification-service] Retrying send immediately (attempt 9/10)
+2026-11-28 18:03:49.753 INFO  [api-gateway] GET /api/v1/cart 200 65ms
+2026-11-28 18:03:49.753 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:50.219 INFO  [inventory-service] Stock check sku-848 ok
+2026-11-28 18:03:50.657 INFO  [checkout-service] Order 14577cbf validated
+2026-11-28 18:03:50.657 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:51.350 INFO  [api-gateway] GET /api/v1/products 200 155ms
+2026-11-28 18:03:51.350 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:51.350 WARN  [notification-service] Retrying send immediately (attempt 9/10)
+2026-11-28 18:03:51.350 ERROR [checkout-service] Order confirmation email failed: notification-service timeout after 10000ms
+2026-11-28 18:03:52.160 INFO  [search-service] Query served in 28ms (hits=340)
+2026-11-28 18:03:52.160 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:52.160 WARN  [notification-service] Retrying send immediately (attempt 9/10)
+2026-11-28 18:03:52.942 INFO  [api-gateway] GET /api/v1/products 200 116ms
+2026-11-28 18:03:52.942 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:52.942 ERROR [checkout-service] Order confirmation email failed: notification-service timeout after 10000ms
+2026-11-28 18:03:53.506 INFO  [api-gateway] GET /api/v1/cart 200 172ms
+2026-11-28 18:03:53.954 INFO  [payment-service] Payment intent 42999700 created
+2026-11-28 18:03:53.954 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:53.954 WARN  [notification-service] Retrying send immediately (attempt 5/10)
+2026-11-28 18:03:54.793 INFO  [api-gateway] GET /api/v1/products 200 48ms
+2026-11-28 18:03:55.292 INFO  [api-gateway] GET /api/v1/products 200 87ms
+2026-11-28 18:03:55.292 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:55.603 INFO  [api-gateway] GET /api/v1/cart 200 174ms
+2026-11-28 18:03:56.059 INFO  [api-gateway] GET /api/v1/products 200 128ms
+2026-11-28 18:03:56.424 DEBUG [auth-service] Token refreshed for session c84cbbb9
+2026-11-28 18:03:57.174 INFO  [api-gateway] GET /api/v1/cart 200 173ms
+2026-11-28 18:03:57.174 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:57.174 WARN  [notification-service] Retrying send immediately (attempt 4/10)
+2026-11-28 18:03:57.538 INFO  [search-service] Query served in 49ms (hits=108)
+2026-11-28 18:03:57.538 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:57.538 WARN  [notification-service] Retrying send immediately (attempt 9/10)
+2026-11-28 18:03:57.538 WARN  [notification-service] Send queue backlog 218470 messages
+2026-11-28 18:03:58.278 INFO  [search-service] Query served in 137ms (hits=406)
+2026-11-28 18:03:58.893 INFO  [checkout-service] Order 780d2c40 validated
+2026-11-28 18:03:59.331 INFO  [api-gateway] GET /api/v1/products 200 81ms
+2026-11-28 18:03:59.703 INFO  [inventory-service] Stock check sku-390 ok
+2026-11-28 18:03:59.703 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:03:59.703 WARN  [notification-service] Retrying send immediately (attempt 9/10)
+2026-11-28 18:03:59.703 WARN  [notification-service] Send queue backlog 154131 messages
+2026-11-28 18:04:00.189 INFO  [checkout-service] Order 93cb0c90 validated
+2026-11-28 18:04:00.189 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:00.823 INFO  [payment-service] Payment intent 6e753ac8 created
+2026-11-28 18:04:01.267 DEBUG [auth-service] Token refreshed for session f74d541e
+2026-11-28 18:04:01.838 INFO  [checkout-service] Order 9129b90c validated
+2026-11-28 18:04:01.838 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:01.838 WARN  [notification-service] Retrying send immediately (attempt 4/10)
+2026-11-28 18:04:02.442 INFO  [api-gateway] GET /api/v1/cart 200 15ms
+2026-11-28 18:04:02.442 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:02.987 INFO  [checkout-service] Order d9e9a6d0 validated
+2026-11-28 18:04:02.987 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:02.987 WARN  [notification-service] Retrying send immediately (attempt 9/10)
+2026-11-28 18:04:03.693 INFO  [payment-service] Payment intent cf99d072 created
+2026-11-28 18:04:04.512 INFO  [checkout-service] Order ea5734e0 validated
+2026-11-28 18:04:04.903 INFO  [checkout-service] Order 56b6adee validated
+2026-11-28 18:04:05.636 INFO  [api-gateway] GET /api/v1/cart 200 16ms
+2026-11-28 18:04:06.286 INFO  [search-service] Query served in 50ms (hits=378)
+2026-11-28 18:04:06.286 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:06.286 WARN  [notification-service] Send queue backlog 121121 messages
+2026-11-28 18:04:06.669 INFO  [search-service] Query served in 18ms (hits=594)
+2026-11-28 18:04:06.669 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:06.669 WARN  [notification-service] Retrying send immediately (attempt 7/10)
+2026-11-28 18:04:07.518 INFO  [payment-service] Payment intent 8344e00f created
+2026-11-28 18:04:07.518 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:07.518 WARN  [notification-service] Retrying send immediately (attempt 2/10)
+2026-11-28 18:04:07.917 INFO  [api-gateway] GET /api/v1/cart 200 63ms
+2026-11-28 18:04:08.572 INFO  [payment-service] Payment intent c06f150d created
+2026-11-28 18:04:08.572 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:08.572 WARN  [notification-service] Send queue backlog 76243 messages
+2026-11-28 18:04:09.440 INFO  [checkout-service] Order f00dc3b0 validated
+2026-11-28 18:04:09.803 INFO  [inventory-service] Stock check sku-297 ok
+2026-11-28 18:04:10.457 INFO  [api-gateway] GET /api/v1/cart 200 158ms
+2026-11-28 18:04:10.457 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:10.457 WARN  [notification-service] Retrying send immediately (attempt 9/10)
+2026-11-28 18:04:10.885 INFO  [api-gateway] GET /api/v1/cart 200 69ms
+2026-11-28 18:04:11.330 INFO  [payment-service] Payment intent d2373751 created
+2026-11-28 18:04:11.330 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:12.065 DEBUG [auth-service] Token refreshed for session 08376841
+2026-11-28 18:04:12.674 INFO  [inventory-service] Stock check sku-646 ok
+2026-11-28 18:04:12.674 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:12.674 WARN  [notification-service] Retrying send immediately (attempt 6/10)
+2026-11-28 18:04:12.983 INFO  [payment-service] Payment intent b80166e0 created
+2026-11-28 18:04:12.983 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:12.983 WARN  [notification-service] Retrying send immediately (attempt 6/10)
+2026-11-28 18:04:13.519 INFO  [api-gateway] GET /api/v1/cart 200 96ms
+2026-11-28 18:04:13.519 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:13.519 WARN  [notification-service] Retrying send immediately (attempt 4/10)
+2026-11-28 18:04:13.519 WARN  [notification-service] Send queue backlog 82807 messages
+2026-11-28 18:04:14.182 INFO  [payment-service] Payment intent 6529fe08 created
+2026-11-28 18:04:14.182 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:14.182 WARN  [notification-service] Retrying send immediately (attempt 2/10)
+2026-11-28 18:04:14.556 INFO  [search-service] Query served in 30ms (hits=981)
+2026-11-28 18:04:15.431 INFO  [api-gateway] GET /api/v1/cart 200 46ms
+2026-11-28 18:04:15.431 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:15.431 WARN  [notification-service] Retrying send immediately (attempt 9/10)
+2026-11-28 18:04:15.431 WARN  [notification-service] Send queue backlog 158250 messages
+2026-11-28 18:04:16.082 INFO  [api-gateway] GET /api/v1/products 200 83ms
+2026-11-28 18:04:16.954 INFO  [inventory-service] Stock check sku-58 ok
+2026-11-28 18:04:17.814 INFO  [search-service] Query served in 101ms (hits=337)
+2026-11-28 18:04:18.233 INFO  [api-gateway] GET /api/v1/cart 200 151ms
+2026-11-28 18:04:18.829 INFO  [api-gateway] GET /api/v1/cart 200 30ms
+2026-11-28 18:04:18.829 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:19.150 INFO  [api-gateway] GET /api/v1/products 200 32ms
+2026-11-28 18:04:19.150 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:19.150 ERROR [checkout-service] Order confirmation email failed: notification-service timeout after 10000ms
+2026-11-28 18:04:19.889 DEBUG [auth-service] Token refreshed for session 57acab6a
+2026-11-28 18:04:20.196 INFO  [api-gateway] GET /api/v1/products 200 88ms
+2026-11-28 18:04:20.678 INFO  [inventory-service] Stock check sku-626 ok
+2026-11-28 18:04:20.678 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:20.678 WARN  [notification-service] Retrying send immediately (attempt 5/10)
+2026-11-28 18:04:21.138 INFO  [payment-service] Payment intent f01180bf created
+2026-11-28 18:04:21.640 DEBUG [auth-service] Token refreshed for session 419acea2
+2026-11-28 18:04:21.640 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:22.206 DEBUG [auth-service] Token refreshed for session cf9c8256
+2026-11-28 18:04:22.703 INFO  [search-service] Query served in 81ms (hits=218)
+2026-11-28 18:04:23.200 INFO  [inventory-service] Stock check sku-309 ok
+2026-11-28 18:04:23.200 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:23.967 DEBUG [auth-service] Token refreshed for session fa6cc5a7
+2026-11-28 18:04:24.549 DEBUG [auth-service] Token refreshed for session 6c89077f
+2026-11-28 18:04:25.205 INFO  [payment-service] Payment intent b466ec94 created
+2026-11-28 18:04:25.883 INFO  [api-gateway] GET /api/v1/products 200 23ms
+2026-11-28 18:04:25.883 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:26.502 INFO  [api-gateway] GET /api/v1/cart 200 40ms
+2026-11-28 18:04:26.502 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:26.502 WARN  [notification-service] Send queue backlog 123042 messages
+2026-11-28 18:04:27.280 INFO  [inventory-service] Stock check sku-242 ok
+2026-11-28 18:04:27.280 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:27.607 DEBUG [auth-service] Token refreshed for session 893673f0
+2026-11-28 18:04:28.309 INFO  [search-service] Query served in 119ms (hits=869)
+2026-11-28 18:04:28.309 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:28.309 WARN  [notification-service] Retrying send immediately (attempt 2/10)
+2026-11-28 18:04:28.309 WARN  [notification-service] Send queue backlog 165804 messages
+2026-11-28 18:04:28.309 ERROR [checkout-service] Order confirmation email failed: notification-service timeout after 10000ms
+2026-11-28 18:04:28.989 INFO  [payment-service] Payment intent d6904721 created
+2026-11-28 18:04:29.513 INFO  [api-gateway] GET /api/v1/products 200 151ms
+2026-11-28 18:04:30.015 DEBUG [auth-service] Token refreshed for session a3aa88dc
+2026-11-28 18:04:30.015 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:30.833 INFO  [api-gateway] GET /api/v1/cart 200 101ms
+2026-11-28 18:04:31.168 INFO  [api-gateway] GET /api/v1/cart 200 20ms
+2026-11-28 18:04:31.882 INFO  [inventory-service] Stock check sku-591 ok
+2026-11-28 18:04:31.882 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:32.381 INFO  [api-gateway] GET /api/v1/cart 200 109ms
+2026-11-28 18:04:33.119 INFO  [api-gateway] GET /api/v1/cart 200 129ms
+2026-11-28 18:04:33.488 INFO  [search-service] Query served in 121ms (hits=519)
+2026-11-28 18:04:33.849 INFO  [payment-service] Payment intent 664fb7a6 created
+2026-11-28 18:04:33.849 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:33.849 WARN  [notification-service] Send queue backlog 109422 messages
+2026-11-28 18:04:34.472 INFO  [payment-service] Payment intent ad353234 created
+2026-11-28 18:04:35.267 INFO  [search-service] Query served in 28ms (hits=114)
+2026-11-28 18:04:35.908 INFO  [api-gateway] GET /api/v1/products 200 50ms
+2026-11-28 18:04:36.292 INFO  [inventory-service] Stock check sku-314 ok
+2026-11-28 18:04:36.292 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:36.939 INFO  [payment-service] Payment intent 42702cbe created
+2026-11-28 18:04:37.729 INFO  [api-gateway] GET /api/v1/products 200 46ms
+2026-11-28 18:04:37.729 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:38.057 INFO  [api-gateway] GET /api/v1/cart 200 157ms
+2026-11-28 18:04:38.542 INFO  [payment-service] Payment intent 90e5a906 created
+2026-11-28 18:04:38.542 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:38.542 WARN  [notification-service] Retrying send immediately (attempt 2/10)
+2026-11-28 18:04:39.027 INFO  [inventory-service] Stock check sku-717 ok
+2026-11-28 18:04:39.027 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:39.415 INFO  [checkout-service] Order 13dcb65e validated
+2026-11-28 18:04:39.769 INFO  [checkout-service] Order 5c03d8f2 validated
+2026-11-28 18:04:40.607 INFO  [inventory-service] Stock check sku-200 ok
+2026-11-28 18:04:40.607 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:41.324 INFO  [api-gateway] GET /api/v1/cart 200 29ms
+2026-11-28 18:04:41.660 INFO  [api-gateway] GET /api/v1/products 200 105ms
+2026-11-28 18:04:42.341 INFO  [api-gateway] GET /api/v1/cart 200 33ms
+2026-11-28 18:04:42.341 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:42.341 WARN  [notification-service] Retrying send immediately (attempt 5/10)
+2026-11-28 18:04:42.341 ERROR [checkout-service] Order confirmation email failed: notification-service timeout after 10000ms
+2026-11-28 18:04:43.113 INFO  [checkout-service] Order ba136145 validated
+2026-11-28 18:04:43.453 DEBUG [auth-service] Token refreshed for session 2444be09
+2026-11-28 18:04:43.824 INFO  [payment-service] Payment intent 4cb4faa2 created
+2026-11-28 18:04:44.415 INFO  [payment-service] Payment intent 7ecd8d82 created
+2026-11-28 18:04:44.415 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:44.415 WARN  [notification-service] Retrying send immediately (attempt 8/10)
+2026-11-28 18:04:44.415 WARN  [notification-service] Send queue backlog 183235 messages
+2026-11-28 18:04:45.193 INFO  [payment-service] Payment intent 56f097a5 created
+2026-11-28 18:04:45.695 INFO  [api-gateway] GET /api/v1/cart 200 145ms
+2026-11-28 18:04:46.190 DEBUG [auth-service] Token refreshed for session 85821995
+2026-11-28 18:04:46.190 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:46.190 WARN  [notification-service] Retrying send immediately (attempt 5/10)
+2026-11-28 18:04:46.529 INFO  [checkout-service] Order 37472b99 validated
+2026-11-28 18:04:46.529 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:47.387 INFO  [checkout-service] Order 80525003 validated
+2026-11-28 18:04:47.387 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:48.254 INFO  [payment-service] Payment intent cddc25a1 created
+2026-11-28 18:04:48.254 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:48.254 WARN  [notification-service] Send queue backlog 235114 messages
+2026-11-28 18:04:48.734 INFO  [api-gateway] GET /api/v1/cart 200 170ms
+2026-11-28 18:04:49.508 INFO  [payment-service] Payment intent 5b351ca0 created
+2026-11-28 18:04:49.508 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:50.239 INFO  [payment-service] Payment intent 7a1e5239 created
+2026-11-28 18:04:50.239 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:50.239 WARN  [notification-service] Retrying send immediately (attempt 4/10)
+2026-11-28 18:04:50.591 INFO  [search-service] Query served in 13ms (hits=707)
+2026-11-28 18:04:51.378 INFO  [checkout-service] Order 5e31dc54 validated
+2026-11-28 18:04:51.942 INFO  [checkout-service] Order 25e2cc22 validated
+2026-11-28 18:04:52.538 DEBUG [auth-service] Token refreshed for session 6b29fdb3
+2026-11-28 18:04:52.876 INFO  [checkout-service] Order ae468c5e validated
+2026-11-28 18:04:53.634 INFO  [inventory-service] Stock check sku-846 ok
+2026-11-28 18:04:53.634 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:53.634 WARN  [notification-service] Retrying send immediately (attempt 5/10)
+2026-11-28 18:04:54.493 INFO  [search-service] Query served in 141ms (hits=319)
+2026-11-28 18:04:54.842 INFO  [checkout-service] Order c78f34fd validated
+2026-11-28 18:04:54.842 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:54.842 WARN  [notification-service] Retrying send immediately (attempt 4/10)
+2026-11-28 18:04:54.842 WARN  [notification-service] Send queue backlog 122528 messages
+2026-11-28 18:04:54.842 ERROR [checkout-service] Order confirmation email failed: notification-service timeout after 10000ms
+2026-11-28 18:04:55.501 INFO  [payment-service] Payment intent 905ab0c2 created
+2026-11-28 18:04:56.096 INFO  [checkout-service] Order b71cc36b validated
+2026-11-28 18:04:56.096 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:56.096 WARN  [notification-service] Retrying send immediately (attempt 2/10)
+2026-11-28 18:04:56.945 INFO  [inventory-service] Stock check sku-340 ok
+2026-11-28 18:04:56.945 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:57.692 INFO  [payment-service] Payment intent 14cbb528 created
+2026-11-28 18:04:57.692 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:04:57.692 WARN  [notification-service] Retrying send immediately (attempt 2/10)
+2026-11-28 18:04:58.581 INFO  [api-gateway] GET /api/v1/cart 200 133ms
+2026-11-28 18:04:59.473 DEBUG [auth-service] Token refreshed for session 6326e3af
+2026-11-28 18:04:59.473 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:05:00.249 INFO  [api-gateway] GET /api/v1/cart 200 135ms
+2026-11-28 18:05:00.598 DEBUG [auth-service] Token refreshed for session 77fde59d
+2026-11-28 18:05:01.006 DEBUG [auth-service] Token refreshed for session fa20e72b
+2026-11-28 18:05:01.006 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:05:01.006 ERROR [checkout-service] Order confirmation email failed: notification-service timeout after 10000ms
+2026-11-28 18:05:01.387 INFO  [checkout-service] Order ea5f2c65 validated
+2026-11-28 18:05:01.387 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:05:01.387 WARN  [notification-service] Retrying send immediately (attempt 3/10)
+2026-11-28 18:05:02.271 INFO  [search-service] Query served in 68ms (hits=224)
+2026-11-28 18:05:02.686 INFO  [search-service] Query served in 164ms (hits=355)
+2026-11-28 18:05:02.686 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:05:03.504 INFO  [api-gateway] GET /api/v1/products 200 89ms
+2026-11-28 18:05:03.504 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:05:03.504 WARN  [notification-service] Send queue backlog 127765 messages
+2026-11-28 18:05:03.504 ERROR [checkout-service] Order confirmation email failed: notification-service timeout after 10000ms
+2026-11-28 18:05:04.317 INFO  [search-service] Query served in 176ms (hits=841)
+2026-11-28 18:05:04.934 DEBUG [auth-service] Token refreshed for session 9096b873
+2026-11-28 18:05:04.934 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:05:04.934 WARN  [notification-service] Retrying send immediately (attempt 9/10)
+2026-11-28 18:05:05.653 INFO  [checkout-service] Order 859ea3c5 validated
+2026-11-28 18:05:06.357 INFO  [api-gateway] GET /api/v1/products 200 33ms
+2026-11-28 18:05:06.357 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:05:06.357 ERROR [checkout-service] Order confirmation email failed: notification-service timeout after 10000ms
+2026-11-28 18:05:07.015 INFO  [inventory-service] Stock check sku-508 ok
+2026-11-28 18:05:07.366 INFO  [api-gateway] GET /api/v1/products 200 155ms
+2026-11-28 18:05:08.007 INFO  [payment-service] Payment intent 91371cf5 created
+2026-11-28 18:05:08.899 INFO  [inventory-service] Stock check sku-688 ok
+2026-11-28 18:05:09.463 INFO  [payment-service] Payment intent 1b62cd70 created
+2026-11-28 18:05:09.463 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:05:09.463 WARN  [notification-service] Send queue backlog 233777 messages
+2026-11-28 18:05:10.241 INFO  [api-gateway] GET /api/v1/cart 200 78ms
+2026-11-28 18:05:10.241 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:05:10.241 WARN  [notification-service] Retrying send immediately (attempt 2/10)
+2026-11-28 18:05:10.694 DEBUG [auth-service] Token refreshed for session aa890978
+2026-11-28 18:05:11.489 INFO  [api-gateway] GET /api/v1/products 200 88ms
+2026-11-28 18:05:11.829 INFO  [search-service] Query served in 160ms (hits=213)
+2026-11-28 18:05:11.829 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:05:12.576 INFO  [payment-service] Payment intent 2fbabfd0 created
+2026-11-28 18:05:13.396 INFO  [checkout-service] Order 9affe688 validated
+2026-11-28 18:05:13.729 INFO  [inventory-service] Stock check sku-872 ok
+2026-11-28 18:05:13.729 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:05:14.256 INFO  [payment-service] Payment intent e6f36e6d created
+2026-11-28 18:05:14.671 DEBUG [auth-service] Token refreshed for session 34378905
+2026-11-28 18:05:15.518 INFO  [payment-service] Payment intent ae9d74bf created
+2026-11-28 18:05:16.042 INFO  [checkout-service] Order 16dbaf2d validated
+2026-11-28 18:05:16.042 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:05:16.929 INFO  [search-service] Query served in 132ms (hits=889)
+2026-11-28 18:05:17.683 INFO  [checkout-service] Order ec3bf0c3 validated
+2026-11-28 18:05:17.683 ERROR [notification-service] Email provider API returned 429 Too Many Requests (rate limit 100 req/s exceeded), Retry-After: 30
+2026-11-28 18:05:17.683 WARN  [notification-service] Send queue backlog 137523 messages
+2026-11-28 18:05:18.297 INFO  [api-gateway] GET /api/v1/cart 200 101ms
