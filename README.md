@@ -14,7 +14,7 @@
 ![OpsPilot AI incident brief: live agent pipeline, root cause with confidence, next actions and the approval bar](docs/images/incident-brief.png)
 
 ## Results at a glance
-| | |
+| Metric | Result |
 |---|---|
 | **Root-cause accuracy** | **100%** on 10 labelled incident scenarios (AI mode, Claude Haiku 5.5) |
 | **Severity accuracy / evidence verified** | **100% / 100%**: every cited log line is checked against the real file |
