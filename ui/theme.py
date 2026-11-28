@@ -14,7 +14,8 @@ CSS = """
   --op-tile: rgba(148,163,184,.08); --op-muted: #94A3B8; --op-soft: #CBD5E1;
   --op-ok: #34D399; --op-warn: #FBBF24; --op-err: #F87171; --op-violet: #A78BFA;
 }
-.block-container { padding-top: 2.4rem; padding-bottom: 4rem; max-width: 1280px; }
+/* the top navigation header is 60px tall and overlays the page, so start content below it */
+.block-container, [data-testid="stMainBlockContainer"] { padding-top: 4.6rem !important; padding-bottom: 4rem; max-width: 1280px; }
 
 /* Smoothness: keep content fully visible while Streamlit reruns (no grey-out flicker) */
 [data-stale="true"], .stale-element, [data-testid="stElementContainer"][data-stale="true"] {
