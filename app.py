@@ -61,9 +61,13 @@ def get_graph():
     return build_graph()
 
 
-@st.cache_resource(show_spinner="Loading the runbook knowledge base (first start downloads a small embedding model)...")
-def warm_knowledge_base() -> str:
-    return retriever.warm_up()
+@st.cache_resource(show_spinner=False)
+def start_knowledge_base() -> threading.Thread:
+    """Load the embedding model and runbook index in the background (about 8 s on a cold start), so the
+    page shows immediately. If someone clicks Analyze before it's ready, retrieval simply waits for it."""
+    thread = threading.Thread(target=retriever.warm_up, name="knowledge-base-warmup", daemon=True)
+    thread.start()
+    return thread
 
 
 @st.cache_data(ttl=120, show_spinner=False)
@@ -116,7 +120,10 @@ def ai_runs_last_hour() -> int:
 
 def sidebar():
     s = get_settings()
-    rag = warm_knowledge_base()
+    start_knowledge_base()
+    rag = retriever.backend().lower()
+    rag_status = ("vector search", "#34D399") if "vector" in rag else ("keyword", "#FBBF24") if "keyword" in rag \
+        else ("loading…", "#64748B")
     key_ref = own_key_ref()
     ai_on = s.llm_enabled or bool(key_ref)
     with st.sidebar:
@@ -126,7 +133,7 @@ def sidebar():
         llm_detail = "your key" if key_ref else "OpenRouter" if s.llm_enabled else "rule-based mode"
         st.markdown(ui.status_grid([
             ("LLM", llm_detail, on if ai_on else warn),
-            ("RAG", "vector search" if "vector" in rag.lower() else "keyword", on if "vector" in rag.lower() else warn),
+            ("RAG", *rag_status),
             ("Jira", "connected" if s.jira_enabled else "preview only", on if s.jira_enabled else off),
             ("Slack", "connected" if s.slack_enabled else "preview only", on if s.slack_enabled else off),
             ("LangSmith", "tracing" if s.langsmith_enabled else "off", on if s.langsmith_enabled else off),

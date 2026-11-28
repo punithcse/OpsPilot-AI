@@ -10,6 +10,9 @@ toolbarMode = "minimal"
 
 [server]
 maxUploadSize = 20
+# The file watcher re-scans thousands of imported library files on every new visit (6-9 s per page load).
+# It only powers auto-reload while editing code, so it's off: restart the app after code changes instead.
+fileWatcherType = "none"
 
 [browser]
 gatherUsageStats = false
