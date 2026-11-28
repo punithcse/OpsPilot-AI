@@ -98,7 +98,7 @@ Without any keys the app runs in **rule-based mode** (deterministic fallbacks fo
 | Variable | Purpose |
 |---|---|
 | `OPENROUTER_API_KEY` | Enables the LLM agents |
-| `OPSPILOT_FAST_MODEL` / `OPSPILOT_REASONING_MODEL` | Model routing. Budget default: Claude Haiku 5.5 for both (~$0.003 per incident). Set the reasoning model to Claude Sonnet 5.5 (~$0.05 per incident) for deeper analysis |
+| `OPSPILOT_FAST_MODEL` / `OPSPILOT_REASONING_MODEL` | Model routing. Budget default: Claude Haiku 5.5 for both (about $0.003 per incident). Set the reasoning model to Claude Sonnet 5.5 (about $0.05 per incident) for deeper analysis |
 | `LANGSMITH_TRACING`, `LANGSMITH_API_KEY`, `LANGSMITH_PROJECT` | LangSmith tracing |
 | `JIRA_BASE_URL`, `JIRA_EMAIL`, `JIRA_API_TOKEN`, `JIRA_PROJECT_KEY`, `JIRA_ISSUE_TYPE` | Jira ticket creation |
 | `SLACK_WEBHOOK_URL` | Slack alerts |
@@ -141,11 +141,3 @@ tests/                  pytest suite
 
 ## Demo video
 Script and shot list: [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md)
-
-## Team
-| Name | Role |
-|---|---|
-| `TODO` | Technical lead - architecture, agents, orchestration, deployment |
-| `TODO` | Incident scenarios and evaluation data |
-| `TODO` | Runbook knowledge base |
-| `TODO` | QA, documentation and demo video |
