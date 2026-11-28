@@ -8,9 +8,13 @@ from contextlib import contextmanager
 from datetime import datetime
 from pathlib import Path
 
-from config import DB_PATH
+from config import DATA_DIR, DB_PATH
 
 _LOCK = threading.Lock()
+# Real AI answers for the bundled sample incidents (built by scripts/build_seed_cache.py). Loaded into
+# the LLM cache once per database, so sample analyses are instant and free even on a fresh deployment.
+SEED_FILE: Path | None = DATA_DIR / "llm_seed_cache.json"
+_SEEDED: set[str] = set()
 _SCHEMA = """
 CREATE TABLE IF NOT EXISTS incidents (
     id TEXT PRIMARY KEY,
@@ -47,10 +51,24 @@ def _connect(db_path: Path | None = None):
         conn.row_factory = sqlite3.Row
         try:
             conn.executescript(_SCHEMA)
+            _seed_cache(conn, str(path))
             yield conn
             conn.commit()
         finally:
             conn.close()
+
+
+def _seed_cache(conn: sqlite3.Connection, db_key: str) -> None:
+    if db_key in _SEEDED or not SEED_FILE or not SEED_FILE.exists():
+        return
+    _SEEDED.add(db_key)
+    try:
+        entries = json.loads(SEED_FILE.read_text(encoding="utf-8")).get("entries", [])
+        conn.executemany(
+            "INSERT OR IGNORE INTO llm_cache (key, model, response, input_tokens, output_tokens, created_at) "
+            "VALUES (:key, :model, :response, :input_tokens, :output_tokens, 'seed')", entries)
+    except (OSError, ValueError, sqlite3.Error):
+        pass  # a bad seed file must never break the app; samples then run live
 
 
 # ---------- incidents ----------

@@ -18,4 +18,5 @@ def offline(monkeypatch, tmp_path):
     monkeypatch.setattr(client, "_HOST_SPEND", {})
     monkeypatch.setattr(client, "_USER_KEYS", {})
     monkeypatch.setattr(history, "DB_PATH", tmp_path / "test.db")
+    monkeypatch.setattr(history, "SEED_FILE", None)  # tests control the cache themselves
     monkeypatch.setattr(retriever, "_index", False)  # fast keyword retrieval; vector path tested separately

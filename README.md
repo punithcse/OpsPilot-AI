@@ -9,6 +9,20 @@
 
 **Live demo:** `TODO: paste the Streamlit Cloud URL` · **Demo video:** `TODO: paste the video link` · **Repo:** https://github.com/punithcse/OpsPilot-AI
 
+> **▶ Try it in 30 seconds, with no sign-up or API key:** open the live demo and click **Analyze** on **Checkout outage**. AI is included.
+
+![OpsPilot AI incident brief: live agent pipeline, root cause with confidence, next actions and the approval bar](docs/images/incident-brief.png)
+
+## Results at a glance
+| | |
+|---|---|
+| **Root-cause accuracy** | **100%** on 10 labelled incident scenarios (AI mode, Claude Haiku 5.5) |
+| **Severity accuracy / evidence verified** | **100% / 100%**: every cited log line is checked against the real file |
+| **Cost per incident** | **about $0.003** for a new log; **$0** for repeats (cache) |
+| **Time per incident** | **about 35–45 s** for a new log with AI; **under 2 s** for the bundled samples |
+| **Quality gates** | 32 automated tests + the eval suite on every push (GitHub Actions) |
+| **Works without AI** | every agent has a rule-based fallback (also 100% on the eval suite) |
+
 ---
 
 ## The problem
@@ -30,22 +44,38 @@ OpsPilot AI takes an uploaded log file and runs it through a **LangGraph** workf
 | ✋ | **Human Approval Gate** | LangGraph `interrupt` — the workflow pauses until a person approves or declines | — |
 
 ### Workflow
+```mermaid
+flowchart LR
+    U([Log upload]) --> G[🛡️ Security Guard<br/>redaction]
+    G --> L[1 · Log Intelligence<br/>parse · classify · triage]
+    L -->|incident| R[2 · Root Cause<br/>evidence + guardrail]
+    L -.->|healthy| F([Finalize<br/>history · cost])
+    R --> K[3 · Knowledge<br/>runbook RAG]
+    K --> M[4 · Remediation]
+    M --> C[5 · Cookbook]
+    C --> J[6 · Jira Agent]
+    C --> N[7 · Notification Agent]
+    J --> H{{✋ Human approval<br/>LangGraph interrupt}}
+    N --> H
+    H -->|approved| D[Dispatch<br/>Jira API · Slack webhook]
+    H -.->|declined| F
+    D --> F
 ```
-Upload ─► Security Guard ─► Log Intelligence ──(healthy)──────────────────────────┐
-                                  │ incident                                      │
-                                  ▼                                               │
-                  Root Cause ─► Knowledge (RAG) ─► Remediation ─► Cookbook        │
-                                                                   │              │
-                                              ┌────────────────────┴───┐          │
-                                              ▼   (parallel)           ▼          │
-                                         Jira Agent           Notification Agent  │
-                                              └──────────┬─────────────┘          │
-                                                         ▼                        │
-                                              Human Approval (interrupt)          │
-                                         approved │            │ declined         │
-                                                  ▼            ▼                  │
-                                              Dispatch ─────► Finalize ◄──────────┘
-```
+The Jira and Notification agents run **in parallel**. Nothing leaves the system until a person approves it.
+
+<table><tr>
+<td width="58%"><img src="docs/images/evidence.png" alt="Timeline with the deploy marker just before the first error"/></td>
+<td width="42%"><img src="docs/images/slack-alert.png" alt="Slack alert with severity, root cause, evidence and actions"/></td>
+</tr><tr>
+<td align="center"><sub>Timeline: the release (purple) lands just before the first error (red)</sub></td>
+<td align="center"><sub>The Slack alert, sent only after approval</sub></td>
+</tr></table>
+
+### Why multi-agent, not one big prompt?
+- **Each step gets the right tool.** Parsing, grouping, redaction and retrieval are deterministic code; only the judgement calls (triage, root cause, fixes, checklist) use an LLM. That makes it cheaper, faster and reproducible.
+- **Each agent is checkable.** The Root Cause agent's evidence is verified against real log lines, the Knowledge agent's sources are cited, and every agent has its own trace, cost and fallback.
+- **Right model per task.** A fast model for triage and checklists, a stronger model for reasoning, set per agent.
+- **Control points.** The workflow can branch (a healthy log stops early), run steps in parallel, and pause for a human. That's natural in a graph and awkward inside one prompt.
 
 ## What makes it production-minded
 - **Security:** redaction before AI, prompt-injection defence (logs are treated as untrusted data — see the `auth_failure_with_injection.log` sample), human approval for external actions, no automatic infrastructure changes.
@@ -56,6 +86,7 @@ Upload ─► Security Guard ─► Log Intelligence ──(healthy)────
 - **Built for the on-call engineer:** one-click sample incidents, a live agent pipeline while the graph runs, an incident brief that puts the root cause, confidence, next action and approval on one card, a timeline marking the deploy before the first error, and a one-click postmortem export. Partial reruns (`st.fragment`) and cached data keep the dashboard smooth.
 - **Evals:** `evals/` scores root-cause accuracy, severity accuracy and evidence verification against labelled scenarios.
 - **Continuous integration:** GitHub Actions runs the test suite, the eval suite (every scenario must pass) and the setup checker on every push, with no secrets and at no cost.
+- **Instant samples:** the real AI answers for the 10 sample incidents ship with the app (`data/llm_seed_cache.json`, rebuilt with `scripts/build_seed_cache.py`), so sample analyses are instant and free even on a fresh deployment. They're labelled **AI · cached** in the app.
 - **Safe to share publicly:** an optional per-visitor limit on fresh AI analyses and a daily AI budget protect the host's OpenRouter key (cached answers stay free and unlimited). Visitors can paste their own OpenRouter key for unlimited use; it stays in server memory for their session only and never reaches logs, history or traces.
 
 ## Tech stack
@@ -168,10 +199,25 @@ OpsPilot-AI/
 ├── evals/                      # labelled dataset, eval runner, latest results
 ├── tests/                      # pytest suite (offline)
 ├── .github/workflows/tests.yml # CI: tests + evals on every push
-├── scripts/                    # setup checker, sample-log generator
+├── scripts/                    # setup checker, sample-log generator, sample AI answer builder
 ├── docs/                       # setup guide, demo video script
 └── .streamlit/config.toml      # theme and upload limit
 ```
+
+## Limitations and future work
+**Known limitations**
+- Analyses one log file at a time; it doesn't yet correlate logs with metrics or traces.
+- The 10 evaluation scenarios are synthetic (realistic, but generated). Accuracy on messy real-world logs needs a larger labelled set.
+- Incident history and the LLM cache use SQLite; on Streamlit Community Cloud they reset when the app restarts.
+- No sign-in: a deployed instance is shared by everyone who has the link (protected by the AI limits above).
+- An uncached analysis takes about 35–45 seconds, mostly waiting for the LLM.
+
+**Next steps**
+- **Live log sources:** pull directly from CloudWatch, Loki, Datadog or Kubernetes instead of uploading files.
+- **Find the bad change:** link the deploy marker on the timeline to the exact GitHub commit or pull request.
+- **Approve from Slack:** Approve and Decline buttons inside the Slack alert.
+- **Learn from feedback:** 👍/👎 on each root cause, stored in LangSmith and turned into new eval cases.
+- **Production hardening:** sign-in, Postgres instead of SQLite, a Docker image and faster triage with smaller prompts.
 
 ## Demo video
 Script and shot list: [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md)
