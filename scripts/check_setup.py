@@ -27,7 +27,7 @@ def check_env_file() -> None:
 
 def check_openrouter(s) -> None:
     if not s.llm_enabled:
-        print(f"{WARN} OpenRouter: no OPENROUTER_API_KEY - agents will run in heuristic mode")
+        print(f"{WARN} OpenRouter: no OPENROUTER_API_KEY - agents will run in rule-based mode")
         return
     try:
         r = requests.get(f"{s.openrouter_base_url}/key", headers={"Authorization": f"Bearer {s.openrouter_api_key}"}, timeout=15)

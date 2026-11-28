@@ -47,7 +47,7 @@ Upload ─► Security Guard ─► Log Intelligence ──(healthy)────
 - **Cost optimisation:** deterministic parsing and grouping mean the LLM sees a compact summary, not 5,000 raw lines. A cheap model handles triage and checklists, a strong model handles reasoning, and identical prompts come from a SQLite cache at $0. Tokens and $ are shown for every agent.
 - **Reliability:** every LLM agent has a deterministic fallback, so the product still works with no API key or during a provider outage. Structured output uses tool calling (the provider returns well-formed JSON), validated with Pydantic, with one retry. Tokens spent on a failed call are still reported.
 - **Measured cost:** the full 10-scenario eval suite costs about $0.03 on Claude Haiku 5.5 with 100% root-cause accuracy; re-runs are nearly free thanks to the cache.
-- **Observability:** LangSmith tracing for every agent call plus an in-app agent trace (mode, model, tokens, cost, latency).
+- **Observability:** LangSmith tracing of every graph run (each agent, prompt, response, tokens and latency) plus the in-app **Under the hood** tab (mode, model, tokens, cost and time per agent).
 - **Built for the on-call engineer:** one-click sample incidents, a live agent pipeline while the graph runs, an incident brief that puts the root cause, confidence, next action and approval on one card, a timeline marking the deploy before the first error, and a one-click postmortem export. Partial reruns (`st.fragment`) and cached data keep the dashboard smooth.
 - **Evals:** `evals/` scores root-cause accuracy, severity accuracy and evidence verification against labelled scenarios.
 
@@ -64,7 +64,7 @@ Copy-Item .env.example .env      # then add your keys (all optional)
 ```
 macOS/Linux: use `.venv/bin/python` and `cp` instead.
 
-Without any keys the app runs in **heuristic mode**, which is fully functional for demos. Add `OPENROUTER_API_KEY` to turn on the LLM agents. **Step-by-step instructions for OpenRouter, Slack, Jira and LangSmith: [docs/SETUP_GUIDE.md](docs/SETUP_GUIDE.md).**
+Without any keys the app runs in **rule-based mode** (deterministic fallbacks for every agent), which is fully functional for demos. Add `OPENROUTER_API_KEY` to turn on the LLM agents. **Step-by-step instructions for OpenRouter, Slack, Jira and LangSmith: [docs/SETUP_GUIDE.md](docs/SETUP_GUIDE.md).**
 
 ### Useful commands
 ```powershell
@@ -105,9 +105,19 @@ Without any keys the app runs in **heuristic mode**, which is fully functional f
 
 ## Deploy (Streamlit Community Cloud)
 1. Push this repo to GitHub.
-2. On share.streamlit.io choose **New app**, pick the repo, main file `app.py`, Python 3.12 or 3.13.
-3. Under **Advanced settings → Secrets** paste your keys in TOML form, for example `OPENROUTER_API_KEY = "sk-or-..."`.
-4. Deploy. The runbook index is built automatically on first start.
+2. On share.streamlit.io choose **New app**, pick the repo, branch `main`, main file `app.py`, and under **Advanced settings** Python 3.13 (the tested version).
+3. Under **Advanced settings → Secrets** paste your keys in TOML form:
+   ```toml
+   OPENROUTER_API_KEY = "sk-or-..."
+   OPSPILOT_FAST_MODEL = "anthropic/claude-haiku-5.5"
+   OPSPILOT_REASONING_MODEL = "anthropic/claude-haiku-5.5"
+   # optional: LangSmith tracing for the public app
+   # LANGSMITH_TRACING = "true"
+   # LANGSMITH_API_KEY = "lsv2_..."
+   # LANGSMITH_PROJECT = "opspilot-ai"
+   ```
+   A public URL can be used by anyone, so leave the Jira and Slack keys out: visitors still see the full ticket and Slack previews, and **Approve and send** reports them as skipped instead of posting to your workspace. Show the real Jira and Slack flow from your local app (and in the demo video).
+4. Deploy. The first start downloads the small embedding model and builds the runbook index (about a minute); later visits are fast. Incident history on Streamlit Cloud is temporary and resets when the app restarts.
 
 ## Project structure
 ```

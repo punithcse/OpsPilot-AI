@@ -1,7 +1,10 @@
 # OpsPilot AI - Local Setup Guide (step by step)
 
-Everything except step 1 is **optional**. The app works with no keys at all (heuristic mode,
+Everything except step 1 is **optional**. The app works with no keys at all (rule-based mode,
 Jira and Slack shown as previews). Add each integration when you are ready and re-run the checker.
+
+> Edit `.env` in one place at a time. If your editor says the file on disk is newer, it was changed
+> by a script or another window: reload it before saving, or you may undo those changes.
 
 After every step, run:
 ```powershell
@@ -12,7 +15,8 @@ After every step, run:
 
 ## 1. Run the app locally (required, about 5 minutes)
 ```powershell
-cd C:\path\to\OpsPilot-AI
+git clone https://github.com/punithcse/OpsPilot-AI.git
+cd OpsPilot-AI
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 Copy-Item .env.example .env
@@ -55,14 +59,14 @@ Open http://localhost:8501 and click **Analyze** on any sample incident card.
 
 ## 4. Jira Cloud - incident tickets (about 10 minutes)
 1. Sign up for the free plan at https://www.atlassian.com/software/jira/free. You get a site like `https://your-team.atlassian.net`.
-2. Create a project: **Projects -> Create project -> Kanban** (team-managed is fine). Name it `OpsPilot Incidents` with key `OPS`.
+2. Use the project Jira creates for you (its key is shown in the board URL and on each ticket, for example `SCRUM`), or create one under **Projects -> Create project -> Kanban** (team-managed is fine). Note the project **key**.
 3. Create an API token at https://id.atlassian.com/manage-profile/security/api-tokens -> **Create API token**. Copy it.
 4. In `.env` set:
    ```
    JIRA_BASE_URL=https://your-team.atlassian.net
    JIRA_EMAIL=the-email-you-log-in-with
    JIRA_API_TOKEN=...
-   JIRA_PROJECT_KEY=SCRUM
+   JIRA_PROJECT_KEY=SCRUM        # your project key from step 2
    JIRA_ISSUE_TYPE=Task
    ```
 5. Run the checker. If it says the issue type is missing, it lists the valid ones - copy one into `JIRA_ISSUE_TYPE`.
@@ -71,14 +75,18 @@ Open http://localhost:8501 and click **Analyze** on any sample incident card.
 
 ## 5. LangSmith - agent tracing (about 5 minutes)
 1. Sign up at https://smith.langchain.com.
-2. **Settings -> API Keys -> Create API Key**.
+2. **Settings -> API Keys -> Create API Key** (a Personal Access Token is fine).
 3. In `.env` set:
    ```
    LANGSMITH_TRACING=true
    LANGSMITH_API_KEY=lsv2_...
    LANGSMITH_PROJECT=opspilot-ai
    ```
-4. Run an analysis, then open the `opspilot-ai` project in LangSmith to see every agent call.
+4. Restart Streamlit; the sidebar shows **LangSmith - tracing**.
+5. Run an analysis, wait up to a minute, then open **Tracing projects -> opspilot-ai**. Each run is named
+   `OpsPilot INC-...` (the incident ID shown in the app). Click it to see every agent step with its input,
+   output and timing. Runs answered from the cache show the agent steps but no LLM calls; analyse a new log
+   to see the full prompts, responses and token counts.
 
 ---
 
@@ -87,7 +95,7 @@ Open http://localhost:8501 and click **Analyze** on any sample incident card.
 2. Click **Analyze** on the **Checkout outage** card.
 3. In the approval bar under the incident brief, keep both switches on and click **Approve and send**.
 4. The brief should show the new Jira key (click it to open the ticket), and `#incidents` should get a message that links to it.
-5. Open the **Evals** page and click **Run evaluation suite** for the AI-mode scores.
+5. Open the **Evals** page and click **Run evaluation suite** for the AI-mode scores (about $0.03 uncached, nearly free when cached).
 
 ## Troubleshooting
 | Problem | Fix |
@@ -96,5 +104,6 @@ Open http://localhost:8501 and click **Analyze** on any sample incident card.
 | `Jira API 400 ... issuetype` | Set `JIRA_ISSUE_TYPE` to a type the checker lists |
 | `Jira login failed: HTTP 401` | Use the email you log in to Atlassian with, and a fresh API token |
 | Slack `HTTP 404 no_service` | The webhook was revoked - create a new one |
-| RAG shows `keyword fallback` | The embedding model could not download; check internet, then delete `data/lancedb` and restart |
+| Sidebar shows **RAG - keyword** | The embedding model could not download; check internet, then delete `data/lancedb` and restart |
+| No runs in LangSmith | Wait a minute and refresh; check the sidebar says **LangSmith - tracing** and `LANGSMITH_PROJECT` matches the project you are looking at |
 | **Under the hood** trace shows `rule-based` with `LLM fallback: ...` | Read the error in the trace (usually credit, key or model name) |

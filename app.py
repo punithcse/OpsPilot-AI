@@ -1,4 +1,4 @@
-﻿"""OpsPilot AI - Streamlit dashboard.  Run:  streamlit run app.py"""
+"""OpsPilot AI - Streamlit dashboard.  Run:  streamlit run app.py"""
 from __future__ import annotations
 
 import json
@@ -253,7 +253,7 @@ def timeline_chart(summary: dict) -> None:
                       .encode(x=x, tooltip=["label", "msg"]))
         layers.append(alt.Chart(mdf).mark_text(align="left", dx=5, fontSize=11, fontWeight="bold", color=m["color"])
                       .encode(x=x, y=alt.value(8 + 14 * i), text="label"))  # stagger so labels never overlap
-    st.altair_chart(alt.layer(*layers).properties(height=230), use_container_width=True)
+    st.altair_chart(alt.layer(*layers).properties(height=230), width="stretch")
 
 
 def view_evidence(state: dict) -> None:
@@ -286,12 +286,12 @@ def view_evidence(state: dict) -> None:
     with st.expander(f"Error patterns ({s.get('unique_signatures', 0)} found, similar messages grouped)"):
         if s.get("signatures"):
             st.dataframe(pd.DataFrame(s["signatures"])[["level", "category", "count", "first_seen", "services", "signature"]],
-                         hide_index=True, use_container_width=True,
+                         hide_index=True, width="stretch",
                          column_config={"count": st.column_config.NumberColumn("count", width="small"),
                                         "signature": st.column_config.TextColumn("pattern", width="large")})
         if s.get("categories"):
             st.dataframe(pd.DataFrame(s["categories"])[["category", "count", "error_count", "first_seen", "is_symptom"]],
-                         hide_index=True, use_container_width=True)
+                         hide_index=True, width="stretch")
 
 
 @st.fragment
@@ -344,7 +344,7 @@ def view_fix_plan(state: dict, prefix: str) -> None:
     head_l.markdown(f"#### ✅ Runbook checklist\n<span class='op-muted'>{escape(cb['title'])}</span>", unsafe_allow_html=True)
     head_r.download_button("Download checklist", cb["markdown"], file_name=f"{state.get('incident_id', 'incident')}-runbook.md",
                            mime="text/markdown", key=f"{prefix}-dl-book", on_click="ignore",
-                           icon=":material/download:", use_container_width=True)
+                           icon=":material/download:", width="stretch")
     checklist(cb, state.get("incident_id", "incident"), prefix)
     st.info(f"📣 Stakeholder update: {cb['communication_note']}")
 
@@ -356,7 +356,7 @@ def view_knowledge(k: dict) -> None:
             st.markdown(d["text"])
     st.markdown('<div class="op-section">Similar past incidents</div>', unsafe_allow_html=True)
     if k.get("similar_incidents"):
-        st.dataframe(pd.DataFrame(k["similar_incidents"]), hide_index=True, use_container_width=True)
+        st.dataframe(pd.DataFrame(k["similar_incidents"]), hide_index=True, width="stretch")
     else:
         st.caption("No earlier incidents with this root-cause category yet. OpsPilot remembers every analysis.")
 
@@ -413,7 +413,7 @@ def view_under_the_hood(state: dict) -> None:
             st.markdown('<div class="op-section">Agent trace</div>', unsafe_allow_html=True)
             df["mode"] = df["mode"].map(ui.mode_label)
             st.dataframe(df[["at", "agent", "mode", "model", "input_tokens", "output_tokens", "cost_usd", "duration_s", "detail"]],
-                         hide_index=True, use_container_width=True, height=320,
+                         hide_index=True, width="stretch", height=320,
                          column_config={"cost_usd": st.column_config.NumberColumn("cost", format="$%.5f"),
                                         "duration_s": st.column_config.NumberColumn("time", format="%.2fs"),
                                         "input_tokens": st.column_config.NumberColumn("in"),
@@ -424,7 +424,7 @@ def view_under_the_hood(state: dict) -> None:
             agg = df.groupby("agent", as_index=False, sort=False)["duration_s"].sum()
             st.altair_chart(alt.Chart(agg).mark_bar(cornerRadiusEnd=3, color="#4F8BF9").encode(
                 x=alt.X("duration_s:Q", title="seconds"), y=alt.Y("agent:N", sort="-x", title=None),
-                tooltip=["agent", "duration_s"]).properties(height=280), use_container_width=True)
+                tooltip=["agent", "duration_s"]).properties(height=280), width="stretch")
     if s.langsmith_enabled:
         st.markdown(f"🔎 Full traces in LangSmith project **{s.langsmith_project}**: https://smith.langchain.com")
 
@@ -433,7 +433,7 @@ def view_under_the_hood(state: dict) -> None:
     with sc1:
         if red["by_type"]:
             st.dataframe(pd.DataFrame([{"type": k, "count": v} for k, v in red["by_type"].items()]),
-                         hide_index=True, use_container_width=True)
+                         hide_index=True, width="stretch")
         else:
             st.caption("No sensitive values found in this log.")
     with sc2:
@@ -456,9 +456,9 @@ def approval_panel(prefix: str) -> None:
                               help=None if s.jira_enabled else "Jira isn't configured, so this will be skipped")
         want_slack = c3.toggle("Slack alert", value=True, key=f"{prefix}-want-slack",
                                help=None if s.slack_enabled else "Slack isn't configured, so this will be skipped")
-        approve = c4.button("Approve and send", type="primary", use_container_width=True, key=f"{prefix}-approve",
+        approve = c4.button("Approve and send", type="primary", width="stretch", key=f"{prefix}-approve",
                             disabled=not (want_jira or want_slack))
-        decline = c5.button("Decline", use_container_width=True, key=f"{prefix}-decline")
+        decline = c5.button("Decline", width="stretch", key=f"{prefix}-decline")
     if approve or decline:
         decision = {"jira": want_jira and approve, "slack": want_slack and approve, "by": "on-call engineer"}
         label = "Creating the Jira ticket and sending the Slack alert…" if approve else "Recording your decision…"
@@ -544,7 +544,7 @@ def landing() -> None:
                                 unsafe_allow_html=True)
                     st.button("Analyze", key=f"sample-{name}", on_click=request_sample, args=(name,),
                               type="primary" if name == "db_pool_exhaustion.log" else "secondary",
-                              use_container_width=True)
+                              width="stretch")
         st.caption("Tip: **Checkout outage** shows the whole flow, including the Jira ticket and Slack alert.")
 
 
@@ -579,8 +579,8 @@ def page_analyze() -> None:
                     f'<span class="op-muted">· {result.get("filename")} · {status}</span>', unsafe_allow_html=True)
         c2.download_button("Export postmortem", postmortem_markdown(result, total_cost(result)),
                            file_name=f"{result['incident_id']}-postmortem.md", mime="text/markdown",
-                           on_click="ignore", icon=":material/description:", use_container_width=True)
-        c3.button("New analysis", on_click=new_analysis, icon=":material/add:", use_container_width=True)
+                           on_click="ignore", icon=":material/description:", width="stretch")
+        c3.button("New analysis", on_click=new_analysis, icon=":material/add:", width="stretch")
     render_results(result, waiting, pipe_slot=pipe_slot, elapsed=ss["elapsed"].get(result["incident_id"]))
 
 
@@ -623,7 +623,7 @@ def page_history() -> None:
     )[["sev", "title", "category", "conf", "when", "jira_url", "slack", "cost_usd", "filename", "id"]]
     st.caption("Select a row to open its full report.")
     event = st.dataframe(
-        table, hide_index=True, use_container_width=True, on_select="rerun", selection_mode="single-row", key="hist-table",
+        table, hide_index=True, width="stretch", on_select="rerun", selection_mode="single-row", key="hist-table",
         column_config={
             "sev": st.column_config.TextColumn("Sev", width="small"),
             "title": st.column_config.TextColumn("Incident", width="large"),
@@ -643,7 +643,7 @@ def page_history() -> None:
             x=alt.X("incidents:Q", title=None, axis=alt.Axis(tickMinStep=1, format="d")),
             y=alt.Y("category:N", sort="-x", title=None),
             tooltip=["category", "incidents"]).properties(height=34 * len(by_cat) + 40),  # height includes the axes
-            use_container_width=True)
+            width="stretch")
         return
     incident_id = table.iloc[picked[0]]["id"]
     report = load_report(incident_id)
@@ -688,10 +688,10 @@ def page_evals() -> None:
             color=alt.Color("result:N", scale=alt.Scale(domain=["correct", "wrong"], range=["#34D399", "#F87171"]),
                             legend=alt.Legend(orient="top", title=None)),
             tooltip=["file", "expected", "predicted", "confidence"]).properties(height=36 * len(cases)),
-            use_container_width=True)
+            width="stretch")
     with right:
         st.dataframe(cases[["file", "expected", "predicted", "category_ok", "severity", "severity_ok", "evidence_lines", "seconds"]],
-                     hide_index=True, use_container_width=True, height=36 * len(cases) + 38,
+                     hide_index=True, width="stretch", height=36 * len(cases) + 38,
                      column_config={"category_ok": st.column_config.CheckboxColumn("cause ✓"),
                                     "severity_ok": st.column_config.CheckboxColumn("sev ✓"),
                                     "evidence_lines": st.column_config.NumberColumn("evidence"),
@@ -726,7 +726,7 @@ digraph G {
   gate -> disp [label="approved"]; gate -> fin [label="declined", style=dashed];
   disp -> fin;
 }
-""", use_container_width=True)
+""", width="stretch")
     cards = [
         ("🛡️ Safe by design", "Secrets are redacted before any AI sees the log. Log text is never followed as instructions. "
          "Invented evidence is removed. A human approves every external action."),
