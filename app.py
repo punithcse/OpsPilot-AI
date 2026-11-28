@@ -3,6 +3,10 @@ from __future__ import annotations
 
 import json
 import os
+import queue
+import threading
+import time
+from html import escape
 
 import streamlit as st
 
@@ -23,461 +27,697 @@ from config import (  # noqa: E402
     EVALS_DIR, FAST_MODEL_CHOICES, REASONING_MODEL_CHOICES, SAMPLE_LOGS_DIR, get_settings,
 )
 from orchestration.graph import (  # noqa: E402
-    AGENT_NODES, build_graph, is_waiting_for_approval, prepare_input, resume, total_cost, total_tokens,
+    build_graph, is_waiting_for_approval, prepare_input, resume, total_cost, total_tokens,
 )
 from rag import retriever  # noqa: E402
 from storage import history  # noqa: E402
+from ui import components as ui  # noqa: E402
+from ui.report import postmortem_markdown  # noqa: E402
+from ui.theme import CSS, LEVEL_COLORS, SEVERITY, SEVERITY_DOT, VIOLET  # noqa: E402
 
 MAX_BYTES = 20 * 1024 * 1024
-SEVERITY_COLOR = {"P1": "#FF4B4B", "P2": "#FF8C42", "P3": "#F5C518", "P4": "#9AA4B2"}
-LEVEL_COLORS = {"CRITICAL": "#B3001B", "ERROR": "#FF4B4B", "WARN": "#FFA62B", "INFO": "#5C6B80"}
-SAMPLES = {
-    "db_pool_exhaustion.log": "🛒 Checkout outage - DB connection pool exhaustion",
-    "k8s_oom_crashloop.log": "☸️ Recommendations down - OOMKilled / CrashLoop (JSON logs)",
-    "tls_cert_expiry.log": "🔐 Payments failing - expired partner TLS certificate",
-    "disk_full.log": "💾 Orders failing - disk full on database volume (key=value logs)",
-    "api_rate_limit.log": "📧 Emails failing - third-party API rate limiting",
-    "auth_failure_with_injection.log": "🛡️ Auth failures + prompt-injection attempt",
-    "bad_deploy_null_pointer.log": "🚢 Cart errors after release v3.8.0 - NullPointerException",
-    "redis_cache_outage.log": "🧠 Logins & carts failing - Redis cache outage",
-    "slow_query_missing_index.log": "🐢 Order history timing out - slow query after migration",
-    "healthy_service.log": "✅ Healthy service (no incident)",
+SAMPLES = {  # file -> (icon, title, subtitle)
+    "db_pool_exhaustion.log": ("🛒", "Checkout outage", "DB pool exhausted after a release"),
+    "k8s_oom_crashloop.log": ("☸️", "Pods crashing", "OOMKilled recommendations · JSON"),
+    "tls_cert_expiry.log": ("🔐", "Payments failing", "Expired partner TLS certificate"),
+    "disk_full.log": ("💾", "Orders failing", "Disk full · key=value logs"),
+    "api_rate_limit.log": ("📧", "Emails failing", "Third-party API rate limits"),
+    "auth_failure_with_injection.log": ("🛡️", "Auth failures", "Includes a prompt-injection attempt"),
+    "bad_deploy_null_pointer.log": ("🚢", "Cart errors", "NullPointerException after v3.8.0"),
+    "redis_cache_outage.log": ("🧠", "Logins failing", "Redis cache outage"),
+    "slow_query_missing_index.log": ("🐢", "Slow queries", "Missing index after a migration"),
+    "healthy_service.log": ("✅", "Healthy service", "Normal traffic, no incident"),
 }
 
-st.markdown("""
-<style>
-.block-container {padding-top: 1.6rem;}
-div[data-testid="stMetric"] {background: rgba(79,139,249,0.07); border: 1px solid rgba(79,139,249,0.25);
-    border-radius: 10px; padding: 10px 14px;}
-.op-hero h1 {margin-bottom: 0; font-size: 2.1rem;}
-.op-hero p {color: #9AA4B2; margin-top: 2px;}
-.op-badge {display:inline-block; padding:2px 10px; border-radius:999px; font-size:0.78rem; font-weight:600;
-    margin-right:6px; border:1px solid rgba(255,255,255,0.15);}
-.op-card {border:1px solid rgba(255,255,255,0.10); border-radius:12px; padding:14px 18px; margin-bottom:10px;
-    background: rgba(255,255,255,0.02);}
-</style>
-""", unsafe_allow_html=True)
+st.markdown(CSS, unsafe_allow_html=True)
 
 
-def badge(text: str, color: str = "#4F8BF9") -> str:
-    return f'<span class="op-badge" style="background:{color}22;color:{color};border-color:{color}66">{text}</span>'
-
-
+# ------------------------------------------------------------------ cached resources & data
 @st.cache_resource(show_spinner=False)
 def get_graph():
     return build_graph()
 
 
-@st.cache_resource(show_spinner="Loading runbook knowledge base (first run downloads a small embedding model)...")
+@st.cache_resource(show_spinner="Loading the runbook knowledge base (first start downloads a small embedding model)...")
 def warm_knowledge_base() -> str:
     return retriever.warm_up()
 
 
+@st.cache_data(ttl=120, show_spinner=False)
+def load_incidents() -> list[dict]:
+    return history.list_incidents(limit=200)
+
+
+@st.cache_data(show_spinner=False, max_entries=64)
+def load_report(incident_id: str) -> dict | None:
+    return history.get_incident_report(incident_id)
+
+
+@st.cache_data(show_spinner=False)
+def load_evals(mtime: float) -> dict:  # keyed on file mtime so a new run shows up immediately
+    return json.loads((EVALS_DIR / "results.json").read_text(encoding="utf-8"))
+
+
+def history_changed() -> None:
+    load_incidents.clear()
+    load_report.clear()
+
+
+def session() -> dict:
+    ss = st.session_state
+    ss.setdefault("costs", {})     # incident id -> AI cost (this browser session)
+    ss.setdefault("elapsed", {})   # incident id -> wall-clock analysis time
+    return ss
+
+
 # ------------------------------------------------------------------ sidebar
-def sidebar() -> dict:
+def sidebar():
     s = get_settings()
+    rag = warm_knowledge_base()
     with st.sidebar:
-        st.markdown("## 🛰️ OpsPilot AI")
-        st.caption("Multi-agent incident intelligence")
-        st.markdown("#### System status")
-        st.markdown(f"{'🟢' if s.llm_enabled else '🟡'} **LLM** - {'OpenRouter connected' if s.llm_enabled else 'heuristic mode (no API key)'}")
-        st.markdown(f"🟢 **RAG** - {warm_knowledge_base()}")
-        st.markdown(f"{'🟢' if s.langsmith_enabled else '⚪'} **LangSmith** - {'tracing on' if s.langsmith_enabled else 'off'}")
-        st.markdown(f"{'🟢' if s.jira_enabled else '⚪'} **Jira** - {'connected' if s.jira_enabled else 'preview only'}")
-        st.markdown(f"{'🟢' if s.slack_enabled else '⚪'} **Slack** - {'connected' if s.slack_enabled else 'preview only'}")
+        st.markdown('<p class="op-brand">🛰️ OpsPilot AI</p><p class="op-brand-sub">Multi-agent incident intelligence</p>',
+                    unsafe_allow_html=True)
+        on, off, warn = "#34D399", "#64748B", "#FBBF24"
+        st.markdown(ui.status_grid([
+            ("LLM", "OpenRouter" if s.llm_enabled else "rule-based mode", on if s.llm_enabled else warn),
+            ("RAG", "vector search" if "vector" in rag.lower() else "keyword", on if "vector" in rag.lower() else warn),
+            ("Jira", "connected" if s.jira_enabled else "preview only", on if s.jira_enabled else off),
+            ("Slack", "connected" if s.slack_enabled else "preview only", on if s.slack_enabled else off),
+            ("LangSmith", "tracing" if s.langsmith_enabled else "off", on if s.langsmith_enabled else off),
+            ("Guardrails", "redaction · HITL", on),
+        ]), unsafe_allow_html=True)
 
-        st.markdown("#### Models (cost-aware routing)")
-        fast_opts = list(dict.fromkeys([s.fast_model, *FAST_MODEL_CHOICES]))
-        reason_opts = list(dict.fromkeys([s.reasoning_model, *REASONING_MODEL_CHOICES]))
-        fast = st.selectbox("Fast model - triage & checklist", fast_opts, disabled=not s.llm_enabled)
-        reasoning = st.selectbox("Reasoning model - root cause & fixes", reason_opts, disabled=not s.llm_enabled)
-        st.caption("Parsing, grouping, redaction and retrieval run without an LLM. "
-                   "Identical prompts are served from cache at $0.")
-    return {"fast_model": fast, "reasoning_model": reasoning}
+        stats_slot = st.empty()  # filled at the end of the run, so it includes this run's cost
+
+        with st.expander("Model routing", icon=":material/tune:"):
+            fast_opts = list(dict.fromkeys([s.fast_model, *FAST_MODEL_CHOICES]))
+            reason_opts = list(dict.fromkeys([s.reasoning_model, *REASONING_MODEL_CHOICES]))
+            fast = st.selectbox("Fast model: triage and checklist", fast_opts, disabled=not s.llm_enabled)
+            reasoning = st.selectbox("Reasoning model: root cause and fixes", reason_opts, disabled=not s.llm_enabled)
+            st.caption("Parsing, grouping, redaction and retrieval run without an LLM. "
+                       "Identical prompts are answered from cache at $0.")
+        st.session_state["overrides"] = {"fast_model": fast, "reasoning_model": reasoning}
+    return stats_slot
 
 
-# ------------------------------------------------------------------ run graph
-def run_analysis(text: str, filename: str, overrides: dict) -> None:
+# ------------------------------------------------------------------ live analysis
+def run_analysis(text: str, filename: str, slot) -> bool:
+    """Runs the agent graph in a worker thread and animates the pipeline while it works."""
     graph = get_graph()
-    initial = prepare_input(text, filename, overrides)
-    config = {"configurable": {"thread_id": initial["incident_id"]}, "run_name": f"OpsPilot {initial['incident_id']}"}
-    with st.status("🤖 Agents are investigating the incident...", expanded=True) as status:
-        for entry in initial["trace"]:
-            status.write(f"🛡️ **{entry['agent']}** - {entry['detail']}")
-        for update in graph.stream(initial, config, stream_mode="updates"):
-            for node, payload in update.items():
+    initial = prepare_input(text, filename, st.session_state.get("overrides"))
+    incident_id = initial["incident_id"]
+    config = {"configurable": {"thread_id": incident_id}, "run_name": f"OpsPilot {incident_id}"}
+    events: queue.Queue = queue.Queue()
+
+    def worker() -> None:
+        try:
+            for update in graph.stream(initial, config, stream_mode="updates"):
+                events.put(("update", update))
+        except Exception as exc:  # surfaced in the UI below
+            events.put(("error", exc))
+        finally:
+            events.put(("done", None))
+
+    pipe = ui.Pipeline()
+    for entry in initial["trace"]:
+        pipe.apply(entry)
+    with slot.container():
+        head, chips, feed = st.empty(), st.empty(), st.empty()
+    started = time.perf_counter()
+    threading.Thread(target=worker, daemon=True).start()
+
+    last_chips, error, finished = "", None, False
+    while not finished:
+        try:
+            kind, payload = events.get(timeout=0.2)
+        except queue.Empty:
+            kind, payload = "tick", None
+        if kind == "update":
+            for node, data in payload.items():
                 if node == "__interrupt__":
-                    status.write("⏸️ **Human Approval Gate** - waiting for your decision on Jira & Slack")
-                    continue
-                entries = payload.get("trace", []) if isinstance(payload, dict) else []
-                for entry in entries:
-                    status.write(f"✅ **{entry['agent']}** - {entry['detail']}  `{entry['mode']}` · {entry['duration_s']}s")
-                if not entries:
-                    status.write(f"✅ **{AGENT_NODES.get(node, node)}**")
-        status.update(label="Investigation complete", state="complete", expanded=False)
-    st.session_state["config"] = config
-    st.session_state["result"] = graph.get_state(config).values
+                    pipe.waiting_for_human()
+                elif node == "finalize" and not st.session_state.get("_incident_seen"):
+                    pipe.skip_rest()
+                for entry in (data.get("trace", []) if isinstance(data, dict) else []):
+                    pipe.apply(entry)
+                if node == "log_intelligence" and isinstance(data, dict):
+                    st.session_state["_incident_seen"] = bool((data.get("triage") or {}).get("is_incident"))
+        elif kind == "error":
+            error = payload
+        elif kind == "done":
+            finished = True
+        elapsed = time.perf_counter() - started
+        head.markdown(ui.pipeline_head("Agents are investigating…" if not finished else "Investigation complete",
+                                       f"{elapsed:.1f}s"), unsafe_allow_html=True)
+        html = pipe.chips_html(running=not finished)
+        if html != last_chips:  # only re-render chips on change so the animations stay smooth
+            chips.markdown(html, unsafe_allow_html=True)
+            feed.markdown(pipe.feed_html(), unsafe_allow_html=True)
+            last_chips = html
+    st.session_state.pop("_incident_seen", None)
+
+    if error is not None:
+        slot.error(f"The analysis stopped unexpectedly: {type(error).__name__}: {str(error)[:300]}")
+        return False
+    ss = session()
+    result = graph.get_state(config).values
+    ss["config"], ss["result"] = config, result
+    ss["elapsed"][incident_id] = time.perf_counter() - started
+    ss["costs"][incident_id] = total_cost(result)
+    history_changed()
+    return True
+
+
+def request_run(text: str, name: str) -> None:
+    st.session_state["run_request"] = (text, name)
+
+
+def request_sample(name: str) -> None:
+    request_run((SAMPLE_LOGS_DIR / name).read_text(encoding="utf-8"), name)
+
+
+def request_upload() -> None:
+    up = st.session_state.get("upload")
+    if up is None:
+        st.session_state["input_error"] = "Choose a log file first."
+        return
+    data = up.getvalue()
+    if len(data) > MAX_BYTES:
+        st.session_state["input_error"] = "That file is larger than 20 MB. Upload an excerpt around the incident window."
+    elif not data.strip():
+        st.session_state["input_error"] = "That file is empty."
+    else:
+        request_run(data.decode("utf-8", errors="replace"), up.name)
+
+
+def request_paste() -> None:
+    text = st.session_state.get("pasted", "")
+    if len(text.strip().splitlines()) < 2:
+        st.session_state["input_error"] = "Paste at least a few log lines."
+    else:
+        request_run(text, "pasted-logs.log")
+
+
+def new_analysis() -> None:
+    for k in ("result", "config"):
+        st.session_state.pop(k, None)
 
 
 # ------------------------------------------------------------------ result views
-def kpis(state: dict) -> None:
-    s, t = state["summary"], state["triage"]
-    rc = state.get("root_cause") or {}
-    lc = s["level_counts"]
-    cols = st.columns(6)
-    cols[0].metric("Log events", f"{s['total_lines']:,}")
-    cols[1].metric("Errors", f"{lc['CRITICAL'] + lc['ERROR']:,}")
-    cols[2].metric("Warnings", f"{lc['WARN']:,}")
-    cols[3].metric("Severity", t["severity"])
-    cols[4].metric("RCA confidence", f"{rc['confidence']:.0%}" if rc else "-")
-    cols[5].metric("AI cost", f"${total_cost(state):.4f}", f"{total_tokens(state):,} tokens", delta_color="off")
+def timeline_chart(summary: dict) -> None:
+    rows = summary.get("timeline") or []
+    if not rows:
+        st.caption("No timestamps found, so there is no timeline for this log.")
+        return
+    df = pd.DataFrame(rows).melt(id_vars="minute", var_name="level", value_name="events")
+    df = df[df["events"] > 0]
+    minutes = {r["minute"] for r in rows}
+    x = alt.X("minute:O", title=None, sort=sorted(minutes),
+              axis=alt.Axis(labelExpr="substring(datum.value, 11, 16)", labelAngle=0, labelOverlap=True))
+    bars = alt.Chart(df).mark_bar(cornerRadiusTopLeft=2, cornerRadiusTopRight=2).encode(
+        x=x, y=alt.Y("events:Q", title=None),
+        color=alt.Color("level:N", scale=alt.Scale(domain=list(LEVEL_COLORS), range=list(LEVEL_COLORS.values())),
+                        legend=alt.Legend(orient="top", title=None)),
+        tooltip=["minute", "level", "events"])
+    layers = [bars]
+    marks = []
+    for c in (summary.get("change_events") or [])[:3]:
+        if c.get("timestamp") and c["timestamp"][:16] in minutes:
+            marks.append({"minute": c["timestamp"][:16], "label": "change", "color": VIOLET, "msg": c["message"][:120]})
+    first_err = next((r["minute"] for r in rows if r.get("ERROR", 0) + r.get("CRITICAL", 0) > 0), None)
+    if first_err:
+        marks.append({"minute": first_err, "label": "first error", "color": "#F87171", "msg": "First ERROR/CRITICAL event"})
+    for i, m in enumerate(marks):
+        mdf = pd.DataFrame([m])
+        layers.append(alt.Chart(mdf).mark_rule(strokeDash=[5, 3], strokeWidth=2, color=m["color"])
+                      .encode(x=x, tooltip=["label", "msg"]))
+        layers.append(alt.Chart(mdf).mark_text(align="left", dx=5, fontSize=11, fontWeight="bold", color=m["color"])
+                      .encode(x=x, y=alt.value(8 + 14 * i), text="label"))  # stagger so labels never overlap
+    st.altair_chart(alt.layer(*layers).properties(height=230), use_container_width=True)
 
 
-def view_overview(state: dict) -> None:
-    s, t = state["summary"], state["triage"]
-    st.markdown(f"### {t['incident_title']}")
-    st.markdown(badge(t["severity"], SEVERITY_COLOR.get(t["severity"], "#4F8BF9"))
-                + "".join(badge(x, "#4F8BF9") for x in (t.get("affected_services") or [])[:6]), unsafe_allow_html=True)
-    st.write(t["summary"])
-    if t.get("business_impact"):
-        st.info(f"**Business impact:** {t['business_impact']}")
-    if t.get("key_signals"):
-        st.markdown("**Key signals**")
-        for sig in t["key_signals"]:
-            st.markdown(f"- {sig}")
+def view_evidence(state: dict) -> None:
+    s, rc = state["summary"], state["root_cause"]
+    st.markdown('<div class="op-section">Timeline</div>', unsafe_allow_html=True)
+    timeline_chart(s)
 
-    if s["timeline"]:
-        df = pd.DataFrame(s["timeline"]).melt(id_vars="minute", var_name="level", value_name="events")
-        df = df[df["events"] > 0]
-        chart = alt.Chart(df).mark_bar().encode(
-            x=alt.X("minute:N", title="Minute", axis=alt.Axis(labelAngle=-45, labelOverlap=True)),
-            y=alt.Y("events:Q", title="Events"),
-            color=alt.Color("level:N", scale=alt.Scale(domain=list(LEVEL_COLORS), range=list(LEVEL_COLORS.values()))),
-            tooltip=["minute", "level", "events"],
-        ).properties(height=260, title="Incident timeline (events per minute)")
-        st.altair_chart(chart, use_container_width=True)
+    left, right = st.columns([3, 2], gap="large")
+    with left:
+        st.markdown('<div class="op-section">Evidence from the logs</div>', unsafe_allow_html=True)
+        if rc.get("evidence"):
+            change_lines = {c["line"] for c in s.get("change_events") or []}
+            st.markdown(ui.evidence_html(rc["evidence"], change_lines), unsafe_allow_html=True)
+        else:
+            st.caption("No verified evidence lines.")
+        if rc.get("evidence_dropped"):
+            st.caption(f"🛡️ The guardrail removed {rc['evidence_dropped']} citation(s) that did not match real log lines.")
+    with right:
+        st.markdown('<div class="op-section">How the agent reasoned</div>', unsafe_allow_html=True)
+        st.write(rc.get("reasoning", "-"))
+        st.markdown('<div class="op-section">Symptoms, not the cause</div>', unsafe_allow_html=True)
+        st.markdown("\n".join(f"- {x}" for x in rc.get("symptoms") or ["-"]))
+        st.markdown('<div class="op-section">Contributing factors</div>', unsafe_allow_html=True)
+        st.markdown("\n".join(f"- {x}" for x in rc.get("contributing_factors") or ["-"]))
+        if rc.get("alternative_hypotheses"):
+            with st.expander("Alternative hypotheses considered"):
+                for a in rc["alternative_hypotheses"]:
+                    st.markdown(f"- **{a['hypothesis']}**: {a['why_less_likely']}")
 
-    c1, c2 = st.columns(2)
+    with st.expander(f"Error patterns ({s.get('unique_signatures', 0)} found, similar messages grouped)"):
+        if s.get("signatures"):
+            st.dataframe(pd.DataFrame(s["signatures"])[["level", "category", "count", "first_seen", "services", "signature"]],
+                         hide_index=True, use_container_width=True,
+                         column_config={"count": st.column_config.NumberColumn("count", width="small"),
+                                        "signature": st.column_config.TextColumn("pattern", width="large")})
+        if s.get("categories"):
+            st.dataframe(pd.DataFrame(s["categories"])[["category", "count", "error_count", "first_seen", "is_symptom"]],
+                         hide_index=True, use_container_width=True)
+
+
+@st.fragment
+def checklist(cb: dict, incident_id: str, prefix: str) -> None:
+    progress = st.empty()
+    phases = cb.get("phases") or []
+    keys: list[str] = []
+    for pi, phase in enumerate(phases):
+        with st.container(border=True):
+            st.markdown(f'<div class="op-section" style="margin:0">{pi + 1}. {phase["name"]}</div>', unsafe_allow_html=True)
+            for si, step in enumerate(phase["steps"]):
+                key = f"{prefix}-chk-{incident_id}-{pi}-{si}"
+                keys.append(key)
+                st.checkbox(step, key=key)
+    done = sum(bool(st.session_state.get(k)) for k in keys)
+    progress.progress(done / max(len(keys), 1), text=f"{done} of {len(keys)} steps done")
+
+
+def view_fix_plan(state: dict, prefix: str) -> None:
+    plan, cb = state["remediation"], state["cookbook"]
+    groups = [("immediate", "Do now", "#F87171"), ("short-term", "Next", "#FBBF24"), ("long-term", "Later", "#4F8BF9")]
+    risk_color = {"low": "#34D399", "medium": "#FBBF24", "high": "#F87171"}
+    n = 0
+    for prio, heading, color in groups:
+        recs = [r for r in plan["recommendations"] if r["priority"] == prio]
+        if not recs:
+            continue
+        st.markdown(f'<div class="op-section" style="color:{color}">{heading}</div>', unsafe_allow_html=True)
+        for r in recs:
+            n += 1
+            with st.container(border=True):
+                st.markdown(f"**{n}. {r['title']}** &nbsp;" + ui.pill(f"risk: {r['risk']}", risk_color.get(r["risk"], "#94A3B8")),
+                            unsafe_allow_html=True)
+                st.write(r["action"])
+                st.caption(f"Why: {r['rationale']}  ·  Source: {r['source']}")
+                if r.get("commands"):
+                    st.code("\n".join(r["commands"]), language="bash")
+    st.caption("⚠️ Commands are suggestions for a human operator. OpsPilot never changes infrastructure itself.")
+
+    c1, c2 = st.columns(2, gap="large")
     with c1:
-        st.markdown("**Problem events by category**")
-        if s["categories"]:
-            cat_df = pd.DataFrame(s["categories"])[["category", "count", "error_count", "first_seen", "is_symptom"]]
-            st.dataframe(cat_df, hide_index=True, use_container_width=True)
+        st.markdown('<div class="op-section">Rollback plan</div>', unsafe_allow_html=True)
+        st.write(plan.get("rollback_plan", "-"))
     with c2:
-        st.markdown("**Problem events by service**")
-        if s["services"]:
-            st.bar_chart(pd.Series(s["services"], name="events"), horizontal=True, height=220)
-    st.markdown("**Top error signatures** (similar messages grouped)")
-    if s["signatures"]:
-        st.dataframe(pd.DataFrame(s["signatures"])[["level", "category", "count", "first_seen", "services", "signature"]],
-                     hide_index=True, use_container_width=True)
+        st.markdown('<div class="op-section">How to verify recovery</div>', unsafe_allow_html=True)
+        st.markdown("\n".join(f"- {v}" for v in plan.get("verification_steps", [])) or "-")
 
-
-def view_root_cause(rc: dict) -> None:
-    st.markdown(f'<div class="op-card"><h4 style="margin-top:0">🎯 {rc["category_label"]}</h4>{rc["root_cause"]}</div>',
-                unsafe_allow_html=True)
-    st.progress(min(max(rc["confidence"], 0.0), 1.0), text=f"Confidence {rc['confidence']:.0%}")
-    if rc.get("needs_human_review"):
-        st.warning("Low confidence - a human should confirm this root cause before acting.")
-    if rc.get("evidence_dropped"):
-        st.caption(f"🛡️ Guardrail removed {rc['evidence_dropped']} citation(s) that did not match real log lines.")
-    st.markdown("**Reasoning**")
-    st.write(rc["reasoning"])
-    st.markdown("**Evidence from the logs**")
-    if rc["evidence"]:
-        st.dataframe(pd.DataFrame(rc["evidence"])[["line", "log", "explanation"]], hide_index=True, use_container_width=True)
-    else:
-        st.caption("No verified evidence lines.")
-    c1, c2 = st.columns(2)
-    with c1:
-        st.markdown("**Symptoms (not the root cause)**")
-        for x in rc.get("symptoms") or ["-"]:
-            st.markdown(f"- {x}")
-    with c2:
-        st.markdown("**Contributing factors**")
-        for x in rc.get("contributing_factors") or ["-"]:
-            st.markdown(f"- {x}")
-    if rc.get("alternative_hypotheses"):
-        st.markdown("**Alternative hypotheses considered**")
-        for alt_h in rc["alternative_hypotheses"]:
-            st.markdown(f"- **{alt_h['hypothesis']}** - {alt_h['why_less_likely']}")
+    st.divider()
+    head_l, head_r = st.columns([3, 1], vertical_alignment="center")
+    head_l.markdown(f"#### ✅ Runbook checklist\n<span class='op-muted'>{escape(cb['title'])}</span>", unsafe_allow_html=True)
+    head_r.download_button("Download checklist", cb["markdown"], file_name=f"{state.get('incident_id', 'incident')}-runbook.md",
+                           mime="text/markdown", key=f"{prefix}-dl-book", on_click="ignore",
+                           icon=":material/download:", use_container_width=True)
+    checklist(cb, state.get("incident_id", "incident"), prefix)
+    st.info(f"📣 Stakeholder update: {cb['communication_note']}")
 
 
 def view_knowledge(k: dict) -> None:
-    st.caption(f"Retrieval backend: **{k['backend']}** · query: _{k['query'][:200]}_")
+    st.caption(f"Retrieval: **{k['backend']}** · query: _{k['query'][:160]}_")
     for d in k["documents"]:
-        with st.expander(f"📘 {d['title']} - `{d['source']}` · relevance {d['score']}"):
+        with st.expander(f"📘 {d['title']}  ·  `{d['source']}`  ·  relevance {d['score']}"):
             st.markdown(d["text"])
-    st.markdown("**Similar past incidents (incident memory)**")
+    st.markdown('<div class="op-section">Similar past incidents</div>', unsafe_allow_html=True)
     if k.get("similar_incidents"):
         st.dataframe(pd.DataFrame(k["similar_incidents"]), hide_index=True, use_container_width=True)
     else:
-        st.caption("No earlier incidents with this root-cause category yet.")
+        st.caption("No earlier incidents with this root-cause category yet. OpsPilot remembers every analysis.")
 
 
-def view_remediation(plan: dict) -> None:
-    prio_color = {"immediate": "#FF4B4B", "short-term": "#FFA62B", "long-term": "#4F8BF9"}
-    risk_color = {"low": "#2ECC71", "medium": "#FFA62B", "high": "#FF4B4B"}
-    for i, r in enumerate(plan["recommendations"], 1):
-        with st.container(border=True):
-            st.markdown(f"**{i}. {r['title']}**  " + badge(r["priority"], prio_color.get(r["priority"], "#4F8BF9"))
-                        + badge(f"risk: {r['risk']}", risk_color.get(r["risk"], "#9AA4B2")), unsafe_allow_html=True)
-            st.write(r["action"])
-            st.caption(f"Why: {r['rationale']}  ·  Source: {r['source']}")
-            if r.get("commands"):
-                st.code("\n".join(r["commands"]), language="bash")
-    st.caption("⚠️ Commands are suggestions for a human operator. OpsPilot never executes infrastructure changes.")
-    c1, c2 = st.columns(2)
-    with c1:
-        st.markdown("**Rollback plan**")
-        st.write(plan.get("rollback_plan", "-"))
-    with c2:
-        st.markdown("**How to verify recovery**")
-        for v in plan.get("verification_steps", []):
-            st.markdown(f"- {v}")
-
-
-def view_cookbook(cb: dict, incident_id: str, prefix: str) -> None:
-    st.markdown(f"### {cb['title']}")
-    cols = st.columns(len(cb["phases"]) or 1)
-    for col, (pi, phase) in zip(cols, enumerate(cb["phases"])):
-        with col:
-            st.markdown(f"**{phase['name']}**")
-            for si, step in enumerate(phase["steps"]):
-                st.checkbox(step, key=f"{prefix}-chk-{incident_id}-{pi}-{si}")
-    st.info(f"📣 Stakeholder update: {cb['communication_note']}")
-    st.download_button("⬇️ Download runbook (Markdown)", cb["markdown"], file_name=f"{incident_id}-runbook.md",
-                       mime="text/markdown", key=f"{prefix}-dl-{incident_id}")
-
-
-def slack_preview(payload: dict) -> None:
-    for block in payload.get("blocks", []):
-        if block["type"] == "header":
-            st.markdown(f"**{block['text']['text']}**")
-        elif block["type"] == "section" and "text" in block:
-            st.markdown(block["text"]["text"].replace("\n- ", "\n• "))
-        elif block["type"] == "section" and "fields" in block:
-            cols = st.columns(len(block["fields"]))
-            for c, f in zip(cols, block["fields"]):
-                c.markdown(f["text"].replace("*", "**", 2))
-        elif block["type"] == "context":
-            st.caption(block["elements"][0]["text"])
-
-
-def view_actions(state: dict, waiting: bool, readonly: bool, prefix: str) -> None:
-    s = get_settings()
-    c1, c2 = st.columns(2)
+def view_integrations(state: dict, waiting: bool) -> None:
+    if waiting:
+        st.info("These are drafts. Nothing is sent until you approve it in the incident brief above.", icon="✋")
+    jr, sr = state.get("jira_result") or {}, state.get("slack_result") or {}
+    for res, name in ((jr, "Jira"), (sr, "Slack")):
+        if res.get("status") == "error":
+            st.error(f"{name}: {res.get('reason')}")
+        elif res.get("status") == "skipped":
+            st.caption(f"{name}: {res.get('reason')}")
+    with st.container(key="wrap-integrations"):  # side by side when wide, stacked when narrow (CSS)
+        c1, c2 = st.columns(2, gap="large")
     with c1:
         st.markdown("#### 🎫 Jira ticket")
         d = state["jira_draft"]
         with st.container(border=True):
+            if jr.get("status") == "created":
+                st.success(f"Created [{jr['key']}]({jr['url']})")
             st.markdown(f"**{d['summary']}**")
-            st.markdown(badge(f"priority: {d['priority']}", "#FF8C42") + "".join(badge(l, "#9AA4B2") for l in d["labels"]),
+            st.markdown(ui.pill(f"priority: {d['priority']}", "#FB923C") + "".join(ui.pill(l, "#94A3B8") for l in d["labels"]),
                         unsafe_allow_html=True)
             for heading, body in d["sections"][:4]:
                 st.markdown(f"**{heading}**")
                 if isinstance(body, list):
-                    for b in body[:5]:
-                        st.markdown(f"- {b}")
+                    st.markdown("\n".join(f"- {b}" for b in body[:5]))
                 else:
                     st.write(body)
     with c2:
         st.markdown("#### 💬 Slack alert")
         with st.container(border=True):
-            slack_preview(state["slack_draft"])
-
-    if waiting and not readonly:
-        st.markdown("#### ✋ Human approval required")
-        st.caption("Nothing is sent outside OpsPilot until you approve it.")
-        a1, a2 = st.columns(2)
-        want_jira = a1.checkbox("Create Jira ticket", value=True, key=f"{prefix}-want-jira",
-                                help=None if s.jira_enabled else "Jira not configured - the action will be skipped")
-        want_slack = a2.checkbox("Send Slack alert", value=True, key=f"{prefix}-want-slack",
-                                 help=None if s.slack_enabled else "Slack not configured - the action will be skipped")
-        if not (s.jira_enabled and s.slack_enabled):
-            st.caption("Integrations that are not configured are shown as previews and will be reported as skipped.")
-        b1, b2, _ = st.columns([1, 1, 3])
-        if b1.button("✅ Approve & execute", type="primary", use_container_width=True, key=f"{prefix}-approve"):
-            with st.spinner("Executing approved actions..."):
-                st.session_state["result"] = resume(get_graph(), st.session_state["config"],
-                                                    {"jira": want_jira, "slack": want_slack})
-            st.rerun()
-        if b2.button("Decline", use_container_width=True, key=f"{prefix}-decline"):
-            st.session_state["result"] = resume(get_graph(), st.session_state["config"], {"jira": False, "slack": False})
-            st.rerun()
-        return
-
-    st.markdown("#### Action results")
-    approval = state.get("approval") or {}
-    if not approval:
-        st.caption("No approval decision recorded.")
-        return
-    jr, sr = state.get("jira_result"), state.get("slack_result")
-    if jr:
-        if jr.get("status") == "created":
-            st.success(f"Jira ticket created: [{jr['key']}]({jr['url']})")
-        elif jr.get("status") == "skipped":
-            st.info(f"Jira: {jr['reason']}")
-        else:
-            st.error(f"Jira: {jr.get('reason')}")
-    if sr:
-        if sr.get("status") == "sent":
-            st.success("Slack alert sent.")
-        elif sr.get("status") == "skipped":
-            st.info(f"Slack: {sr['reason']}")
-        else:
-            st.error(f"Slack: {sr.get('reason')}")
-    if not (approval.get("jira") or approval.get("slack")):
-        st.info("External actions were declined.")
+            if sr.get("status") == "sent":
+                st.success("Sent to Slack")
+            st.markdown(ui.slack_html(state["slack_draft"]), unsafe_allow_html=True)
+            st.caption("Preview of the message as it will appear in Slack.")
 
 
-def view_trace(state: dict) -> None:
+def view_under_the_hood(state: dict) -> None:
     s = get_settings()
     trace = state.get("trace", [])
+    red = state.get("redaction") or {"total": 0, "by_type": {}}
+    c = st.columns(4)
+    c[0].metric("Total tokens", f"{total_tokens(state):,}")
+    c[1].metric("AI cost", f"${total_cost(state):.4f}")
+    c[2].metric("Answers from cache", sum(1 for t in trace if t.get("mode") == "llm (cached)"))
+    c[3].metric("Secrets redacted", red["total"])
+
     if trace:
-        df = pd.DataFrame(trace)[["at", "agent", "status", "mode", "model", "input_tokens", "output_tokens",
-                                  "cost_usd", "duration_s", "detail"]]
-        st.dataframe(df, hide_index=True, use_container_width=True)
-    c1, c2, c3 = st.columns(3)
-    c1.metric("Total tokens", f"{total_tokens(state):,}")
-    c2.metric("Total cost", f"${total_cost(state):.4f}")
-    c3.metric("LLM calls served from cache", sum(1 for t in trace if t.get("mode") == "llm (cached)"))
+        df = pd.DataFrame(trace)
+        left, right = st.columns([3, 2], gap="large")
+        with left:
+            st.markdown('<div class="op-section">Agent trace</div>', unsafe_allow_html=True)
+            df["mode"] = df["mode"].map(ui.mode_label)
+            st.dataframe(df[["at", "agent", "mode", "model", "input_tokens", "output_tokens", "cost_usd", "duration_s", "detail"]],
+                         hide_index=True, use_container_width=True, height=320,
+                         column_config={"cost_usd": st.column_config.NumberColumn("cost", format="$%.5f"),
+                                        "duration_s": st.column_config.NumberColumn("time", format="%.2fs"),
+                                        "input_tokens": st.column_config.NumberColumn("in"),
+                                        "output_tokens": st.column_config.NumberColumn("out"),
+                                        "detail": st.column_config.TextColumn("detail", width="large")})
+        with right:
+            st.markdown('<div class="op-section">Time per agent</div>', unsafe_allow_html=True)
+            agg = df.groupby("agent", as_index=False, sort=False)["duration_s"].sum()
+            st.altair_chart(alt.Chart(agg).mark_bar(cornerRadiusEnd=3, color="#4F8BF9").encode(
+                x=alt.X("duration_s:Q", title="seconds"), y=alt.Y("agent:N", sort="-x", title=None),
+                tooltip=["agent", "duration_s"]).properties(height=280), use_container_width=True)
     if s.langsmith_enabled:
         st.markdown(f"🔎 Full traces in LangSmith project **{s.langsmith_project}**: https://smith.langchain.com")
 
-
-def view_security(state: dict) -> None:
-    red = state.get("redaction") or {"total": 0, "by_type": {}}
-    st.metric("Sensitive values redacted before AI processing", red["total"])
-    if red["by_type"]:
-        st.dataframe(pd.DataFrame([{"type": k, "count": v} for k, v in red["by_type"].items()]),
-                     hide_index=True, use_container_width=True)
-    st.markdown("""
-- **Redaction first:** secrets, tokens, passwords, emails, IPs and card numbers are masked *before* the log enters the agent graph - nothing sensitive reaches the LLM, Jira or Slack.
-- **Prompt-injection defence:** every agent treats log text as untrusted data and never follows instructions inside it.
-- **Hallucination guardrail:** root-cause evidence is checked against real log line numbers; unverifiable citations are removed and confidence is reduced.
-- **Human in the loop:** Jira tickets and Slack alerts require explicit approval (LangGraph interrupt).
-- **No auto-remediation:** commands are suggestions only; OpsPilot never touches infrastructure.
+    st.markdown('<div class="op-section">Security and safety</div>', unsafe_allow_html=True)
+    sc1, sc2 = st.columns([2, 3], gap="large")
+    with sc1:
+        if red["by_type"]:
+            st.dataframe(pd.DataFrame([{"type": k, "count": v} for k, v in red["by_type"].items()]),
+                         hide_index=True, use_container_width=True)
+        else:
+            st.caption("No sensitive values found in this log.")
+    with sc2:
+        st.markdown("""
+- **Redaction first:** secrets, tokens, passwords, emails, IPs and card numbers are masked before the log reaches any agent, the LLM, Jira or Slack.
+- **Prompt-injection defence:** log text is treated as untrusted data and never followed as instructions.
+- **Hallucination guardrail:** cited log lines are checked against the real file; invented ones are removed and confidence is lowered.
+- **Human in the loop:** Jira and Slack need explicit approval (LangGraph interrupt). Commands are never executed.
 """)
 
 
-def render_results(state: dict, waiting: bool, readonly: bool = False, prefix: str = "live") -> None:
-    kpis(state)
+@st.fragment
+def approval_panel(prefix: str) -> None:
+    s = get_settings()
+    with st.container(border=True):
+        c1, c2, c3, c4, c5 = st.columns([3.1, 1.25, 1.25, 1.5, 1], vertical_alignment="center")
+        c1.markdown("**✋ Your approval is needed**<br><span class='op-muted' style='font-size:.85rem'>"
+                    "Nothing leaves OpsPilot until you approve it.</span>", unsafe_allow_html=True)
+        want_jira = c2.toggle("Jira ticket", value=True, key=f"{prefix}-want-jira",
+                              help=None if s.jira_enabled else "Jira isn't configured, so this will be skipped")
+        want_slack = c3.toggle("Slack alert", value=True, key=f"{prefix}-want-slack",
+                               help=None if s.slack_enabled else "Slack isn't configured, so this will be skipped")
+        approve = c4.button("Approve and send", type="primary", use_container_width=True, key=f"{prefix}-approve",
+                            disabled=not (want_jira or want_slack))
+        decline = c5.button("Decline", use_container_width=True, key=f"{prefix}-decline")
+    if approve or decline:
+        decision = {"jira": want_jira and approve, "slack": want_slack and approve, "by": "on-call engineer"}
+        label = "Creating the Jira ticket and sending the Slack alert…" if approve else "Recording your decision…"
+        with st.spinner(label):
+            ss = session()
+            ss["result"] = resume(get_graph(), ss["config"], decision)
+            ss["costs"][ss["result"]["incident_id"]] = total_cost(ss["result"])
+        history_changed()
+        st.rerun()
+
+
+def render_results(state: dict, waiting: bool, *, readonly: bool = False, prefix: str = "live",
+                   pipe_slot=None, elapsed: float | None = None) -> None:
+    pipe = ui.pipeline_from_state(state, waiting)
+    title = ("Waiting for your approval" if waiting else
+             "Investigation complete" if state["triage"].get("is_incident") else "Checked: no incident")
+    took = f"{elapsed:.1f}s · " if elapsed is not None else ""
+    pipe_html = ui.pipeline_head(title, f"{took}{len(state.get('trace', []))} steps") + pipe.chips_html(running=False)
+    (pipe_slot or st).markdown(pipe_html, unsafe_allow_html=True)
+
+    rca_mode = next((ui.mode_label(t.get("mode")) for t in state.get("trace", []) if t.get("agent") == "Root Cause Agent"), "-")
+    st.markdown(ui.brief_html(state, elapsed, total_cost(state), rca_mode), unsafe_allow_html=True)
+    if waiting and not readonly:
+        approval_panel(prefix)
+
     if not state["triage"].get("is_incident"):
-        st.success(f"✅ {state['triage']['summary']}")
-        view_overview(state)
+        timeline_chart(state["summary"])
         return
-    tabs = st.tabs(["📊 Overview", "🎯 Root cause", "📚 Knowledge (RAG)", "🛠️ Remediation", "✅ Runbook checklist",
-                    "🎫 Jira & Slack" + (" ⏸️" if waiting and not readonly else ""), "🧠 Agent trace", "🛡️ Security"])
+
+    tabs = st.tabs(["🎯 Evidence", "🛠️ Fix plan", "📚 Knowledge", "🎫 Jira & Slack", "🧠 Under the hood"])
     with tabs[0]:
-        view_overview(state)
+        view_evidence(state)
     with tabs[1]:
-        view_root_cause(state["root_cause"])
+        view_fix_plan(state, prefix)
     with tabs[2]:
         view_knowledge(state["knowledge"])
     with tabs[3]:
-        view_remediation(state["remediation"])
+        view_integrations(state, waiting and not readonly)
     with tabs[4]:
-        view_cookbook(state["cookbook"], state.get("incident_id", "incident"), prefix)
-    with tabs[5]:
-        view_actions(state, waiting, readonly, prefix)
-    with tabs[6]:
-        view_trace(state)
-    with tabs[7]:
-        view_security(state)
+        view_under_the_hood(state)
 
 
 # ------------------------------------------------------------------ pages
-def page_analyze(overrides: dict) -> None:
-    left, right = st.columns([3, 2])
-    with left:
-        uploaded = st.file_uploader("Upload application / infrastructure logs", type=["log", "txt", "json", "jsonl"],
-                                    help="Plain text, key=value or JSON-lines logs, up to 20 MB")
-    with right:
-        sample = st.selectbox("...or try a sample incident", ["-"] + list(SAMPLES), format_func=lambda x: SAMPLES.get(x, "-"))
+def landing() -> None:
+    st.markdown("""
+<div class="op-hero op-fade">
+  <h1>From raw logs to root cause in seconds</h1>
+  <p>Seven AI agents read your logs, find the root cause with evidence, plan the fix, and draft the Jira ticket and Slack alert. You approve what gets sent.</p>
+</div>
+<div class="op-steps op-fade">
+  <div class="op-step"><span class="op-num">1</span><b>Give it logs</b><span>Pick a sample, upload a file or paste lines. Secrets are redacted first.</span></div>
+  <div class="op-step"><span class="op-num">2</span><b>Agents investigate</b><span>Triage, root cause, runbook search, remediation and a checklist.</span></div>
+  <div class="op-step"><span class="op-num">3</span><b>You approve</b><span>One click creates the Jira ticket and sends the Slack alert.</span></div>
+</div>""", unsafe_allow_html=True)
 
-    text, name = None, None
-    if uploaded is not None:
-        data = uploaded.getvalue()
-        if len(data) > MAX_BYTES:
-            st.error("File is larger than 20 MB. Upload a smaller excerpt around the incident window.")
+    source = st.segmented_control("Source", ["Sample incidents", "Upload a file", "Paste logs"], default="Sample incidents",
+                                  key="source", label_visibility="collapsed")
+    err = st.session_state.pop("input_error", None)
+    if err:
+        st.error(err)
+
+    if source == "Upload a file":
+        st.file_uploader("Log file", type=["log", "txt", "json", "jsonl"], key="upload",
+                         help="Plain text, key=value or JSON-lines logs, up to 20 MB")
+        up = st.session_state.get("upload")
+        if up is not None:
+            lines = up.getvalue().decode("utf-8", errors="replace").splitlines()
+            with st.expander(f"Preview: {up.name} ({len(lines):,} lines)"):
+                st.code("\n".join(lines[:30]), language="log")
+        st.button("Analyze file", type="primary", icon=":material/rocket_launch:", on_click=request_upload)
+    elif source == "Paste logs":
+        st.text_area("Logs", key="pasted", height=220, label_visibility="collapsed",
+                     placeholder="2026-11-28T10:04:03Z ERROR checkout-api HikariPool-1 - Connection is not available, request timed out")
+        st.button("Analyze logs", type="primary", icon=":material/rocket_launch:", on_click=request_paste)
+    else:
+        files = list(SAMPLES)
+        with st.container(key="samples"):  # CSS makes this row of cards wrap responsively
+            cols = st.columns(len(files))
+            for col, name in zip(cols, files):
+                icon, title, sub = SAMPLES[name]
+                with col.container(border=True):
+                    st.markdown(f'<div class="op-card-t">{icon} {title}</div><div class="op-card-s">{sub}</div>',
+                                unsafe_allow_html=True)
+                    st.button("Analyze", key=f"sample-{name}", on_click=request_sample, args=(name,),
+                              type="primary" if name == "db_pool_exhaustion.log" else "secondary",
+                              use_container_width=True)
+        st.caption("Tip: **Checkout outage** shows the whole flow, including the Jira ticket and Slack alert.")
+
+
+def page_analyze() -> None:
+    ss = session()
+    req = ss.pop("run_request", None)
+    if req:
+        new_analysis()
+    result = ss.get("result")
+    if not req and not result:
+        # One top-level block: when a run starts, a different element type takes index 0 and
+        # replaces the whole landing at once, so no leftover sample cards linger during the run.
+        with st.container():
+            landing()
+        return
+
+    bar, pipe_slot = st.empty(), st.empty()
+    if req:
+        text, name = req
+        bar.markdown(f'<div class="op-muted">Analyzing <b>{name}</b> · {len(text.splitlines()):,} lines</div>',
+                     unsafe_allow_html=True)
+        if not run_analysis(text, name, pipe_slot):
+            st.button("Start over", on_click=new_analysis)
             return
-        text, name = data.decode("utf-8", errors="replace"), uploaded.name
-    elif sample != "-":
-        path = SAMPLE_LOGS_DIR / sample
-        text, name = path.read_text(encoding="utf-8"), sample
+        result = ss["result"]
 
-    if text is not None:
-        with st.expander(f"Preview: {name} ({len(text.splitlines()):,} lines)"):
-            st.code("\n".join(text.splitlines()[:40]), language="log")
-        if st.button("🚀 Analyze incident", type="primary"):
-            if not text.strip():
-                st.error("The file is empty.")
-                return
-            run_analysis(text, name, overrides)
-
-    result = st.session_state.get("result")
-    if result and result.get("summary"):
-        st.divider()
-        waiting = is_waiting_for_approval(get_graph(), st.session_state["config"])
-        status = "awaiting approval" if waiting else result.get("status")
-        st.caption(f"Incident **{result['incident_id']}** · file `{result.get('filename')}` · status **{status}**")
-        render_results(result, waiting)
+    waiting = is_waiting_for_approval(get_graph(), ss["config"])
+    with bar.container():
+        c1, c2, c3 = st.columns([5, 1.6, 1.4], vertical_alignment="center")
+        status = "awaiting approval" if waiting else result.get("status", "")
+        c1.markdown(f'<span class="op-muted">Incident</span> <b>{result["incident_id"]}</b> '
+                    f'<span class="op-muted">· {result.get("filename")} · {status}</span>', unsafe_allow_html=True)
+        c2.download_button("Export postmortem", postmortem_markdown(result, total_cost(result)),
+                           file_name=f"{result['incident_id']}-postmortem.md", mime="text/markdown",
+                           on_click="ignore", icon=":material/description:", use_container_width=True)
+        c3.button("New analysis", on_click=new_analysis, icon=":material/add:", use_container_width=True)
+    render_results(result, waiting, pipe_slot=pipe_slot, elapsed=ss["elapsed"].get(result["incident_id"]))
 
 
 def page_history() -> None:
-    rows = history.list_incidents()
+    rows = load_incidents()
+    st.markdown("### 🗂️ Incident history")
     if not rows:
-        st.info("No incidents analysed yet.")
+        st.info("No incidents yet. Analyze one and it will appear here, with its full report.")
+        if st.button("Analyze an incident", type="primary"):
+            st.switch_page(PAGES["analyze"])
         return
     df = pd.DataFrame(rows)
-    st.dataframe(df[["id", "created_at", "filename", "severity", "category", "title", "confidence", "jira_key",
-                     "slack_sent", "cost_usd"]], hide_index=True, use_container_width=True)
-    chosen = st.selectbox("Open an incident report", [r["id"] for r in rows], key="hist-select")
-    report = history.get_incident_report(chosen) if chosen else None
+    c = st.columns(4)
+    c[0].metric("Incidents", len(df))
+    c[1].metric("P1 incidents", int((df["severity"] == "P1").sum()))
+    c[2].metric("Jira tickets", int(df["jira_key"].notna().sum()))
+    c[3].metric("Total AI spend", f"${df['cost_usd'].fillna(0).sum():.3f}")
+
+    f1, f2, f3 = st.columns([2, 2, 3], vertical_alignment="bottom")
+    sev = f1.pills("Severity", ["P1", "P2", "P3", "P4"], selection_mode="multi", key="hist-sev")
+    cats = ["All"] + sorted(x for x in df["category"].dropna().unique())
+    cat = f2.selectbox("Root cause", cats, key="hist-cat")
+    q = f3.text_input("Search", placeholder="title or file name", key="hist-q")
+    view = df
+    if sev:
+        view = view[view["severity"].isin(sev)]
+    if cat != "All":
+        view = view[view["category"] == cat]
+    if q:
+        mask = view["title"].fillna("").str.contains(q, case=False, regex=False) | \
+            view["filename"].fillna("").str.contains(q, case=False, regex=False)
+        view = view[mask]
+
+    table = view.assign(
+        sev=view["severity"].map(lambda x: f"{SEVERITY_DOT.get(x, '⚪')} {x or '-'}"),
+        when=pd.to_datetime(view["created_at"], errors="coerce"),
+        conf=(view["confidence"].fillna(0) * 100).round(),
+        slack=view["slack_sent"].astype(bool),
+        jira_url=view["jira_url"].fillna(""),
+    )[["sev", "title", "category", "conf", "when", "jira_url", "slack", "cost_usd", "filename", "id"]]
+    st.caption("Select a row to open its full report.")
+    event = st.dataframe(
+        table, hide_index=True, use_container_width=True, on_select="rerun", selection_mode="single-row", key="hist-table",
+        column_config={
+            "sev": st.column_config.TextColumn("Sev", width="small"),
+            "title": st.column_config.TextColumn("Incident", width="large"),
+            "category": "Root cause",
+            "conf": st.column_config.ProgressColumn("Confidence", min_value=0, max_value=100, format="%d%%"),
+            "when": st.column_config.DatetimeColumn("When", format="MMM D, HH:mm"),
+            "jira_url": st.column_config.LinkColumn("Jira", display_text=r"browse/(.*)$"),
+            "slack": st.column_config.CheckboxColumn("Slack"),
+            "cost_usd": st.column_config.NumberColumn("AI cost", format="$%.4f"),
+            "filename": "Log file", "id": "ID",
+        })
+    picked = event.selection.rows if event and event.selection else []
+    if not picked:
+        by_cat = df.groupby("category", as_index=False).size().rename(columns={"size": "incidents"})
+        st.markdown('<div class="op-section">Incidents by root cause</div>', unsafe_allow_html=True)
+        st.altair_chart(alt.Chart(by_cat).mark_bar(cornerRadiusEnd=3, color="#4F8BF9").encode(
+            x=alt.X("incidents:Q", title=None, axis=alt.Axis(tickMinStep=1, format="d")),
+            y=alt.Y("category:N", sort="-x", title=None),
+            tooltip=["category", "incidents"]).properties(height=34 * len(by_cat) + 40),  # height includes the axes
+            use_container_width=True)
+        return
+    incident_id = table.iloc[picked[0]]["id"]
+    report = load_report(incident_id)
+    st.divider()
     if report and report.get("summary") and report.get("triage"):
+        st.markdown(f'<span class="op-muted">Report</span> <b>{incident_id}</b> '
+                    f'<span class="op-muted">· {report.get("filename")} · {report.get("status", "")}</span>',
+                    unsafe_allow_html=True)
         render_results(report, waiting=False, readonly=True, prefix="hist")
+    else:
+        st.caption("This incident has no stored report.")
 
 
 def page_evals() -> None:
-    st.markdown("Evaluates root-cause accuracy against labelled incident scenarios (`evals/dataset.json`).")
-    results_path = EVALS_DIR / "results.json"
-    if st.button("▶️ Run evaluation suite", key="run-evals"):
+    st.markdown("### 🧪 Evaluation suite")
+    st.caption("Runs every labelled scenario in `evals/dataset.json` through the agent graph and scores the answers.")
+    path = EVALS_DIR / "results.json"
+    if st.button("Run evaluation suite", icon=":material/play_arrow:",
+                 help="Uses cached answers where possible. A fully uncached run costs about $0.03 on Claude Haiku."):
         from evals.run_evals import run_evals
-        with st.spinner("Running all scenarios through the agent graph..."):
-            run_evals()
-    if results_path.exists():
-        res = json.loads(results_path.read_text(encoding="utf-8"))
-        c1, c2, c3, c4 = st.columns(4)
-        c1.metric("Root-cause accuracy", f"{res['category_accuracy']:.0%}")
-        c2.metric("Severity accuracy", f"{res['severity_accuracy']:.0%}")
-        c3.metric("Evidence verified", f"{res['evidence_rate']:.0%}")
-        c4.metric("Eval cost", f"${res['total_cost_usd']:.4f}")
-        st.caption(f"Run at {res['run_at']} · mode: {res['mode']}")
-        st.dataframe(pd.DataFrame(res["cases"]), hide_index=True, use_container_width=True)
-    else:
-        st.info("No eval results yet - run the suite.")
+        with st.spinner("Running all scenarios through the agents…"):
+            run_evals(st.session_state.get("overrides"))
+    if not path.exists():
+        st.info("No results yet. Run the suite to score the agents.")
+        return
+    res = load_evals(path.stat().st_mtime)
+    c = st.columns(4)
+    c[0].metric("Root-cause accuracy", f"{res['category_accuracy']:.0%}")
+    c[1].metric("Severity accuracy", f"{res['severity_accuracy']:.0%}")
+    c[2].metric("Evidence verified", f"{res['evidence_rate']:.0%}")
+    c[3].metric("Cost of the run", f"${res['total_cost_usd']:.4f}")
+    st.caption(f"Last run {res['run_at'].replace('T', ' ')} · mode: {res['mode']}")
+
+    cases = pd.DataFrame(res["cases"])
+    cases["result"] = cases["category_ok"].map({True: "correct", False: "wrong"})
+    cases["confidence"] = cases["confidence"].fillna(1.0)  # healthy logs have no root cause: show as a confident "none"
+    left, right = st.columns([2, 3], gap="large")
+    with left:
+        st.altair_chart(alt.Chart(cases).mark_bar(cornerRadiusEnd=3).encode(
+            x=alt.X("confidence:Q", title="confidence", scale=alt.Scale(domain=[0, 1]), axis=alt.Axis(format="%")),
+            y=alt.Y("file:N", title=None, sort=None, axis=alt.Axis(labelLimit=260)),
+            color=alt.Color("result:N", scale=alt.Scale(domain=["correct", "wrong"], range=["#34D399", "#F87171"]),
+                            legend=alt.Legend(orient="top", title=None)),
+            tooltip=["file", "expected", "predicted", "confidence"]).properties(height=36 * len(cases)),
+            use_container_width=True)
+    with right:
+        st.dataframe(cases[["file", "expected", "predicted", "category_ok", "severity", "severity_ok", "evidence_lines", "seconds"]],
+                     hide_index=True, use_container_width=True, height=36 * len(cases) + 38,
+                     column_config={"category_ok": st.column_config.CheckboxColumn("cause ✓"),
+                                    "severity_ok": st.column_config.CheckboxColumn("sev ✓"),
+                                    "evidence_lines": st.column_config.NumberColumn("evidence"),
+                                    "seconds": st.column_config.NumberColumn("time", format="%.1fs")})
 
 
 def page_architecture() -> None:
-    st.markdown("#### Agent workflow (LangGraph)")
-    st.graphviz_chart("""
+    st.markdown("### 🏗️ How OpsPilot works")
+    graph_col, side = st.columns([5, 4], gap="large")
+    graph_col.graphviz_chart("""
 digraph G {
-  rankdir=LR; bgcolor="transparent";
-  node [shape=box, style="rounded,filled", fillcolor="#1F2A44", color="#4F8BF9", fontcolor="white", fontname="Helvetica"];
-  edge [color="#9AA4B2", fontcolor="#9AA4B2"];
-  upload [label="Log upload", fillcolor="#2B2B2B"];
-  guard [label="Security Guard\\n(redaction)", fillcolor="#3A1F2B", color="#FF4B4B"];
+  rankdir=TB; bgcolor="transparent"; nodesep=0.3; ranksep=0.32;
+  node [shape=box, style="rounded,filled", fillcolor="#162033", color="#4F8BF9", fontcolor="#E6E9EF", fontname="Helvetica", fontsize=11];
+  edge [color="#64748B", fontcolor="#94A3B8", fontsize=10];
+  upload [label="Log upload", fillcolor="#1E293B", color="#64748B"];
+  guard [label="Security Guard\\nredaction", fillcolor="#2A1720", color="#F87171"];
   log [label="1. Log Intelligence\\nparse · classify · triage"];
-  rca [label="2. Root Cause\\nreasoning model + guardrail"];
+  rca [label="2. Root Cause\\nreasoning + guardrail"];
   kb [label="3. Knowledge\\nLlamaIndex + LanceDB"];
   rem [label="4. Remediation"];
   cook [label="5. Cookbook"];
   jira [label="6. Jira Agent"];
   slack [label="7. Notification Agent"];
-  gate [label="Human approval\\n(interrupt)", fillcolor="#3D3415", color="#F5C518"];
+  gate [label="Human approval\\ninterrupt", fillcolor="#2B2410", color="#FBBF24"];
   disp [label="Dispatch\\nJira API · Slack webhook"];
-  fin [label="Finalize\\nhistory · cost"];
+  fin [label="Finalize\\nhistory · cost", fillcolor="#1E293B", color="#64748B"];
   upload -> guard -> log;
   log -> rca [label="incident"]; log -> fin [label="healthy", style=dashed];
   rca -> kb -> rem -> cook;
@@ -486,34 +726,48 @@ digraph G {
   gate -> disp [label="approved"]; gate -> fin [label="declined", style=dashed];
   disp -> fin;
 }
-""")
+""", use_container_width=True)
+    cards = [
+        ("🛡️ Safe by design", "Secrets are redacted before any AI sees the log. Log text is never followed as instructions. "
+         "Invented evidence is removed. A human approves every external action."),
+        ("💸 Cost-aware", "Deterministic parsing means the LLM sees a compact summary, not thousands of lines. "
+         "Cheap and strong models are routed per task, and repeated prompts cost $0."),
+        ("🔁 Always works", "Every AI agent has a rule-based fallback, so analysis continues with no API key or during a "
+         "provider outage. Evals measure accuracy on labelled scenarios."),
+    ]
+    for title, body in cards:
+        with side.container(border=True):
+            st.markdown(f"**{title}**")
+            st.caption(body)
     st.markdown("""
 | Layer | Technology |
 |---|---|
 | UI | Streamlit |
 | Orchestration | LangGraph (state, conditional routing, parallel fan-out, interrupt, checkpointer) |
-| LLM access | LangChain + OpenRouter (fast vs reasoning model tiering) |
+| LLM access | LangChain + OpenRouter (fast vs reasoning model routing, tool-calling structured output) |
 | RAG | LlamaIndex + LanceDB + FastEmbed (local embeddings) |
-| Observability | LangSmith tracing + in-app token/cost trace |
+| Observability | LangSmith tracing + in-app token and cost trace |
 | Storage | SQLite (incident history, LLM response cache) |
 | Integrations | Jira Cloud REST API v3, Slack incoming webhooks |
 """)
 
 
+PAGES = {
+    "analyze": st.Page(page_analyze, title="Analyze", icon=":material/troubleshoot:", default=True),
+    "history": st.Page(page_history, title="History", icon=":material/history:", url_path="history"),
+    "evals": st.Page(page_evals, title="Evals", icon=":material/science:", url_path="evals"),
+    "architecture": st.Page(page_architecture, title="Architecture", icon=":material/account_tree:", url_path="architecture"),
+}
+
+
 def main() -> None:
-    overrides = sidebar()
-    st.markdown('<div class="op-hero"><h1>🛰️ OpsPilot AI</h1>'
-                '<p>From raw logs to root cause, fixes, Jira and Slack - powered by collaborating AI agents.</p></div>',
-                unsafe_allow_html=True)
-    t1, t2, t3, t4 = st.tabs(["🚀 Analyze", "🗂️ History", "🧪 Evals", "🏗️ Architecture"])
-    with t1:
-        page_analyze(overrides)
-    with t2:
-        page_history()
-    with t3:
-        page_evals()
-    with t4:
-        page_architecture()
+    get_graph()
+    stats_slot = sidebar()
+    st.navigation(list(PAGES.values()), position="top").run()
+    ss = session()
+    stats_slot.markdown(
+            f'<div class="op-session"><div><b>{len(ss["costs"])}</b>analysed this session</div>'
+        f'<div><b>${sum(ss["costs"].values()):.4f}</b>AI spend</div></div>', unsafe_allow_html=True)
 
 
 main()

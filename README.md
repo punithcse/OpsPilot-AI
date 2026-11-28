@@ -48,6 +48,7 @@ Upload ─► Security Guard ─► Log Intelligence ──(healthy)────
 - **Reliability:** every LLM agent has a deterministic fallback, so the product still works with no API key or during a provider outage. Structured output uses tool calling (the provider returns well-formed JSON), validated with Pydantic, with one retry. Tokens spent on a failed call are still reported.
 - **Measured cost:** the full 10-scenario eval suite costs about $0.03 on Claude Haiku 5.5 with 100% root-cause accuracy; re-runs are nearly free thanks to the cache.
 - **Observability:** LangSmith tracing for every agent call plus an in-app agent trace (mode, model, tokens, cost, latency).
+- **Built for the on-call engineer:** one-click sample incidents, a live agent pipeline while the graph runs, an incident brief that puts the root cause, confidence, next action and approval on one card, a timeline marking the deploy before the first error, and a one-click postmortem export. Partial reruns (`st.fragment`) and cached data keep the dashboard smooth.
 - **Evals:** `evals/` scores root-cause accuracy, severity accuracy and evidence verification against labelled scenarios.
 
 ## Tech stack
@@ -110,7 +111,8 @@ Without any keys the app runs in **heuristic mode**, which is fully functional f
 
 ## Project structure
 ```
-app.py                  Streamlit dashboard
+app.py                  Streamlit dashboard (pages, live agent pipeline, approval flow)
+ui/                     theme, HTML components (escaped), postmortem export
 config.py               settings, model pricing
 agents/                 the seven agents + built-in playbook
 orchestration/          LangGraph state and graph

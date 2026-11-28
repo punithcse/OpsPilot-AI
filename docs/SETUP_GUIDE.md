@@ -18,7 +18,7 @@ python -m venv .venv
 Copy-Item .env.example .env
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
-Open http://localhost:8501, pick a sample incident and click **Analyze incident**.
+Open http://localhost:8501 and click **Analyze** on any sample incident card.
 
 > Never commit `.env` - it is already in `.gitignore`.
 
@@ -32,7 +32,7 @@ Open http://localhost:8501, pick a sample incident and click **Analyze incident*
    OPENROUTER_API_KEY=sk-or-...
    ```
 4. Run the checker - you should see `OpenRouter key valid` and both models `available`.
-5. Restart Streamlit. The sidebar should show **LLM - OpenRouter connected**.
+5. Restart Streamlit. The sidebar should show a green **LLM - OpenRouter** status.
 
 ---
 
@@ -62,7 +62,7 @@ Open http://localhost:8501, pick a sample incident and click **Analyze incident*
    JIRA_BASE_URL=https://your-team.atlassian.net
    JIRA_EMAIL=the-email-you-log-in-with
    JIRA_API_TOKEN=...
-   JIRA_PROJECT_KEY=OPS
+   JIRA_PROJECT_KEY=SCRUM
    JIRA_ISSUE_TYPE=Task
    ```
 5. Run the checker. If it says the issue type is missing, it lists the valid ones - copy one into `JIRA_ISSUE_TYPE`.
@@ -84,17 +84,17 @@ Open http://localhost:8501, pick a sample incident and click **Analyze incident*
 
 ## 6. Full end-to-end test
 1. Restart Streamlit so it reads the new `.env`.
-2. Analyze the **Checkout outage** sample.
-3. Open the **Jira & Slack** tab, keep both boxes ticked and click **Approve & execute**.
-4. You should see a link to the new Jira ticket and a message in `#incidents` that links to it.
-5. Open the **Evals** tab and click **Run evaluation suite** for the AI-mode scores.
+2. Click **Analyze** on the **Checkout outage** card.
+3. In the approval bar under the incident brief, keep both switches on and click **Approve and send**.
+4. The brief should show the new Jira key (click it to open the ticket), and `#incidents` should get a message that links to it.
+5. Open the **Evals** page and click **Run evaluation suite** for the AI-mode scores.
 
 ## Troubleshooting
 | Problem | Fix |
 |---|---|
-| Sidebar still says heuristic mode | Restart Streamlit after editing `.env` |
+| Sidebar still says rule-based mode | Restart Streamlit after editing `.env` |
 | `Jira API 400 ... issuetype` | Set `JIRA_ISSUE_TYPE` to a type the checker lists |
 | `Jira login failed: HTTP 401` | Use the email you log in to Atlassian with, and a fresh API token |
 | Slack `HTTP 404 no_service` | The webhook was revoked - create a new one |
 | RAG shows `keyword fallback` | The embedding model could not download; check internet, then delete `data/lancedb` and restart |
-| Agent trace shows `heuristic` with `LLM fallback: ...` | Read the error in the trace (usually credit, key or model name) |
+| **Under the hood** trace shows `rule-based` with `LLM fallback: ...` | Read the error in the trace (usually credit, key or model name) |
