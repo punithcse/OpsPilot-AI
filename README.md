@@ -20,7 +20,7 @@
 | **Root-cause accuracy** | **100%** on 10 labelled incident scenarios (AI mode, Claude Haiku 5.5) |
 | **Severity accuracy / evidence verified** | **100% / 100%**: every cited log line is checked against the real file |
 | **Cost per incident** | **about $0.003** for a new log; **$0** for repeats (cache) |
-| **Time per incident** | **about 35–45 s** for a new log with AI; **under 2 s** for the bundled samples |
+| **Time per incident** | **about 35–45 s** for a new log with AI; **about 2 s** for the bundled samples |
 | **Quality gates** | 32 automated tests + the eval suite on every push (GitHub Actions) |
 | **Works without AI** | every agent has a rule-based fallback (also 100% on the eval suite) |
 
@@ -77,16 +77,16 @@ The release (purple marker) lands just before the first error (red marker). The 
 ### Why multi-agent, not one big prompt?
 - **Each step gets the right tool.** Parsing, grouping, redaction and retrieval are deterministic code; only the judgement calls (triage, root cause, fixes, checklist) use an LLM. That makes it cheaper, faster and reproducible.
 - **Each agent is checkable.** The Root Cause agent's evidence is verified against real log lines, the Knowledge agent's sources are cited, and every agent has its own trace, cost and fallback.
-- **Right model per task.** A fast model for triage and checklists, a stronger model for reasoning, set per agent.
+- **Right model per task.** Triage and checklists use a "fast" model slot and root cause and fixes use a "reasoning" slot, each configurable. Both default to the budget model (Claude Haiku 5.5); switch the reasoning slot to Claude Sonnet 5.5 for deeper analysis.
 - **Control points.** The workflow can branch (a healthy log stops early), run steps in parallel, and pause for a human. That's natural in a graph and awkward inside one prompt.
 
 ## What makes it production-minded
 - **Security:** redaction before AI, prompt-injection defence (logs are treated as untrusted data — see the `auth_failure_with_injection.log` sample), human approval for external actions, no automatic infrastructure changes.
-- **Cost optimisation:** deterministic parsing and grouping mean the LLM sees a compact summary, not 5,000 raw lines. A cheap model handles triage and checklists, a strong model handles reasoning, and identical prompts come from a SQLite cache at $0. Tokens and $ are shown for every agent.
+- **Cost optimisation:** deterministic parsing and grouping mean the LLM sees a compact summary, not 5,000 raw lines. Models are routed per task (fast vs reasoning slot, both Claude Haiku 5.5 by default), and identical prompts come from a SQLite cache at $0. Tokens and $ are shown for every agent.
 - **Reliability:** every LLM agent has a deterministic fallback, so the product still works with no API key or during a provider outage. Structured output uses tool calling (the provider returns well-formed JSON), validated with Pydantic, with one retry. Tokens spent on a failed call are still reported.
 - **Measured cost:** the full 10-scenario eval suite costs about $0.03 on Claude Haiku 5.5 with 100% root-cause accuracy; re-runs are nearly free thanks to the cache.
 - **Observability:** LangSmith tracing of every graph run (each agent, prompt, response, tokens and latency) plus the in-app **Under the hood** tab (mode, model, tokens, cost and time per agent).
-- **Built for the on-call engineer:** one-click sample incidents, a live agent pipeline while the graph runs, an incident brief that puts the root cause, confidence, next action and approval on one card, a timeline marking the deploy before the first error, and a one-click postmortem export. Partial reruns (`st.fragment`) and cached data keep the dashboard smooth.
+- **Built for the on-call engineer:** one-click sample incidents, a live agent pipeline while the graph runs, an incident brief that puts the root cause, confidence, next action and approval on one card, a timeline marking the deploy before the first error, and a one-click postmortem export. Partial reruns (`st.fragment`), cached data and background loading of the knowledge base keep it fast: repeat page loads take about a second.
 - **Evals:** `evals/` scores root-cause accuracy, severity accuracy and evidence verification against labelled scenarios.
 - **Continuous integration:** GitHub Actions runs the test suite, the eval suite (every scenario must pass) and the setup checker on every push, with no secrets and at no cost.
 - **Instant samples:** the real AI answers for the 10 sample incidents ship with the app (`data/llm_seed_cache.json`, rebuilt with `scripts/build_seed_cache.py`), so sample analyses are instant and free even on a fresh deployment. They're labelled **AI · cached** in the app.
@@ -97,6 +97,8 @@ Python · Streamlit · LangGraph · LangChain · OpenRouter · LlamaIndex · Lan
 
 ## Run locally (Windows PowerShell)
 ```powershell
+git clone https://github.com/punithcse/OpsPilot-AI.git
+cd OpsPilot-AI
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 Copy-Item .env.example .env      # then add your keys (all optional)
@@ -163,7 +165,7 @@ Without any keys the app runs in **rule-based mode** (deterministic fallbacks fo
    # LANGSMITH_PROJECT = "opspilot-ai"
    ```
    A public URL can be used by anyone, so leave the Jira and Slack keys out: visitors still see the full ticket and Slack previews, and **Approve and send** reports them as skipped instead of posting to your workspace. Show the real Jira and Slack flow from your local app (and in the demo video). The two limit settings keep your OpenRouter key safe: each visitor gets a few fresh AI analyses per hour, and anyone can paste their own key in the sidebar (**Use your own OpenRouter key**) for unlimited use. If you also turn on LangSmith for the public app, visitors' redacted logs and prompts appear in your LangSmith project.
-4. Deploy. The first start downloads the small embedding model and builds the runbook index (about a minute); later visits are fast. Incident history on Streamlit Cloud is temporary and resets when the app restarts.
+4. Deploy. On first start the app downloads the small embedding model and builds the runbook index in the background (under a minute) while the page is already usable; later visits load in about a second. Incident history on Streamlit Cloud is temporary and resets when the app restarts.
 
 ## Project structure
 ```text
@@ -198,13 +200,14 @@ OpsPilot-AI/
 │
 ├── data/
 │   ├── sample_logs/            # 10 demo incident scenarios
-│   └── runbooks/               # 12 SRE runbooks (RAG knowledge base)
+│   ├── runbooks/               # 12 SRE runbooks (RAG knowledge base)
+│   └── llm_seed_cache.json     # bundled AI answers for the samples (instant, $0)
 ├── evals/                      # labelled dataset, eval runner, latest results
 ├── tests/                      # pytest suite (offline)
 ├── .github/workflows/tests.yml # CI: tests + evals on every push
 ├── scripts/                    # setup checker, sample-log generator, sample AI answer builder
-├── docs/                       # setup guide, demo video script
-└── .streamlit/config.toml      # theme and upload limit
+├── docs/                       # setup guide, demo video script, README screenshots
+└── .streamlit/config.toml      # theme, upload limit and performance settings
 ```
 
 ## Limitations and future work
