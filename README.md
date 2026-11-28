@@ -120,23 +120,44 @@ Without any keys the app runs in **rule-based mode** (deterministic fallbacks fo
 4. Deploy. The first start downloads the small embedding model and builds the runbook index (about a minute); later visits are fast. Incident history on Streamlit Cloud is temporary and resets when the app restarts.
 
 ## Project structure
-```
-app.py                  Streamlit dashboard (pages, live agent pipeline, approval flow)
-ui/                     theme, HTML components (escaped), postmortem export
-config.py               settings, model pricing
-agents/                 the seven agents + built-in playbook
-orchestration/          LangGraph state and graph
-ingestion/              deterministic log parser and classifier
-security/               redaction
-rag/                    LlamaIndex + LanceDB ingestion and retrieval
-integrations/           Jira and Slack clients
-storage/                SQLite incident history + LLM cache
-data/sample_logs/       10 demo incident scenarios
-data/runbooks/          12 SRE runbooks (RAG knowledge base)
-docs/                   setup guide and demo script
-scripts/                sample-log generator and setup checker
-evals/                  labelled dataset + eval runner
-tests/                  pytest suite
+```text
+OpsPilot-AI/
+├── app.py                      # Streamlit dashboard: pages, live agent pipeline, approval flow
+├── config.py                   # settings from .env / Streamlit secrets, model pricing
+├── requirements.txt
+├── .env.example                # template for your keys (copy to .env)
+│
+├── agents/                     # the seven agents
+│   ├── log_agent.py            #   1. Log Intelligence: triage and severity
+│   ├── root_cause_agent.py     #   2. Root Cause: evidence + hallucination guardrail
+│   ├── knowledge_agent.py      #   3. Knowledge: runbook RAG + similar incidents
+│   ├── remediation_agent.py    #   4. Remediation: prioritised fixes
+│   ├── cookbook_agent.py       #   5. Cookbook: phase-by-phase checklist
+│   ├── jira_agent.py           #   6. Jira: ticket draft and creation
+│   ├── notification_agent.py   #   7. Notification: Slack Block Kit alert
+│   ├── playbook.py             #   rule-based fallback knowledge
+│   └── base.py                 #   shared trace helpers
+│
+├── orchestration/              # LangGraph workflow
+│   ├── graph.py                #   nodes, routing, parallel fan-out, approval interrupt
+│   └── state.py                #   shared incident state
+│
+├── llm/client.py               # OpenRouter via LangChain: tool-calling output, cache, cost tracking
+├── security/redactor.py        # Security Guard: masks secrets and personal data
+├── ingestion/                  # deterministic log parser and event classifier
+├── rag/                        # LlamaIndex + LanceDB + FastEmbed ingestion and retrieval
+├── integrations/               # Jira Cloud REST and Slack webhook clients
+├── storage/history.py          # SQLite incident history + LLM response cache
+├── ui/                         # theme, HTML components (escaped), postmortem export
+│
+├── data/
+│   ├── sample_logs/            # 10 demo incident scenarios
+│   └── runbooks/               # 12 SRE runbooks (RAG knowledge base)
+├── evals/                      # labelled dataset, eval runner, latest results
+├── tests/                      # pytest suite (offline)
+├── scripts/                    # setup checker, sample-log generator
+├── docs/                       # setup guide, demo video script
+└── .streamlit/config.toml      # theme and upload limit
 ```
 
 ## Demo video
