@@ -31,7 +31,7 @@ CSS = """
 .op-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin: 1.1rem 0 1.4rem; }
 .op-step { border: 1px solid var(--op-border); background: var(--op-card); border-radius: 12px; padding: 12px 14px; }
 .op-step b { display: block; font-size: .92rem; margin-bottom: 2px; }
-.op-step span { color: var(--op-muted); font-size: .82rem; }
+.op-step span:not(.op-num) { color: var(--op-muted); font-size: .82rem; line-height: 1.45; display: block; }
 .op-num { display: inline-flex; width: 22px; height: 22px; border-radius: 50%; align-items: center; justify-content: center;
   background: rgba(79,139,249,.16); color: var(--op-accent); font-size: .75rem; font-weight: 700; margin-bottom: 6px; }
 .op-section { font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--op-muted);
@@ -98,7 +98,7 @@ CSS = """
 .op-status { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: .6rem; }
 .op-s { font-size: .76rem; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--op-border); display: flex; gap: 7px; align-items: center; }
 .op-s i { width: 7px; height: 7px; border-radius: 50%; flex: none; }
-.op-s small { color: var(--op-muted); display: block; font-size: .68rem; }
+.op-s small { color: var(--op-muted); display: block; font-size: .74rem; line-height: 1.3; }
 
 .op-session { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: .8rem; }
 .op-session div { border: 1px solid var(--op-border); border-radius: 8px; padding: 7px 9px; font-size: .7rem; color: var(--op-muted); }

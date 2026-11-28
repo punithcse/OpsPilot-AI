@@ -586,7 +586,7 @@ def landing() -> None:
 </div>
 <div class="op-steps op-fade">
   <div class="op-step"><span class="op-num">1</span><b>Give it logs</b><span>Pick a sample, upload a file or paste lines. Secrets are redacted first.</span></div>
-  <div class="op-step"><span class="op-num">2</span><b>Agents investigate</b><span>Triage, root cause, runbook search, remediation and a checklist.</span></div>
+  <div class="op-step"><span class="op-num">2</span><b>Agents investigate</b><span>They find the root cause with evidence, search the runbooks and plan the fix.</span></div>
   <div class="op-step"><span class="op-num">3</span><b>You approve</b><span>One click creates the Jira ticket and sends the Slack alert.</span></div>
 </div>""", unsafe_allow_html=True)
 
@@ -846,7 +846,16 @@ def main() -> None:
     ss = session()
     stats_slot.markdown(
         f'<div class="op-session"><div><b>{len(ss["costs"])}</b>analysed this session</div>'
-        f'<div><b>${sum(ss["costs"].values()):.4f}</b>AI spend</div></div>' + ai_quota_html(), unsafe_allow_html=True)
+        f'<div><b>{money(sum(ss["costs"].values()))}</b>AI spend</div></div>' + ai_quota_html(), unsafe_allow_html=True)
+
+
+def money(usd: float) -> str:
+    """Short, readable dollar amount for the sidebar: $0, <$0.001, $0.003, $1.25."""
+    if usd <= 0:
+        return "$0"
+    if usd < 0.001:
+        return "<$0.001"
+    return f"${usd:.3f}" if usd < 1 else f"${usd:.2f}"
 
 
 main()
