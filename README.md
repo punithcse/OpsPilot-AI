@@ -46,18 +46,18 @@ OpsPilot AI takes an uploaded log file and runs it through a **LangGraph** workf
 ### Workflow
 ```mermaid
 flowchart TD
-    U([📄 Log upload]) --> G[🛡️ Security Guard: redact secrets]
-    G --> L[1 · Log Intelligence: parse, classify, triage]
-    L -->|incident| R[2 · Root Cause: evidence + guardrail]
-    L -.->|healthy log| F([Finalize: history + cost])
-    R --> K[3 · Knowledge: runbook RAG]
-    K --> M[4 · Remediation: prioritised fixes]
-    M --> C[5 · Cookbook: checklist]
-    C --> J[6 · Jira Agent: ticket draft]
-    C --> N[7 · Notification Agent: Slack draft]
-    J --> H{{✋ Human approval}}
+    U(["Log upload"]) --> G["Security Guard<br/>redacts secrets"]
+    G --> L["1 · Log Intelligence<br/>parse and triage"]
+    L -->|incident| R["2 · Root Cause<br/>evidence + guardrail"]
+    L -.->|healthy| F(["Finalize<br/>history + cost"])
+    R --> K["3 · Knowledge<br/>runbook search"]
+    K --> M["4 · Remediation<br/>prioritised fixes"]
+    M --> C["5 · Cookbook<br/>checklist"]
+    C --> J["6 · Jira Agent<br/>ticket draft"]
+    C --> N["7 · Notification<br/>Slack draft"]
+    J --> H{{"Human approval"}}
     N --> H
-    H -->|approved| D[Create Jira ticket + send Slack alert]
+    H -->|approved| D["Dispatch<br/>Jira + Slack"]
     H -.->|declined| F
     D --> F
 ```
