@@ -63,7 +63,7 @@ def _heuristic_triage(summary: dict) -> dict:
 def _prompt(summary: dict) -> str:
     sigs = "\n".join(
         f"- [{s['level']}] [{s['category']}] x{s['count']} services={s['services']} first={s['first_seen']}: {clip(s['sample'], 220)}"
-        for s in summary["signatures"][:12]
+        for s in summary["signatures"][:8]
     )
     cats = "\n".join(
         f"- {c['category']}: {c['count']} events ({c['error_count']} errors), first seen {c['first_seen']}"
@@ -85,7 +85,7 @@ P1 = customer-facing outage or revenue loss; P2 = major degradation of a key ser
 P3 = partial / minor impact; P4 = no user impact.
 </severity_scale>
 <task>Write an incident title, a short summary, the severity, affected services,
-up to 5 key signals and the likely business impact.</task>"""
+up to 5 key signals and the likely business impact. Keep every field short (summary max 50 words).</task>"""
 
 
 def log_intelligence_agent(state: IncidentState) -> dict:
@@ -106,7 +106,7 @@ def log_intelligence_agent(state: IncidentState) -> dict:
         }
 
     result = call_json(agent=AGENT, tier="fast", prompt=_prompt(summary), schema=Triage,
-                       max_tokens=800, overrides=state.get("overrides"))
+                       max_tokens=1000, overrides=state.get("overrides"))
     triage = result.data.model_dump() if result else _heuristic_triage(summary)
     triage["is_incident"] = True
     lc = summary["level_counts"]

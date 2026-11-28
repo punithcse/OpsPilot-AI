@@ -37,6 +37,7 @@ FAST_MODEL_CHOICES = [
     "google/gemini-3.5-flash",
 ]
 REASONING_MODEL_CHOICES = [
+    "anthropic/claude-haiku-5.5",   # budget default: ~20x cheaper than Sonnet
     "anthropic/claude-sonnet-5.5",
     "anthropic/claude-opus-5.5",
     "openai/gpt-5.5",
@@ -88,7 +89,7 @@ def get_settings() -> Settings:
         openrouter_api_key=_env("OPENROUTER_API_KEY"),
         openrouter_base_url=_env("OPENROUTER_BASE_URL", "https://openrouter.ai/api/v1"),
         fast_model=_env("OPSPILOT_FAST_MODEL", "anthropic/claude-haiku-5.5"),
-        reasoning_model=_env("OPSPILOT_REASONING_MODEL", "anthropic/claude-sonnet-5.5"),
+        reasoning_model=_env("OPSPILOT_REASONING_MODEL", "anthropic/claude-haiku-5.5"),
         langsmith_tracing=_env("LANGSMITH_TRACING", "false").lower() == "true",
         langsmith_api_key=_env("LANGSMITH_API_KEY"),
         langsmith_project=_env("LANGSMITH_PROJECT", "opspilot-ai"),

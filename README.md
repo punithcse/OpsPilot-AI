@@ -2,7 +2,7 @@
 
 > From raw application logs to root cause, evidence-backed fixes, a runbook checklist, a Jira ticket and a Slack alert — produced by collaborating AI agents, with a human approving every external action.
 
-**Live demo:** _add your deployment URL here_ · **Demo video:** _add link here_
+**Live demo:** `TODO: paste the Streamlit Cloud URL` · **Demo video:** `TODO: paste the video link` · **Repo:** https://github.com/punithcse/OpsPilot-AI
 
 ---
 
@@ -45,36 +45,59 @@ Upload ─► Security Guard ─► Log Intelligence ──(healthy)────
 ## What makes it production-minded
 - **Security:** redaction before AI, prompt-injection defence (logs are treated as untrusted data — see the `auth_failure_with_injection.log` sample), human approval for external actions, no automatic infrastructure changes.
 - **Cost optimisation:** deterministic parsing and grouping mean the LLM sees a compact summary, not 5,000 raw lines. A cheap model handles triage and checklists, a strong model handles reasoning, and identical prompts come from a SQLite cache at $0. Tokens and $ are shown for every agent.
-- **Reliability:** every LLM agent has a deterministic fallback, so the product still works with no API key or during a provider outage. Model output is validated with Pydantic, with a repair retry.
+- **Reliability:** every LLM agent has a deterministic fallback, so the product still works with no API key or during a provider outage. Structured output uses tool calling (the provider returns well-formed JSON), validated with Pydantic, with one retry. Tokens spent on a failed call are still reported.
+- **Measured cost:** the full 10-scenario eval suite costs about $0.03 on Claude Haiku 5.5 with 100% root-cause accuracy; re-runs are nearly free thanks to the cache.
 - **Observability:** LangSmith tracing for every agent call plus an in-app agent trace (mode, model, tokens, cost, latency).
 - **Evals:** `evals/` scores root-cause accuracy, severity accuracy and evidence verification against labelled scenarios.
 
 ## Tech stack
 Python · Streamlit · LangGraph · LangChain · OpenRouter · LlamaIndex · LanceDB · FastEmbed · LangSmith · SQLite · Jira Cloud REST API · Slack webhooks
 
-## Run locally
-```bash
+## Run locally (Windows PowerShell)
+```powershell
 python -m venv .venv
-# Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt
-cp .env.example .env        # then add your keys (all optional)
-streamlit run app.py
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+Copy-Item .env.example .env      # then add your keys (all optional)
+.\.venv\Scripts\python.exe scripts\check_setup.py
+.\.venv\Scripts\python.exe -m streamlit run app.py
 ```
-Without any keys the app runs in **heuristic mode**, which is fully functional for demos. Add `OPENROUTER_API_KEY` to turn on the LLM agents.
+macOS/Linux: use `.venv/bin/python` and `cp` instead.
+
+Without any keys the app runs in **heuristic mode**, which is fully functional for demos. Add `OPENROUTER_API_KEY` to turn on the LLM agents. **Step-by-step instructions for OpenRouter, Slack, Jira and LangSmith: [docs/SETUP_GUIDE.md](docs/SETUP_GUIDE.md).**
 
 ### Useful commands
-```bash
-pytest -q                               # unit + end-to-end workflow tests (offline)
-python -m evals.run_evals               # evaluation suite
-python -m rag.ingestion                 # rebuild the runbook vector index
-python scripts/generate_sample_logs.py  # regenerate demo logs
+```powershell
+.\.venv\Scripts\python.exe -m pytest -q                    # unit + end-to-end workflow tests (offline)
+.\.venv\Scripts\python.exe -m evals.run_evals              # evaluation suite
+.\.venv\Scripts\python.exe scripts\check_setup.py          # check keys and integrations
+.\.venv\Scripts\python.exe -m rag.ingestion                # rebuild the runbook vector index
+.\.venv\Scripts\python.exe scripts\generate_sample_logs.py # regenerate demo logs
 ```
+
+## Sample incidents (`data/sample_logs/`)
+| File | Scenario | Expected root cause |
+|---|---|---|
+| `db_pool_exhaustion.log` | Checkout outage after release v2.14.0 | database (connection pool) |
+| `k8s_oom_crashloop.log` | Recommendations down, JSON logs | memory (OOMKilled) |
+| `tls_cert_expiry.log` | Payments failing | expired partner TLS certificate |
+| `disk_full.log` | Orders failing, key=value logs | disk full |
+| `api_rate_limit.log` | Campaign emails failing | third-party rate limit (429) |
+| `auth_failure_with_injection.log` | 401s + a prompt-injection attempt in the log | auth |
+| `bad_deploy_null_pointer.log` | Cart errors after release v3.8.0 | application bug |
+| `redis_cache_outage.log` | Logins and carts failing | Redis cache outage |
+| `slow_query_missing_index.log` | Order history timing out after a migration | database (missing index) |
+| `healthy_service.log` | Normal traffic | no incident |
+
+## Adding scenarios and runbooks
+- **New incident log:** add a scenario function to `scripts/generate_sample_logs.py` (or drop a real, anonymised `.log` file into `data/sample_logs/`), then add a line to `evals/dataset.json` with `expected_category`, `expected_severity` and `must_mention`. Valid categories: `database, memory, disk, tls_certificate, cache, rate_limit, auth, kubernetes, network, performance, application, deployment, other`.
+- **New runbook:** add a Markdown file to `data/runbooks/` with a `# Title` and `## Symptoms / ## Immediate mitigation / ## Prevention` sections. The vector index rebuilds automatically on the next start.
+- Run `pytest -q` and the eval suite before committing.
 
 ## Configuration
 | Variable | Purpose |
 |---|---|
 | `OPENROUTER_API_KEY` | Enables the LLM agents |
-| `OPSPILOT_FAST_MODEL` / `OPSPILOT_REASONING_MODEL` | Model routing (defaults: Claude Haiku 5.5 / Claude Sonnet 5.5) |
+| `OPSPILOT_FAST_MODEL` / `OPSPILOT_REASONING_MODEL` | Model routing. Budget default: Claude Haiku 5.5 for both (~$0.003 per incident). Set the reasoning model to Claude Sonnet 5.5 (~$0.05 per incident) for deeper analysis |
 | `LANGSMITH_TRACING`, `LANGSMITH_API_KEY`, `LANGSMITH_PROJECT` | LangSmith tracing |
 | `JIRA_BASE_URL`, `JIRA_EMAIL`, `JIRA_API_TOKEN`, `JIRA_PROJECT_KEY`, `JIRA_ISSUE_TYPE` | Jira ticket creation |
 | `SLACK_WEBHOOK_URL` | Slack alerts |
@@ -96,11 +119,21 @@ security/               redaction
 rag/                    LlamaIndex + LanceDB ingestion and retrieval
 integrations/           Jira and Slack clients
 storage/                SQLite incident history + LLM cache
-data/sample_logs/       7 demo incident scenarios
-data/runbooks/          SRE runbooks (RAG knowledge base)
+data/sample_logs/       10 demo incident scenarios
+data/runbooks/          12 SRE runbooks (RAG knowledge base)
+docs/                   setup guide and demo script
+scripts/                sample-log generator and setup checker
 evals/                  labelled dataset + eval runner
 tests/                  pytest suite
 ```
 
+## Demo video
+Script and shot list: [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md)
+
 ## Team
-_Add team members and roles here._
+| Name | Role |
+|---|---|
+| `TODO` | Technical lead - architecture, agents, orchestration, deployment |
+| `TODO` | Incident scenarios and evaluation data |
+| `TODO` | Runbook knowledge base |
+| `TODO` | QA, documentation and demo video |

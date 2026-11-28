@@ -27,7 +27,7 @@ class Recommendation(BaseModel):
 
 
 class RemediationPlan(BaseModel):
-    recommendations: list[Recommendation] = Field(description="3-6 recommendations, most urgent first")
+    recommendations: list[Recommendation] = Field(description="3-5 recommendations, most urgent first")
     rollback_plan: str
     verification_steps: list[str]
 
@@ -36,7 +36,7 @@ def _prompt(state: IncidentState) -> str:
     rc = state["root_cause"]
     ev = "\n".join(f"- L{e['line']}: {clip(e['log'], 200)}" for e in rc["evidence"])
     docs = "\n\n".join(
-        f'<runbook source="{d["source"]}" title="{d["title"]}">\n{clip(d["text"], 1200)}\n</runbook>'
+        f'<runbook source="{d["source"]}" title="{d["title"]}">\n{clip(d["text"], 700)}\n</runbook>'
         for d in state["knowledge"]["documents"]
     )
     return f"""<role>You are the Remediation Agent, an experienced SRE writing the fix plan.</role>
@@ -54,6 +54,7 @@ def _prompt(state: IncidentState) -> str:
 - Order: stop the bleeding (immediate) -> fix the cause (short-term) -> prevent recurrence (long-term).
 - Commands are suggestions for a human operator; mark anything destructive as high risk.
 - Never invent hostnames or credentials; use placeholders like <service> or <namespace>.
+- Be concise: action and rationale max 30 words each, max 2 commands per recommendation, max 3 verification steps.
 </rules>"""
 
 

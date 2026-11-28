@@ -5,7 +5,7 @@ from __future__ import annotations
 PLAYBOOK: dict[str, dict] = {
     "database": {
         "label": "Database / connection pool",
-        "cause": "Database connection pool exhaustion: application instances hold or leak connections faster than they are released, so new requests time out waiting for a connection.",
+        "cause": "Database bottleneck: database connections or queries are exhausted or too slow (for example a leaking connection pool or slow queries), so requests time out waiting on the database.",
         "fixes": [
             ("Relieve pool pressure now", "Restart or scale out the affected service instances to release leaked connections; temporarily raise the pool size only if the database has spare connection capacity.", ["kubectl rollout restart deployment/<service>", "SELECT count(*), state FROM pg_stat_activity GROUP BY state;"], "medium", "immediate"),
             ("Find the connection leak", "Enable pool leak detection and look for code paths that open connections without closing them (missing try/finally, long transactions).", ["# HikariCP: leakDetectionThreshold=20000"], "low", "short-term"),
@@ -41,6 +41,16 @@ PLAYBOOK: dict[str, dict] = {
             ("Renew and deploy the certificate", "Renew via cert-manager / ACME or your CA, then reload the ingress or load balancer.", ["kubectl get certificates -A", "kubectl describe certificate <name> -n <ns>"], "medium", "immediate"),
             ("Automate renewal", "Use cert-manager or ACME auto-renewal and make sure renewals are monitored.", [], "low", "short-term"),
             ("Alert before expiry", "Alert 30, 14 and 7 days before any certificate expires.", [], "low", "long-term"),
+        ],
+    },
+    "cache": {
+        "label": "Cache (Redis) outage",
+        "cause": "Cache outage: the Redis cache became unreachable and no replica could take over, so session and cart lookups fail or fall back to slow paths.",
+        "fixes": [
+            ("Restore the cache node", "Check the Redis primary and Sentinel state; restart the failed node or promote a healthy replica.", ["redis-cli -h <host> -p 6379 ping", "redis-cli -p 26379 sentinel masters"], "medium", "immediate"),
+            ("Protect the database from fallback load", "Rate-limit or shed traffic on the slow fallback path so the database is not overloaded.", [], "low", "immediate"),
+            ("Add a replica for failover", "Run at least one healthy replica so Sentinel can fail over automatically.", [], "low", "short-term"),
+            ("Alert on cache health", "Alert on Redis availability, replication status and memory usage.", [], "low", "long-term"),
         ],
     },
     "rate_limit": {

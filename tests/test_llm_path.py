@@ -35,16 +35,22 @@ RESPONSES = {
 
 
 class FakeChat:
+    """Mimics ChatOpenAI.with_structured_output(..., include_raw=True)."""
     calls = 0
+
+    def with_structured_output(self, schema, **kwargs):
+        self.schema = schema
+        return self
 
     def invoke(self, messages, config=None):
         FakeChat.calls += 1
         agent = config["run_name"]
-        # first call for the root-cause agent returns broken JSON to exercise the repair retry
-        if agent == "Root Cause Agent" and not any(isinstance(m, AIMessage) for m in messages):
-            return AIMessage(content="not json", usage_metadata={"input_tokens": 100, "output_tokens": 5, "total_tokens": 105})
-        return AIMessage(content="```json\n" + json.dumps(RESPONSES[agent]) + "\n```",
-                         usage_metadata={"input_tokens": 1000, "output_tokens": 200, "total_tokens": 1200})
+        # first call for the root-cause agent returns an invalid tool call to exercise the retry
+        if agent == "Root Cause Agent" and len(messages) == 2:
+            raw = AIMessage(content="", usage_metadata={"input_tokens": 100, "output_tokens": 5, "total_tokens": 105})
+            return {"raw": raw, "parsed": None, "parsing_error": ValueError("bad tool arguments")}
+        raw = AIMessage(content="", usage_metadata={"input_tokens": 1000, "output_tokens": 200, "total_tokens": 1200})
+        return {"raw": raw, "parsed": self.schema.model_validate(RESPONSES[agent]), "parsing_error": None}
 
 
 def test_llm_path(monkeypatch):
@@ -74,6 +80,9 @@ def test_llm_path(monkeypatch):
 
 def test_llm_failure_falls_back(monkeypatch):
     class Broken:
+        def with_structured_output(self, *a, **k):
+            return self
+
         def invoke(self, *a, **k):
             raise ConnectionError("provider down")
 
@@ -84,3 +93,19 @@ def test_llm_failure_falls_back(monkeypatch):
     assert state["root_cause"]["category"] == "tls_certificate"
     rca = next(t for t in state["trace"] if t["agent"] == "Root Cause Agent")
     assert rca["mode"] == "heuristic" and "provider down" in rca["detail"]
+
+
+def test_failed_call_cost_is_still_reported(monkeypatch):
+    class AlwaysInvalid(FakeChat):
+        def invoke(self, messages, config=None):
+            raw = AIMessage(content="", usage_metadata={"input_tokens": 500, "output_tokens": 100, "total_tokens": 600})
+            return {"raw": raw, "parsed": None, "parsing_error": ValueError("bad")}
+
+    monkeypatch.setenv("OPENROUTER_API_KEY", "test-key")
+    monkeypatch.setattr(client, "_chat_model", lambda model, max_tokens: AlwaysInvalid())
+    text = (SAMPLE_LOGS_DIR / "disk_full.log").read_text(encoding="utf-8")
+    _, state = run_until_approval(build_graph(), text, "disk.log")
+    rca = next(t for t in state["trace"] if t["agent"] == "Root Cause Agent")
+    assert rca["mode"] == "heuristic"
+    assert rca["input_tokens"] == 1000 and rca["output_tokens"] == 200  # two attempts counted
+    assert state["root_cause"]["category"] == "disk"

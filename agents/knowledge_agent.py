@@ -19,7 +19,7 @@ def knowledge_agent(state: IncidentState) -> dict:
     top_sig = state["summary"]["signatures"][0]["signature"] if state["summary"]["signatures"] else ""
     query = f"{rc['category_label']}: {rc['root_cause']} {clip(top_sig, 150)}"
 
-    docs = retriever.retrieve(query, k=4)
+    docs = retriever.retrieve(query, k=3)
     try:
         similar = find_similar_incidents(rc["category"], exclude_id=state.get("incident_id"))
     except Exception:

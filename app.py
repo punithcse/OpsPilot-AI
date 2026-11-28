@@ -38,6 +38,9 @@ SAMPLES = {
     "disk_full.log": "💾 Orders failing - disk full on database volume (key=value logs)",
     "api_rate_limit.log": "📧 Emails failing - third-party API rate limiting",
     "auth_failure_with_injection.log": "🛡️ Auth failures + prompt-injection attempt",
+    "bad_deploy_null_pointer.log": "🚢 Cart errors after release v3.8.0 - NullPointerException",
+    "redis_cache_outage.log": "🧠 Logins & carts failing - Redis cache outage",
+    "slow_query_missing_index.log": "🐢 Order history timing out - slow query after migration",
     "healthy_service.log": "✅ Healthy service (no incident)",
 }
 

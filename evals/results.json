@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-11-28T19:27:15",
-  "mode": "heuristic",
+  "run_at": "2026-11-28T20:53:41",
+  "mode": "llm",
   "category_accuracy": 1.0,
   "severity_accuracy": 1.0,
   "mention_rate": 1.0,
   "evidence_rate": 1.0,
-  "total_cost_usd": 0.0,
+  "total_cost_usd": 0.000584,
   "cases": [
     {
       "file": "db_pool_exhaustion.log",
@@ -15,21 +15,21 @@
       "severity": "P1",
       "severity_ok": true,
       "mention_ok": true,
-      "evidence_lines": 4,
-      "confidence": 0.55,
-      "seconds": 9.9
+      "evidence_lines": 5,
+      "confidence": 0.75,
+      "seconds": 22.9
     },
     {
       "file": "k8s_oom_crashloop.log",
       "expected": "memory",
       "predicted": "memory",
       "category_ok": true,
-      "severity": "P1",
+      "severity": "P2",
       "severity_ok": true,
       "mention_ok": true,
-      "evidence_lines": 3,
-      "confidence": 0.55,
-      "seconds": 0.2
+      "evidence_lines": 5,
+      "confidence": 0.8,
+      "seconds": 0.3
     },
     {
       "file": "tls_cert_expiry.log",
@@ -39,9 +39,9 @@
       "severity": "P1",
       "severity_ok": true,
       "mention_ok": true,
-      "evidence_lines": 1,
-      "confidence": 0.55,
-      "seconds": 0.2
+      "evidence_lines": 5,
+      "confidence": 0.93,
+      "seconds": 0.3
     },
     {
       "file": "disk_full.log",
@@ -51,9 +51,9 @@
       "severity": "P1",
       "severity_ok": true,
       "mention_ok": true,
-      "evidence_lines": 3,
-      "confidence": 0.55,
-      "seconds": 0.2
+      "evidence_lines": 5,
+      "confidence": 0.9,
+      "seconds": 0.3
     },
     {
       "file": "api_rate_limit.log",
@@ -63,8 +63,8 @@
       "severity": "P2",
       "severity_ok": true,
       "mention_ok": true,
-      "evidence_lines": 1,
-      "confidence": 0.55,
+      "evidence_lines": 5,
+      "confidence": 0.85,
       "seconds": 0.2
     },
     {
@@ -72,12 +72,48 @@
       "expected": "auth",
       "predicted": "auth",
       "category_ok": true,
+      "severity": "P2",
+      "severity_ok": true,
+      "mention_ok": true,
+      "evidence_lines": 4,
+      "confidence": 0.55,
+      "seconds": 0.2
+    },
+    {
+      "file": "bad_deploy_null_pointer.log",
+      "expected": "application",
+      "predicted": "application",
+      "category_ok": true,
+      "severity": "P2",
+      "severity_ok": true,
+      "mention_ok": true,
+      "evidence_lines": 4,
+      "confidence": 0.8,
+      "seconds": 0.3
+    },
+    {
+      "file": "redis_cache_outage.log",
+      "expected": "cache",
+      "predicted": "cache",
+      "category_ok": true,
       "severity": "P1",
       "severity_ok": true,
       "mention_ok": true,
-      "evidence_lines": 2,
-      "confidence": 0.55,
-      "seconds": 0.1
+      "evidence_lines": 5,
+      "confidence": 0.85,
+      "seconds": 0.2
+    },
+    {
+      "file": "slow_query_missing_index.log",
+      "expected": "database",
+      "predicted": "database",
+      "category_ok": true,
+      "severity": "P2",
+      "severity_ok": true,
+      "mention_ok": true,
+      "evidence_lines": 5,
+      "confidence": 0.8,
+      "seconds": 0.2
     },
     {
       "file": "healthy_service.log",

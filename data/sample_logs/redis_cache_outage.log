@@ -1,0 +1,1305 @@
+2026-11-28 12:00:00.000 INFO  [inventory-service] Stock check sku-274 ok
+2026-11-28 12:00:00.236 INFO  [api-gateway] GET /api/v1/cart 200 13ms
+2026-11-28 12:00:00.639 DEBUG [auth-service] Token refreshed for session 558298e2
+2026-11-28 12:00:01.120 INFO  [payment-service] Payment intent ba6ace6c created
+2026-11-28 12:00:01.372 INFO  [payment-service] Payment intent f3868254 created
+2026-11-28 12:00:01.754 INFO  [api-gateway] GET /api/v1/cart 200 55ms
+2026-11-28 12:00:01.976 INFO  [api-gateway] GET /api/v1/cart 200 141ms
+2026-11-28 12:00:02.444 INFO  [api-gateway] GET /api/v1/products 200 110ms
+2026-11-28 12:00:02.662 INFO  [checkout-service] Order ac9abb0c validated
+2026-11-28 12:00:03.043 INFO  [api-gateway] GET /api/v1/products 200 80ms
+2026-11-28 12:00:03.412 INFO  [checkout-service] Order cf3c17e5 validated
+2026-11-28 12:00:03.680 INFO  [payment-service] Payment intent e11e99fb created
+2026-11-28 12:00:03.874 INFO  [inventory-service] Stock check sku-25 ok
+2026-11-28 12:00:04.161 INFO  [inventory-service] Stock check sku-612 ok
+2026-11-28 12:00:04.328 INFO  [api-gateway] GET /api/v1/products 200 160ms
+2026-11-28 12:00:04.597 INFO  [checkout-service] Order e4794195 validated
+2026-11-28 12:00:04.831 DEBUG [auth-service] Token refreshed for session 8034a6a7
+2026-11-28 12:00:05.290 INFO  [inventory-service] Stock check sku-203 ok
+2026-11-28 12:00:05.671 INFO  [api-gateway] GET /api/v1/products 200 113ms
+2026-11-28 12:00:05.884 INFO  [payment-service] Payment intent 25362104 created
+2026-11-28 12:00:06.361 INFO  [payment-service] Payment intent 0dde4b94 created
+2026-11-28 12:00:06.811 INFO  [payment-service] Payment intent da1bddc6 created
+2026-11-28 12:00:07.114 INFO  [payment-service] Payment intent ff7a9631 created
+2026-11-28 12:00:07.342 INFO  [search-service] Query served in 115ms (hits=928)
+2026-11-28 12:00:07.629 INFO  [api-gateway] GET /api/v1/cart 200 168ms
+2026-11-28 12:00:07.982 INFO  [search-service] Query served in 145ms (hits=579)
+2026-11-28 12:00:08.192 INFO  [search-service] Query served in 100ms (hits=885)
+2026-11-28 12:00:08.657 INFO  [checkout-service] Order 35c490fa validated
+2026-11-28 12:00:08.924 DEBUG [auth-service] Token refreshed for session 61027d4d
+2026-11-28 12:00:09.401 INFO  [checkout-service] Order 6efe9b64 validated
+2026-11-28 12:00:09.676 INFO  [api-gateway] GET /api/v1/cart 200 125ms
+2026-11-28 12:00:09.887 INFO  [checkout-service] Order 48ee59b5 validated
+2026-11-28 12:00:10.317 INFO  [search-service] Query served in 26ms (hits=391)
+2026-11-28 12:00:10.769 INFO  [search-service] Query served in 121ms (hits=355)
+2026-11-28 12:00:11.062 DEBUG [auth-service] Token refreshed for session 6ccd428d
+2026-11-28 12:00:11.346 INFO  [api-gateway] GET /api/v1/products 200 114ms
+2026-11-28 12:00:11.798 INFO  [checkout-service] Order aae1a1d5 validated
+2026-11-28 12:00:12.051 INFO  [payment-service] Payment intent 07851326 created
+2026-11-28 12:00:12.305 INFO  [checkout-service] Order fc7561aa validated
+2026-11-28 12:00:12.781 INFO  [api-gateway] GET /api/v1/cart 200 15ms
+2026-11-28 12:00:13.177 INFO  [api-gateway] GET /api/v1/cart 200 111ms
+2026-11-28 12:00:13.350 INFO  [search-service] Query served in 102ms (hits=145)
+2026-11-28 12:00:13.762 DEBUG [auth-service] Token refreshed for session 2326111a
+2026-11-28 12:00:13.972 INFO  [payment-service] Payment intent 4bc7556d created
+2026-11-28 12:00:14.198 INFO  [api-gateway] GET /api/v1/products 200 119ms
+2026-11-28 12:00:14.651 INFO  [search-service] Query served in 110ms (hits=909)
+2026-11-28 12:00:14.903 INFO  [payment-service] Payment intent c58e70c9 created
+2026-11-28 12:00:15.380 INFO  [inventory-service] Stock check sku-946 ok
+2026-11-28 12:00:15.570 INFO  [checkout-service] Order 20db29c4 validated
+2026-11-28 12:00:16.058 INFO  [search-service] Query served in 33ms (hits=799)
+2026-11-28 12:00:16.337 INFO  [search-service] Query served in 15ms (hits=181)
+2026-11-28 12:00:16.745 INFO  [inventory-service] Stock check sku-559 ok
+2026-11-28 12:00:17.109 INFO  [api-gateway] GET /api/v1/products 200 56ms
+2026-11-28 12:00:17.578 INFO  [checkout-service] Order 110b98e8 validated
+2026-11-28 12:00:18.077 INFO  [api-gateway] GET /api/v1/products 200 160ms
+2026-11-28 12:00:18.466 DEBUG [auth-service] Token refreshed for session 8603cbd1
+2026-11-28 12:00:18.907 INFO  [payment-service] Payment intent e09ed5d2 created
+2026-11-28 12:00:19.366 DEBUG [auth-service] Token refreshed for session 10773c7e
+2026-11-28 12:00:19.646 INFO  [payment-service] Payment intent 1a6bf9a0 created
+2026-11-28 12:00:20.063 INFO  [inventory-service] Stock check sku-911 ok
+2026-11-28 12:00:20.555 INFO  [payment-service] Payment intent adc55ff7 created
+2026-11-28 12:00:20.735 INFO  [checkout-service] Order e0f4b68f validated
+2026-11-28 12:00:21.019 INFO  [checkout-service] Order 9fff1517 validated
+2026-11-28 12:00:21.309 INFO  [api-gateway] GET /api/v1/products 200 171ms
+2026-11-28 12:00:21.788 INFO  [api-gateway] GET /api/v1/products 200 116ms
+2026-11-28 12:00:21.989 INFO  [api-gateway] GET /api/v1/products 200 60ms
+2026-11-28 12:00:22.247 INFO  [api-gateway] GET /api/v1/products 200 28ms
+2026-11-28 12:00:22.732 INFO  [inventory-service] Stock check sku-487 ok
+2026-11-28 12:00:22.911 INFO  [payment-service] Payment intent 5575d718 created
+2026-11-28 12:00:23.241 INFO  [api-gateway] GET /api/v1/products 200 130ms
+2026-11-28 12:00:23.709 INFO  [api-gateway] GET /api/v1/cart 200 110ms
+2026-11-28 12:00:23.945 INFO  [api-gateway] GET /api/v1/products 200 101ms
+2026-11-28 12:00:24.342 INFO  [search-service] Query served in 45ms (hits=992)
+2026-11-28 12:00:24.621 INFO  [api-gateway] GET /api/v1/products 200 40ms
+2026-11-28 12:00:24.825 INFO  [payment-service] Payment intent 5f576f4c created
+2026-11-28 12:00:25.003 INFO  [inventory-service] Stock check sku-206 ok
+2026-11-28 12:00:25.358 INFO  [search-service] Query served in 174ms (hits=242)
+2026-11-28 12:00:25.526 INFO  [checkout-service] Order aecad294 validated
+2026-11-28 12:00:25.699 INFO  [inventory-service] Stock check sku-626 ok
+2026-11-28 12:00:25.876 INFO  [api-gateway] GET /api/v1/products 200 144ms
+2026-11-28 12:00:26.071 INFO  [checkout-service] Order da050e7f validated
+2026-11-28 12:00:26.546 INFO  [search-service] Query served in 68ms (hits=61)
+2026-11-28 12:00:26.852 INFO  [api-gateway] GET /api/v1/cart 200 88ms
+2026-11-28 12:00:27.113 INFO  [checkout-service] Order ee4119c8 validated
+2026-11-28 12:00:27.433 INFO  [search-service] Query served in 36ms (hits=326)
+2026-11-28 12:00:27.823 INFO  [api-gateway] GET /api/v1/cart 200 118ms
+2026-11-28 12:00:28.240 DEBUG [auth-service] Token refreshed for session e17de408
+2026-11-28 12:00:28.610 INFO  [inventory-service] Stock check sku-284 ok
+2026-11-28 12:00:28.930 INFO  [inventory-service] Stock check sku-947 ok
+2026-11-28 12:00:29.387 INFO  [inventory-service] Stock check sku-191 ok
+2026-11-28 12:00:29.721 INFO  [inventory-service] Stock check sku-95 ok
+2026-11-28 12:00:29.974 INFO  [checkout-service] Order 06e08084 validated
+2026-11-28 12:00:30.248 INFO  [payment-service] Payment intent a8a4aa8b created
+2026-11-28 12:00:30.484 INFO  [payment-service] Payment intent 567d1bb3 created
+2026-11-28 12:00:30.878 DEBUG [auth-service] Token refreshed for session c2f876b4
+2026-11-28 12:00:31.241 INFO  [api-gateway] GET /api/v1/cart 200 150ms
+2026-11-28 12:00:31.445 INFO  [api-gateway] GET /api/v1/products 200 153ms
+2026-11-28 12:00:31.727 INFO  [search-service] Query served in 94ms (hits=854)
+2026-11-28 12:00:32.156 DEBUG [auth-service] Token refreshed for session 7696a3f6
+2026-11-28 12:00:32.323 INFO  [checkout-service] Order 34828f54 validated
+2026-11-28 12:00:32.603 INFO  [api-gateway] GET /api/v1/products 200 92ms
+2026-11-28 12:00:32.845 INFO  [checkout-service] Order b190fa85 validated
+2026-11-28 12:00:33.271 INFO  [search-service] Query served in 115ms (hits=860)
+2026-11-28 12:00:33.639 INFO  [inventory-service] Stock check sku-890 ok
+2026-11-28 12:00:33.874 DEBUG [auth-service] Token refreshed for session 5be700da
+2026-11-28 12:00:34.178 INFO  [api-gateway] GET /api/v1/cart 200 94ms
+2026-11-28 12:00:34.634 INFO  [api-gateway] GET /api/v1/cart 200 168ms
+2026-11-28 12:00:34.891 DEBUG [auth-service] Token refreshed for session 026b51fd
+2026-11-28 12:00:35.067 INFO  [checkout-service] Order 85c57398 validated
+2026-11-28 12:00:35.451 INFO  [search-service] Query served in 35ms (hits=292)
+2026-11-28 12:00:35.690 DEBUG [auth-service] Token refreshed for session 7a933b52
+2026-11-28 12:00:35.974 INFO  [api-gateway] GET /api/v1/cart 200 96ms
+2026-11-28 12:00:36.317 INFO  [payment-service] Payment intent 0d040b6c created
+2026-11-28 12:00:36.625 INFO  [checkout-service] Order 941cefb0 validated
+2026-11-28 12:00:37.066 INFO  [search-service] Query served in 36ms (hits=138)
+2026-11-28 12:00:37.406 INFO  [api-gateway] GET /api/v1/cart 200 151ms
+2026-11-28 12:00:37.788 INFO  [api-gateway] GET /api/v1/cart 200 143ms
+2026-11-28 12:00:38.245 INFO  [inventory-service] Stock check sku-569 ok
+2026-11-28 12:00:38.436 INFO  [search-service] Query served in 102ms (hits=382)
+2026-11-28 12:00:38.633 INFO  [checkout-service] Order e2fd98e4 validated
+2026-11-28 12:00:39.022 INFO  [payment-service] Payment intent 8e549e79 created
+2026-11-28 12:00:39.273 DEBUG [auth-service] Token refreshed for session e414ef8f
+2026-11-28 12:00:39.572 INFO  [api-gateway] GET /api/v1/cart 200 132ms
+2026-11-28 12:00:39.833 INFO  [search-service] Query served in 147ms (hits=956)
+2026-11-28 12:00:40.275 INFO  [checkout-service] Order f994290a validated
+2026-11-28 12:00:40.455 INFO  [api-gateway] GET /api/v1/products 200 162ms
+2026-11-28 12:00:40.723 INFO  [payment-service] Payment intent 4894a7a8 created
+2026-11-28 12:00:40.955 INFO  [checkout-service] Order 6545a275 validated
+2026-11-28 12:00:41.160 INFO  [inventory-service] Stock check sku-476 ok
+2026-11-28 12:00:41.347 INFO  [checkout-service] Order d6c06580 validated
+2026-11-28 12:00:41.807 INFO  [payment-service] Payment intent a3177dc3 created
+2026-11-28 12:00:42.240 DEBUG [auth-service] Token refreshed for session d851e644
+2026-11-28 12:00:42.662 INFO  [api-gateway] GET /api/v1/cart 200 109ms
+2026-11-28 12:00:43.031 INFO  [api-gateway] GET /api/v1/cart 200 85ms
+2026-11-28 12:00:43.289 INFO  [search-service] Query served in 174ms (hits=97)
+2026-11-28 12:00:43.717 INFO  [inventory-service] Stock check sku-260 ok
+2026-11-28 12:00:44.074 DEBUG [auth-service] Token refreshed for session 8972003b
+2026-11-28 12:00:44.341 INFO  [payment-service] Payment intent a58f806d created
+2026-11-28 12:00:44.744 INFO  [checkout-service] Order 34ca80fa validated
+2026-11-28 12:00:44.917 INFO  [api-gateway] GET /api/v1/cart 200 130ms
+2026-11-28 12:00:45.213 INFO  [checkout-service] Order 39ba613d validated
+2026-11-28 12:00:45.470 INFO  [payment-service] Payment intent 6a2662ae created
+2026-11-28 12:00:45.775 INFO  [checkout-service] Order 59251b49 validated
+2026-11-28 12:00:46.227 INFO  [api-gateway] GET /api/v1/cart 200 153ms
+2026-11-28 12:00:46.461 INFO  [payment-service] Payment intent 16cd0da8 created
+2026-11-28 12:00:46.734 INFO  [api-gateway] GET /api/v1/products 200 78ms
+2026-11-28 12:00:47.124 INFO  [checkout-service] Order 8ebfe71b validated
+2026-11-28 12:00:47.328 INFO  [api-gateway] GET /api/v1/products 200 116ms
+2026-11-28 12:00:47.584 INFO  [api-gateway] GET /api/v1/products 200 74ms
+2026-11-28 12:00:48.010 DEBUG [auth-service] Token refreshed for session 5d352816
+2026-11-28 12:00:48.274 INFO  [payment-service] Payment intent b91ce8cc created
+2026-11-28 12:00:48.704 INFO  [inventory-service] Stock check sku-998 ok
+2026-11-28 12:00:49.149 INFO  [checkout-service] Order 75134ece validated
+2026-11-28 12:00:49.462 INFO  [inventory-service] Stock check sku-766 ok
+2026-11-28 12:00:49.681 INFO  [api-gateway] GET /api/v1/products 200 103ms
+2026-11-28 12:00:49.961 INFO  [inventory-service] Stock check sku-463 ok
+2026-11-28 12:00:50.318 INFO  [api-gateway] GET /api/v1/products 200 116ms
+2026-11-28 12:00:50.577 INFO  [api-gateway] GET /api/v1/products 200 177ms
+2026-11-28 12:00:51.072 INFO  [checkout-service] Order 7e97a4e3 validated
+2026-11-28 12:00:51.396 INFO  [inventory-service] Stock check sku-266 ok
+2026-11-28 12:00:51.661 DEBUG [auth-service] Token refreshed for session 2b3d4e55
+2026-11-28 12:00:51.842 INFO  [api-gateway] GET /api/v1/cart 200 86ms
+2026-11-28 12:00:52.273 INFO  [api-gateway] GET /api/v1/products 200 163ms
+2026-11-28 12:00:52.541 INFO  [inventory-service] Stock check sku-390 ok
+2026-11-28 12:00:52.966 INFO  [checkout-service] Order f8de4e47 validated
+2026-11-28 12:00:53.169 DEBUG [auth-service] Token refreshed for session a9b81a28
+2026-11-28 12:00:53.408 INFO  [search-service] Query served in 119ms (hits=187)
+2026-11-28 12:00:53.675 INFO  [checkout-service] Order 48c1c1ad validated
+2026-11-28 12:00:54.084 INFO  [search-service] Query served in 141ms (hits=979)
+2026-11-28 12:00:54.410 INFO  [payment-service] Payment intent c5e906f8 created
+2026-11-28 12:00:54.813 INFO  [api-gateway] GET /api/v1/products 200 163ms
+2026-11-28 12:00:55.223 INFO  [search-service] Query served in 34ms (hits=418)
+2026-11-28 12:00:55.561 INFO  [api-gateway] GET /api/v1/products 200 134ms
+2026-11-28 12:00:55.999 DEBUG [auth-service] Token refreshed for session fe03e02f
+2026-11-28 12:00:56.415 INFO  [payment-service] Payment intent 89239625 created
+2026-11-28 12:00:56.640 DEBUG [auth-service] Token refreshed for session 03268d8d
+2026-11-28 12:00:56.951 INFO  [inventory-service] Stock check sku-881 ok
+2026-11-28 12:00:57.408 INFO  [payment-service] Payment intent c3d63f42 created
+2026-11-28 12:00:57.660 INFO  [checkout-service] Order d82dd0fa validated
+2026-11-28 12:00:57.994 DEBUG [auth-service] Token refreshed for session e250106c
+2026-11-28 12:00:58.350 INFO  [checkout-service] Order 297319f9 validated
+2026-11-28 12:00:58.678 INFO  [payment-service] Payment intent 54b800b4 created
+2026-11-28 12:00:58.885 INFO  [search-service] Query served in 95ms (hits=716)
+2026-11-28 12:00:59.196 INFO  [api-gateway] GET /api/v1/products 200 156ms
+2026-11-28 12:00:59.392 DEBUG [auth-service] Token refreshed for session cefddd82
+2026-11-28 12:00:59.593 INFO  [checkout-service] Order 3b900283 validated
+2026-11-28 12:00:59.909 INFO  [search-service] Query served in 108ms (hits=523)
+2026-11-28 12:01:00.096 INFO  [api-gateway] GET /api/v1/cart 200 54ms
+2026-11-28 12:01:00.322 DEBUG [auth-service] Token refreshed for session 146c9508
+2026-11-28 12:01:00.635 INFO  [api-gateway] GET /api/v1/products 200 135ms
+2026-11-28 12:01:00.828 INFO  [inventory-service] Stock check sku-855 ok
+2026-11-28 12:01:01.038 INFO  [checkout-service] Order 1edfb5fd validated
+2026-11-28 12:01:01.285 INFO  [checkout-service] Order 5f4725ec validated
+2026-11-28 12:01:01.565 INFO  [api-gateway] GET /api/v1/cart 200 62ms
+2026-11-28 12:01:02.006 INFO  [api-gateway] GET /api/v1/cart 200 116ms
+2026-11-28 12:01:02.309 INFO  [inventory-service] Stock check sku-714 ok
+2026-11-28 12:01:02.520 INFO  [checkout-service] Order fd04639e validated
+2026-11-28 12:01:02.780 INFO  [search-service] Query served in 17ms (hits=613)
+2026-11-28 12:01:03.141 INFO  [api-gateway] GET /api/v1/cart 200 128ms
+2026-11-28 12:01:03.614 INFO  [api-gateway] GET /api/v1/products 200 169ms
+2026-11-28 12:01:04.059 INFO  [search-service] Query served in 97ms (hits=227)
+2026-11-28 12:01:04.397 INFO  [search-service] Query served in 72ms (hits=560)
+2026-11-28 12:01:04.883 INFO  [api-gateway] GET /api/v1/products 200 39ms
+2026-11-28 12:01:05.234 DEBUG [auth-service] Token refreshed for session f247e2fc
+2026-11-28 12:01:05.730 INFO  [api-gateway] GET /api/v1/cart 200 126ms
+2026-11-28 12:01:06.230 INFO  [api-gateway] GET /api/v1/products 200 172ms
+2026-11-28 12:01:06.694 INFO  [checkout-service] Order 5e3db761 validated
+2026-11-28 12:01:07.010 INFO  [search-service] Query served in 64ms (hits=627)
+2026-11-28 12:01:07.258 INFO  [inventory-service] Stock check sku-243 ok
+2026-11-28 12:01:07.713 INFO  [api-gateway] GET /api/v1/cart 200 16ms
+2026-11-28 12:01:07.971 DEBUG [auth-service] Token refreshed for session a07a492e
+2026-11-28 12:01:08.343 INFO  [api-gateway] GET /api/v1/cart 200 119ms
+2026-11-28 12:01:08.652 DEBUG [auth-service] Token refreshed for session 7a9b1835
+2026-11-28 12:01:09.030 INFO  [api-gateway] GET /api/v1/cart 200 83ms
+2026-11-28 12:01:09.455 INFO  [api-gateway] GET /api/v1/cart 200 48ms
+2026-11-28 12:01:09.754 INFO  [api-gateway] GET /api/v1/products 200 106ms
+2026-11-28 12:01:09.970 DEBUG [auth-service] Token refreshed for session a53603f9
+2026-11-28 12:01:10.467 INFO  [api-gateway] GET /api/v1/products 200 12ms
+2026-11-28 12:01:10.878 INFO  [search-service] Query served in 155ms (hits=170)
+2026-11-28 12:01:11.311 INFO  [payment-service] Payment intent f1b2cd1b created
+2026-11-28 12:01:11.618 INFO  [api-gateway] GET /api/v1/cart 200 54ms
+2026-11-28 12:01:11.793 INFO  [payment-service] Payment intent d954b4fe created
+2026-11-28 12:01:12.057 INFO  [api-gateway] GET /api/v1/products 200 114ms
+2026-11-28 12:01:12.469 INFO  [api-gateway] GET /api/v1/products 200 25ms
+2026-11-28 12:01:12.732 INFO  [checkout-service] Order 4dc5fffd validated
+2026-11-28 12:01:12.934 INFO  [inventory-service] Stock check sku-821 ok
+2026-11-28 12:01:13.207 INFO  [payment-service] Payment intent 346e727b created
+2026-11-28 12:01:13.421 INFO  [api-gateway] GET /api/v1/products 200 67ms
+2026-11-28 12:01:13.822 INFO  [search-service] Query served in 59ms (hits=587)
+2026-11-28 12:01:14.128 DEBUG [auth-service] Token refreshed for session 19323b90
+2026-11-28 12:01:14.575 INFO  [checkout-service] Order 24c3a4f1 validated
+2026-11-28 12:01:14.761 INFO  [checkout-service] Order da33cfcf validated
+2026-11-28 12:01:15.095 INFO  [payment-service] Payment intent ee4677f5 created
+2026-11-28 12:01:15.551 INFO  [api-gateway] GET /api/v1/cart 200 57ms
+2026-11-28 12:01:15.744 INFO  [inventory-service] Stock check sku-661 ok
+2026-11-28 12:01:16.088 INFO  [payment-service] Payment intent 2191870e created
+2026-11-28 12:01:16.326 INFO  [payment-service] Payment intent b03723dc created
+2026-11-28 12:01:16.764 INFO  [inventory-service] Stock check sku-747 ok
+2026-11-28 12:01:17.236 INFO  [inventory-service] Stock check sku-230 ok
+2026-11-28 12:01:17.502 INFO  [inventory-service] Stock check sku-63 ok
+2026-11-28 12:01:17.909 DEBUG [auth-service] Token refreshed for session 244362e8
+2026-11-28 12:01:18.156 INFO  [inventory-service] Stock check sku-383 ok
+2026-11-28 12:01:18.417 INFO  [checkout-service] Order 9f74d32f validated
+2026-11-28 12:01:18.600 INFO  [api-gateway] GET /api/v1/cart 200 28ms
+2026-11-28 12:01:18.801 INFO  [checkout-service] Order d4c8240e validated
+2026-11-28 12:01:19.028 DEBUG [auth-service] Token refreshed for session 70dc398c
+2026-11-28 12:01:19.303 INFO  [search-service] Query served in 113ms (hits=300)
+2026-11-28 12:01:19.797 INFO  [inventory-service] Stock check sku-323 ok
+2026-11-28 12:01:20.143 INFO  [api-gateway] GET /api/v1/cart 200 62ms
+2026-11-28 12:01:20.331 INFO  [search-service] Query served in 24ms (hits=742)
+2026-11-28 12:01:20.799 INFO  [api-gateway] GET /api/v1/products 200 128ms
+2026-11-28 12:01:21.177 INFO  [payment-service] Payment intent b693163a created
+2026-11-28 12:01:21.652 INFO  [payment-service] Payment intent bebfc0be created
+2026-11-28 12:01:21.911 INFO  [search-service] Query served in 125ms (hits=57)
+2026-11-28 12:01:22.101 INFO  [search-service] Query served in 79ms (hits=240)
+2026-11-28 12:01:22.280 INFO  [checkout-service] Order 0d148f8d validated
+2026-11-28 12:01:22.665 INFO  [api-gateway] GET /api/v1/products 200 95ms
+2026-11-28 12:01:23.038 INFO  [api-gateway] GET /api/v1/products 200 119ms
+2026-11-28 12:01:23.468 INFO  [checkout-service] Order 3f65d2c1 validated
+2026-11-28 12:01:23.876 INFO  [search-service] Query served in 52ms (hits=185)
+2026-11-28 12:01:24.067 INFO  [search-service] Query served in 105ms (hits=407)
+2026-11-28 12:01:24.415 INFO  [checkout-service] Order 8d839ee2 validated
+2026-11-28 12:01:24.594 INFO  [payment-service] Payment intent 57565b5b created
+2026-11-28 12:01:25.007 INFO  [api-gateway] GET /api/v1/products 200 92ms
+2026-11-28 12:01:25.235 INFO  [inventory-service] Stock check sku-399 ok
+2026-11-28 12:01:25.705 INFO  [payment-service] Payment intent 590aef5f created
+2026-11-28 12:01:26.118 INFO  [payment-service] Payment intent f50e0250 created
+2026-11-28 12:01:26.472 INFO  [inventory-service] Stock check sku-580 ok
+2026-11-28 12:01:26.825 INFO  [api-gateway] GET /api/v1/products 200 86ms
+2026-11-28 12:01:27.294 INFO  [checkout-service] Order 76adaaf0 validated
+2026-11-28 12:01:27.556 INFO  [inventory-service] Stock check sku-697 ok
+2026-11-28 12:01:27.887 INFO  [inventory-service] Stock check sku-559 ok
+2026-11-28 12:01:28.227 INFO  [api-gateway] GET /api/v1/cart 200 27ms
+2026-11-28 12:01:28.422 INFO  [search-service] Query served in 126ms (hits=873)
+2026-11-28 12:01:28.690 INFO  [api-gateway] GET /api/v1/products 200 171ms
+2026-11-28 12:01:28.926 INFO  [checkout-service] Order 92c69c4d validated
+2026-11-28 12:01:29.396 INFO  [checkout-service] Order 2af44219 validated
+2026-11-28 12:01:29.624 DEBUG [auth-service] Token refreshed for session e50abd27
+2026-11-28 12:01:29.800 INFO  [search-service] Query served in 65ms (hits=238)
+2026-11-28 12:01:30.296 INFO  [payment-service] Payment intent df819170 created
+2026-11-28 12:01:30.575 INFO  [api-gateway] GET /api/v1/products 200 90ms
+2026-11-28 12:01:30.937 INFO  [api-gateway] GET /api/v1/products 200 81ms
+2026-11-28 12:01:31.360 INFO  [search-service] Query served in 126ms (hits=187)
+2026-11-28 12:01:31.712 INFO  [checkout-service] Order c118079d validated
+2026-11-28 12:01:31.902 INFO  [api-gateway] GET /api/v1/products 200 94ms
+2026-11-28 12:01:32.402 INFO  [search-service] Query served in 175ms (hits=3)
+2026-11-28 12:01:32.625 INFO  [api-gateway] GET /api/v1/products 200 55ms
+2026-11-28 12:01:33.052 INFO  [payment-service] Payment intent c65d890e created
+2026-11-28 12:01:33.456 INFO  [payment-service] Payment intent a445ec0f created
+2026-11-28 12:01:33.855 INFO  [search-service] Query served in 38ms (hits=888)
+2026-11-28 12:01:34.217 INFO  [api-gateway] GET /api/v1/cart 200 49ms
+2026-11-28 12:01:34.671 INFO  [checkout-service] Order 8adf7cd6 validated
+2026-11-28 12:01:35.134 INFO  [api-gateway] GET /api/v1/products 200 172ms
+2026-11-28 12:01:35.556 INFO  [api-gateway] GET /api/v1/products 200 170ms
+2026-11-28 12:01:35.896 INFO  [api-gateway] GET /api/v1/products 200 96ms
+2026-11-28 12:01:36.088 INFO  [payment-service] Payment intent eecd599c created
+2026-11-28 12:01:36.534 INFO  [api-gateway] GET /api/v1/products 200 112ms
+2026-11-28 12:01:36.811 DEBUG [auth-service] Token refreshed for session 43e967ff
+2026-11-28 12:01:37.253 INFO  [payment-service] Payment intent 3d4a9766 created
+2026-11-28 12:01:37.506 INFO  [api-gateway] GET /api/v1/cart 200 60ms
+2026-11-28 12:01:37.954 INFO  [api-gateway] GET /api/v1/products 200 64ms
+2026-11-28 12:01:38.374 INFO  [checkout-service] Order 1515b7b7 validated
+2026-11-28 12:01:38.685 INFO  [api-gateway] GET /api/v1/products 200 18ms
+2026-11-28 12:01:38.896 INFO  [search-service] Query served in 76ms (hits=573)
+2026-11-28 12:01:39.259 INFO  [api-gateway] GET /api/v1/cart 200 110ms
+2026-11-28 12:01:39.434 DEBUG [auth-service] Token refreshed for session 1e003e1c
+2026-11-28 12:01:39.792 INFO  [search-service] Query served in 52ms (hits=101)
+2026-11-28 12:01:40.260 INFO  [api-gateway] GET /api/v1/cart 200 28ms
+2026-11-28 12:01:40.745 INFO  [search-service] Query served in 63ms (hits=840)
+2026-11-28 12:01:40.935 INFO  [search-service] Query served in 96ms (hits=198)
+2026-11-28 12:01:41.342 DEBUG [auth-service] Token refreshed for session 36e91a73
+2026-11-28 12:01:41.686 INFO  [checkout-service] Order b449df33 validated
+2026-11-28 12:01:42.066 INFO  [payment-service] Payment intent f3d7e74c created
+2026-11-28 12:01:42.278 INFO  [checkout-service] Order 54de8ff4 validated
+2026-11-28 12:01:42.628 INFO  [search-service] Query served in 59ms (hits=826)
+2026-11-28 12:01:43.095 INFO  [api-gateway] GET /api/v1/cart 200 129ms
+2026-11-28 12:01:43.493 DEBUG [auth-service] Token refreshed for session 952766a2
+2026-11-28 12:01:43.736 INFO  [payment-service] Payment intent 43288aca created
+2026-11-28 12:01:43.912 INFO  [api-gateway] GET /api/v1/cart 200 149ms
+2026-11-28 12:01:44.270 INFO  [search-service] Query served in 19ms (hits=77)
+2026-11-28 12:01:44.747 INFO  [search-service] Query served in 73ms (hits=222)
+2026-11-28 12:01:45.176 INFO  [api-gateway] GET /api/v1/products 200 35ms
+2026-11-28 12:01:45.576 INFO  [inventory-service] Stock check sku-792 ok
+2026-11-28 12:01:46.032 INFO  [checkout-service] Order 9657f4d3 validated
+2026-11-28 12:01:46.273 INFO  [api-gateway] GET /api/v1/products 200 23ms
+2026-11-28 12:01:46.761 INFO  [payment-service] Payment intent 6f9b841b created
+2026-11-28 12:01:47.226 INFO  [checkout-service] Order 881f1f8c validated
+2026-11-28 12:01:47.574 INFO  [payment-service] Payment intent c6abd55d created
+2026-11-28 12:01:48.024 INFO  [payment-service] Payment intent c6129144 created
+2026-11-28 12:01:48.445 INFO  [search-service] Query served in 130ms (hits=203)
+2026-11-28 12:01:48.685 INFO  [payment-service] Payment intent ba241098 created
+2026-11-28 12:01:49.061 INFO  [api-gateway] GET /api/v1/products 200 28ms
+2026-11-28 12:01:49.558 INFO  [api-gateway] GET /api/v1/cart 200 177ms
+2026-11-28 12:01:49.736 INFO  [payment-service] Payment intent cce0e77d created
+2026-11-28 12:01:49.977 INFO  [api-gateway] GET /api/v1/cart 200 81ms
+2026-11-28 12:01:50.414 INFO  [api-gateway] GET /api/v1/products 200 143ms
+2026-11-28 12:01:50.669 INFO  [payment-service] Payment intent d75706b0 created
+2026-11-28 12:01:51.053 INFO  [api-gateway] GET /api/v1/cart 200 117ms
+2026-11-28 12:01:51.552 DEBUG [auth-service] Token refreshed for session 898bf62f
+2026-11-28 12:01:51.722 INFO  [payment-service] Payment intent e009a547 created
+2026-11-28 12:01:51.940 INFO  [api-gateway] GET /api/v1/cart 200 97ms
+2026-11-28 12:01:52.123 INFO  [api-gateway] GET /api/v1/products 200 75ms
+2026-11-28 12:01:52.608 INFO  [search-service] Query served in 38ms (hits=76)
+2026-11-28 12:01:53.107 INFO  [inventory-service] Stock check sku-693 ok
+2026-11-28 12:01:53.310 INFO  [checkout-service] Order b4575ba1 validated
+2026-11-28 12:01:53.670 INFO  [api-gateway] GET /api/v1/cart 200 74ms
+2026-11-28 12:01:53.933 INFO  [checkout-service] Order cb55a600 validated
+2026-11-28 12:01:54.349 INFO  [search-service] Query served in 126ms (hits=444)
+2026-11-28 12:01:54.689 DEBUG [auth-service] Token refreshed for session dc8eca95
+2026-11-28 12:01:55.136 INFO  [checkout-service] Order fb2ad4ad validated
+2026-11-28 12:01:55.582 INFO  [payment-service] Payment intent 3923f73b created
+2026-11-28 12:01:55.916 INFO  [checkout-service] Order ee33c4fb validated
+2026-11-28 12:01:56.297 INFO  [search-service] Query served in 158ms (hits=940)
+2026-11-28 12:01:56.552 INFO  [inventory-service] Stock check sku-36 ok
+2026-11-28 12:01:56.920 DEBUG [auth-service] Token refreshed for session 9303c963
+2026-11-28 12:01:57.258 INFO  [checkout-service] Order 461a592c validated
+2026-11-28 12:01:57.471 INFO  [api-gateway] GET /api/v1/cart 200 129ms
+2026-11-28 12:01:57.640 INFO  [inventory-service] Stock check sku-46 ok
+2026-11-28 12:01:58.029 INFO  [api-gateway] GET /api/v1/cart 200 141ms
+2026-11-28 12:01:58.314 INFO  [api-gateway] GET /api/v1/cart 200 75ms
+2026-11-28 12:01:58.789 INFO  [search-service] Query served in 165ms (hits=693)
+2026-11-28 12:01:59.186 INFO  [checkout-service] Order abf27f2a validated
+2026-11-28 12:01:59.388 INFO  [api-gateway] GET /api/v1/cart 200 164ms
+2026-11-28 12:01:59.771 INFO  [inventory-service] Stock check sku-612 ok
+2026-11-28 12:02:00.142 DEBUG [auth-service] Token refreshed for session e1b627ea
+2026-11-28 12:02:00.510 INFO  [inventory-service] Stock check sku-618 ok
+2026-11-28 12:02:00.721 DEBUG [auth-service] Token refreshed for session b0d637ae
+2026-11-28 12:02:01.112 INFO  [api-gateway] GET /api/v1/cart 200 21ms
+2026-11-28 12:02:01.362 INFO  [api-gateway] GET /api/v1/cart 200 123ms
+2026-11-28 12:02:01.848 INFO  [payment-service] Payment intent 8a4cdc3d created
+2026-11-28 12:02:02.293 INFO  [checkout-service] Order f57eb0e1 validated
+2026-11-28 12:02:02.555 INFO  [api-gateway] GET /api/v1/products 200 112ms
+2026-11-28 12:02:02.876 INFO  [search-service] Query served in 168ms (hits=345)
+2026-11-28 12:02:03.065 INFO  [payment-service] Payment intent d9da5c04 created
+2026-11-28 12:02:03.283 INFO  [inventory-service] Stock check sku-473 ok
+2026-11-28 12:02:03.653 INFO  [payment-service] Payment intent e7d5b976 created
+2026-11-28 12:02:04.142 INFO  [search-service] Query served in 64ms (hits=874)
+2026-11-28 12:02:04.449 INFO  [payment-service] Payment intent a42f7b3a created
+2026-11-28 12:02:04.844 INFO  [api-gateway] GET /api/v1/products 200 40ms
+2026-11-28 12:02:05.246 INFO  [api-gateway] GET /api/v1/cart 200 107ms
+2026-11-28 12:02:05.525 INFO  [inventory-service] Stock check sku-576 ok
+2026-11-28 12:02:05.960 INFO  [payment-service] Payment intent ffbe2cf4 created
+2026-11-28 12:02:06.453 INFO  [checkout-service] Order b200bdc2 validated
+2026-11-28 12:02:06.782 DEBUG [auth-service] Token refreshed for session ffcbc657
+2026-11-28 12:02:07.229 INFO  [payment-service] Payment intent 54f29037 created
+2026-11-28 12:02:07.427 INFO  [api-gateway] GET /api/v1/products 200 120ms
+2026-11-28 12:02:07.667 INFO  [api-gateway] GET /api/v1/products 200 116ms
+2026-11-28 12:02:08.146 DEBUG [auth-service] Token refreshed for session 522c4ee4
+2026-11-28 12:02:08.603 INFO  [inventory-service] Stock check sku-245 ok
+2026-11-28 12:02:08.976 INFO  [inventory-service] Stock check sku-900 ok
+2026-11-28 12:02:09.346 INFO  [search-service] Query served in 142ms (hits=267)
+2026-11-28 12:02:09.786 INFO  [search-service] Query served in 29ms (hits=641)
+2026-11-28 12:02:10.076 INFO  [payment-service] Payment intent b254127c created
+2026-11-28 12:02:10.534 INFO  [api-gateway] GET /api/v1/cart 200 106ms
+2026-11-28 12:02:10.956 INFO  [payment-service] Payment intent 6d7b054e created
+2026-11-28 12:02:11.174 INFO  [payment-service] Payment intent ac96bdc9 created
+2026-11-28 12:02:11.488 INFO  [search-service] Query served in 123ms (hits=399)
+2026-11-28 12:02:11.855 DEBUG [auth-service] Token refreshed for session 28fc8895
+2026-11-28 12:02:12.143 INFO  [api-gateway] GET /api/v1/products 200 89ms
+2026-11-28 12:02:12.536 INFO  [inventory-service] Stock check sku-34 ok
+2026-11-28 12:02:13.006 DEBUG [auth-service] Token refreshed for session 61cdf4c5
+2026-11-28 12:02:13.249 INFO  [checkout-service] Order 831ac13e validated
+2026-11-28 12:02:13.460 INFO  [api-gateway] GET /api/v1/products 200 123ms
+2026-11-28 12:02:13.837 INFO  [inventory-service] Stock check sku-734 ok
+2026-11-28 12:02:14.062 INFO  [search-service] Query served in 24ms (hits=749)
+2026-11-28 12:02:14.367 INFO  [checkout-service] Order 0939330a validated
+2026-11-28 12:02:14.828 INFO  [api-gateway] GET /api/v1/cart 200 151ms
+2026-11-28 12:02:14.998 INFO  [payment-service] Payment intent fb5ec22c created
+2026-11-28 12:02:15.356 INFO  [inventory-service] Stock check sku-633 ok
+2026-11-28 12:02:15.616 INFO  [payment-service] Payment intent f24554ab created
+2026-11-28 12:02:15.917 INFO  [api-gateway] GET /api/v1/products 200 84ms
+2026-11-28 12:02:16.107 INFO  [payment-service] Payment intent f2b35942 created
+2026-11-28 12:02:16.558 INFO  [api-gateway] GET /api/v1/cart 200 89ms
+2026-11-28 12:02:16.750 DEBUG [auth-service] Token refreshed for session 47ac0bbd
+2026-11-28 12:02:17.007 INFO  [payment-service] Payment intent ff22eb96 created
+2026-11-28 12:02:17.495 INFO  [inventory-service] Stock check sku-762 ok
+2026-11-28 12:02:17.923 INFO  [inventory-service] Stock check sku-122 ok
+2026-11-28 12:02:18.156 INFO  [search-service] Query served in 135ms (hits=912)
+2026-11-28 12:02:18.486 INFO  [payment-service] Payment intent 16827e02 created
+2026-11-28 12:02:18.959 INFO  [checkout-service] Order aa1d6ab3 validated
+2026-11-28 12:02:19.175 INFO  [api-gateway] GET /api/v1/cart 200 37ms
+2026-11-28 12:02:19.613 INFO  [search-service] Query served in 110ms (hits=262)
+2026-11-28 12:02:19.867 DEBUG [auth-service] Token refreshed for session 1ee4c603
+2026-11-28 12:02:20.097 INFO  [inventory-service] Stock check sku-91 ok
+2026-11-28 12:02:20.571 INFO  [search-service] Query served in 97ms (hits=871)
+2026-11-28 12:02:20.965 INFO  [checkout-service] Order 8cbdcec8 validated
+2026-11-28 12:02:21.395 INFO  [search-service] Query served in 59ms (hits=908)
+2026-11-28 12:02:21.767 INFO  [api-gateway] GET /api/v1/cart 200 82ms
+2026-11-28 12:02:22.022 INFO  [search-service] Query served in 75ms (hits=759)
+2026-11-28 12:02:22.429 INFO  [checkout-service] Order 36e2c7f6 validated
+2026-11-28 12:02:22.786 INFO  [api-gateway] GET /api/v1/cart 200 176ms
+2026-11-28 12:02:23.141 DEBUG [auth-service] Token refreshed for session b2bf7c5e
+2026-11-28 12:02:23.397 DEBUG [auth-service] Token refreshed for session 76859365
+2026-11-28 12:02:23.760 INFO  [api-gateway] GET /api/v1/cart 200 133ms
+2026-11-28 12:02:24.062 DEBUG [auth-service] Token refreshed for session c13b9ee7
+2026-11-28 12:02:24.443 INFO  [inventory-service] Stock check sku-355 ok
+2026-11-28 12:02:24.723 INFO  [search-service] Query served in 26ms (hits=781)
+2026-11-28 12:02:25.092 INFO  [inventory-service] Stock check sku-694 ok
+2026-11-28 12:02:25.299 INFO  [api-gateway] GET /api/v1/products 200 151ms
+2026-11-28 12:02:25.603 INFO  [api-gateway] GET /api/v1/cart 200 51ms
+2026-11-28 12:02:25.907 INFO  [api-gateway] GET /api/v1/products 200 43ms
+2026-11-28 12:02:26.272 INFO  [api-gateway] GET /api/v1/products 200 75ms
+2026-11-28 12:02:26.538 INFO  [checkout-service] Order c8d35150 validated
+2026-11-28 12:02:26.966 INFO  [search-service] Query served in 158ms (hits=925)
+2026-11-28 12:02:27.254 INFO  [api-gateway] GET /api/v1/products 200 108ms
+2026-11-28 12:02:27.465 INFO  [checkout-service] Order ee99ef06 validated
+2026-11-28 12:02:27.906 INFO  [api-gateway] GET /api/v1/cart 200 147ms
+2026-11-28 12:02:28.192 INFO  [checkout-service] Order a4c13b96 validated
+2026-11-28 12:02:28.522 DEBUG [auth-service] Token refreshed for session 47a55425
+2026-11-28 12:02:28.975 INFO  [checkout-service] Order 92d7b3e6 validated
+2026-11-28 12:02:29.419 INFO  [payment-service] Payment intent a9cde542 created
+2026-11-28 12:02:29.905 INFO  [inventory-service] Stock check sku-725 ok
+2026-11-28 12:02:30.296 INFO  [checkout-service] Order 9cf667ce validated
+2026-11-28 12:02:30.752 INFO  [search-service] Query served in 161ms (hits=943)
+2026-11-28 12:02:31.019 INFO  [api-gateway] GET /api/v1/cart 200 80ms
+2026-11-28 12:02:31.203 DEBUG [auth-service] Token refreshed for session a948e107
+2026-11-28 12:02:31.670 INFO  [checkout-service] Order a5e46901 validated
+2026-11-28 12:02:31.913 INFO  [api-gateway] GET /api/v1/cart 200 21ms
+2026-11-28 12:02:32.121 DEBUG [auth-service] Token refreshed for session 13bfa0d8
+2026-11-28 12:02:32.405 INFO  [api-gateway] GET /api/v1/cart 200 168ms
+2026-11-28 12:02:32.701 INFO  [api-gateway] GET /api/v1/cart 200 112ms
+2026-11-28 12:02:32.920 INFO  [checkout-service] Order 03e43244 validated
+2026-11-28 12:02:33.327 INFO  [checkout-service] Order 1c342b07 validated
+2026-11-28 12:02:33.801 DEBUG [auth-service] Token refreshed for session bf223c93
+2026-11-28 12:02:34.144 INFO  [search-service] Query served in 164ms (hits=490)
+2026-11-28 12:02:34.427 INFO  [payment-service] Payment intent f383ce8b created
+2026-11-28 12:02:34.922 INFO  [inventory-service] Stock check sku-738 ok
+2026-11-28 12:02:35.225 INFO  [api-gateway] GET /api/v1/products 200 172ms
+2026-11-28 12:02:35.530 INFO  [payment-service] Payment intent 79a4f999 created
+2026-11-28 12:02:35.809 INFO  [payment-service] Payment intent 5d6d867e created
+2026-11-28 12:02:36.149 INFO  [payment-service] Payment intent efc6b3c4 created
+2026-11-28 12:02:36.385 INFO  [api-gateway] GET /api/v1/cart 200 138ms
+2026-11-28 12:02:36.709 INFO  [api-gateway] GET /api/v1/products 200 138ms
+2026-11-28 12:02:37.166 INFO  [api-gateway] GET /api/v1/cart 200 104ms
+2026-11-28 12:02:37.492 INFO  [search-service] Query served in 82ms (hits=846)
+2026-11-28 12:02:37.865 INFO  [payment-service] Payment intent e3164b8c created
+2026-11-28 12:02:38.033 INFO  [search-service] Query served in 133ms (hits=516)
+2026-11-28 12:02:38.531 INFO  [api-gateway] GET /api/v1/products 200 145ms
+2026-11-28 12:02:38.794 INFO  [search-service] Query served in 70ms (hits=695)
+2026-11-28 12:02:39.040 INFO  [checkout-service] Order b35d4b19 validated
+2026-11-28 12:02:39.527 INFO  [api-gateway] GET /api/v1/products 200 59ms
+2026-11-28 12:02:39.975 INFO  [checkout-service] Order 4f10226a validated
+2026-11-28 12:02:40.427 INFO  [api-gateway] GET /api/v1/cart 200 53ms
+2026-11-28 12:02:40.690 INFO  [inventory-service] Stock check sku-477 ok
+2026-11-28 12:02:40.938 DEBUG [auth-service] Token refreshed for session 3f87fa7b
+2026-11-28 12:02:41.363 INFO  [api-gateway] GET /api/v1/products 200 60ms
+2026-11-28 12:02:41.610 INFO  [inventory-service] Stock check sku-394 ok
+2026-11-28 12:02:41.913 INFO  [search-service] Query served in 98ms (hits=705)
+2026-11-28 12:02:42.197 INFO  [checkout-service] Order c8029310 validated
+2026-11-28 12:02:42.418 INFO  [payment-service] Payment intent bb26daad created
+2026-11-28 12:02:42.712 DEBUG [auth-service] Token refreshed for session b9dedd80
+2026-11-28 12:02:42.908 INFO  [payment-service] Payment intent e7b1151d created
+2026-11-28 12:02:43.260 INFO  [inventory-service] Stock check sku-272 ok
+2026-11-28 12:02:43.494 INFO  [payment-service] Payment intent e639a68a created
+2026-11-28 12:02:43.940 INFO  [inventory-service] Stock check sku-973 ok
+2026-11-28 12:02:44.249 INFO  [search-service] Query served in 105ms (hits=252)
+2026-11-28 12:02:44.681 INFO  [inventory-service] Stock check sku-407 ok
+2026-11-28 12:02:45.019 INFO  [checkout-service] Order 3661e75c validated
+2026-11-28 12:02:45.435 INFO  [checkout-service] Order 4c91e515 validated
+2026-11-28 12:02:45.705 INFO  [search-service] Query served in 128ms (hits=819)
+2026-11-28 12:02:45.957 INFO  [api-gateway] GET /api/v1/cart 200 174ms
+2026-11-28 12:02:46.356 INFO  [inventory-service] Stock check sku-430 ok
+2026-11-28 12:02:46.557 INFO  [payment-service] Payment intent e9bbe215 created
+2026-11-28 12:02:46.836 INFO  [payment-service] Payment intent 5aa8a4f8 created
+2026-11-28 12:02:47.060 INFO  [checkout-service] Order 96d64f83 validated
+2026-11-28 12:02:47.472 DEBUG [auth-service] Token refreshed for session d25e47e3
+2026-11-28 12:02:47.876 INFO  [api-gateway] GET /api/v1/products 200 113ms
+2026-11-28 12:02:48.370 INFO  [search-service] Query served in 128ms (hits=750)
+2026-11-28 12:02:48.844 INFO  [payment-service] Payment intent e3259791 created
+2026-11-28 12:02:49.205 INFO  [payment-service] Payment intent 7cff404c created
+2026-11-28 12:02:49.585 INFO  [checkout-service] Order 9c032c3e validated
+2026-11-28 12:02:49.914 INFO  [search-service] Query served in 156ms (hits=972)
+2026-11-28 12:02:50.169 INFO  [search-service] Query served in 115ms (hits=493)
+2026-11-28 12:02:50.620 DEBUG [auth-service] Token refreshed for session c46311bb
+2026-11-28 12:02:50.791 INFO  [api-gateway] GET /api/v1/cart 200 70ms
+2026-11-28 12:02:51.114 INFO  [api-gateway] GET /api/v1/cart 200 91ms
+2026-11-28 12:02:51.364 INFO  [search-service] Query served in 117ms (hits=432)
+2026-11-28 12:02:51.766 INFO  [checkout-service] Order 28099ef1 validated
+2026-11-28 12:02:52.017 DEBUG [auth-service] Token refreshed for session 20ebf537
+2026-11-28 12:02:52.404 DEBUG [auth-service] Token refreshed for session c2a0337b
+2026-11-28 12:02:52.841 INFO  [checkout-service] Order 3aaa2675 validated
+2026-11-28 12:02:53.242 INFO  [api-gateway] GET /api/v1/cart 200 117ms
+2026-11-28 12:02:53.632 INFO  [api-gateway] GET /api/v1/products 200 108ms
+2026-11-28 12:02:53.965 INFO  [inventory-service] Stock check sku-927 ok
+2026-11-28 12:02:54.296 INFO  [inventory-service] Stock check sku-731 ok
+2026-11-28 12:02:54.642 INFO  [payment-service] Payment intent ea1c4712 created
+2026-11-28 12:02:54.983 INFO  [api-gateway] GET /api/v1/products 200 89ms
+2026-11-28 12:02:55.275 INFO  [checkout-service] Order 98baf82b validated
+2026-11-28 12:02:55.640 INFO  [search-service] Query served in 45ms (hits=541)
+2026-11-28 12:02:55.919 INFO  [api-gateway] GET /api/v1/cart 200 20ms
+2026-11-28 12:02:56.236 INFO  [payment-service] Payment intent 50422e34 created
+2026-11-28 12:02:56.448 DEBUG [auth-service] Token refreshed for session 614c30e9
+2026-11-28 12:02:56.806 INFO  [payment-service] Payment intent ef8929a5 created
+2026-11-28 12:02:57.209 INFO  [payment-service] Payment intent d492ba15 created
+2026-11-28 12:02:57.537 INFO  [api-gateway] GET /api/v1/cart 200 148ms
+2026-11-28 12:02:57.989 INFO  [api-gateway] GET /api/v1/cart 200 103ms
+2026-11-28 12:02:58.219 INFO  [payment-service] Payment intent 3b5d970e created
+2026-11-28 12:02:58.564 INFO  [inventory-service] Stock check sku-985 ok
+2026-11-28 12:02:59.011 INFO  [checkout-service] Order 2f74774a validated
+2026-11-28 12:02:59.340 INFO  [checkout-service] Order e80cc7dc validated
+2026-11-28 12:02:59.802 INFO  [api-gateway] GET /api/v1/products 200 60ms
+2026-11-28 12:03:00.199 INFO  [search-service] Query served in 15ms (hits=478)
+2026-11-28 12:03:00.530 INFO  [api-gateway] GET /api/v1/products 200 26ms
+2026-11-28 12:03:00.793 INFO  [api-gateway] GET /api/v1/products 200 78ms
+2026-11-28 12:03:00.988 INFO  [api-gateway] GET /api/v1/cart 200 170ms
+2026-11-28 12:03:01.191 INFO  [inventory-service] Stock check sku-551 ok
+2026-11-28 12:03:01.680 DEBUG [auth-service] Token refreshed for session 93b1afd3
+2026-11-28 12:03:02.093 INFO  [search-service] Query served in 14ms (hits=530)
+2026-11-28 12:03:02.517 INFO  [api-gateway] GET /api/v1/cart 200 142ms
+2026-11-28 12:03:03.013 INFO  [payment-service] Payment intent a434e9ea created
+2026-11-28 12:03:03.510 INFO  [inventory-service] Stock check sku-975 ok
+2026-11-28 12:03:03.994 INFO  [search-service] Query served in 137ms (hits=802)
+2026-11-28 12:03:04.389 INFO  [inventory-service] Stock check sku-55 ok
+2026-11-28 12:03:04.642 INFO  [search-service] Query served in 25ms (hits=485)
+2026-11-28 12:03:04.981 INFO  [search-service] Query served in 66ms (hits=534)
+2026-11-28 12:03:05.292 DEBUG [auth-service] Token refreshed for session 337ed570
+2026-11-28 12:03:05.493 DEBUG [auth-service] Token refreshed for session fc90073c
+2026-11-28 12:03:05.796 INFO  [payment-service] Payment intent d14efecf created
+2026-11-28 12:03:06.074 INFO  [inventory-service] Stock check sku-136 ok
+2026-11-28 12:03:06.414 DEBUG [auth-service] Token refreshed for session 47ca0039
+2026-11-28 12:03:06.672 INFO  [checkout-service] Order e38a055a validated
+2026-11-28 12:03:07.074 INFO  [payment-service] Payment intent 67f8fb78 created
+2026-11-28 12:03:07.260 INFO  [api-gateway] GET /api/v1/products 200 162ms
+2026-11-28 12:03:07.483 DEBUG [auth-service] Token refreshed for session e03ce0c6
+2026-11-28 12:03:07.886 INFO  [inventory-service] Stock check sku-145 ok
+2026-11-28 12:03:08.340 INFO  [search-service] Query served in 104ms (hits=943)
+2026-11-28 12:03:08.676 INFO  [checkout-service] Order ff5076ad validated
+2026-11-28 12:03:09.087 INFO  [inventory-service] Stock check sku-378 ok
+2026-11-28 12:03:09.509 INFO  [api-gateway] GET /api/v1/cart 200 135ms
+2026-11-28 12:03:09.995 INFO  [inventory-service] Stock check sku-136 ok
+2026-11-28 12:03:10.470 INFO  [api-gateway] GET /api/v1/products 200 155ms
+2026-11-28 12:03:10.728 INFO  [inventory-service] Stock check sku-499 ok
+2026-11-28 12:03:11.050 DEBUG [auth-service] Token refreshed for session e0eff8ee
+2026-11-28 12:03:11.481 INFO  [payment-service] Payment intent 7e5b0cce created
+2026-11-28 12:03:11.755 DEBUG [auth-service] Token refreshed for session 62360a94
+2026-11-28 12:03:12.209 INFO  [payment-service] Payment intent d49ac544 created
+2026-11-28 12:03:12.599 INFO  [inventory-service] Stock check sku-246 ok
+2026-11-28 12:03:13.087 DEBUG [auth-service] Token refreshed for session 1d363c78
+2026-11-28 12:03:13.428 INFO  [checkout-service] Order 9c494315 validated
+2026-11-28 12:03:13.649 INFO  [search-service] Query served in 23ms (hits=64)
+2026-11-28 12:03:13.970 INFO  [inventory-service] Stock check sku-123 ok
+2026-11-28 12:03:14.261 INFO  [api-gateway] GET /api/v1/products 200 80ms
+2026-11-28 12:03:14.431 INFO  [payment-service] Payment intent e98a5e6a created
+2026-11-28 12:03:14.623 INFO  [payment-service] Payment intent dd985851 created
+2026-11-28 12:03:15.105 INFO  [api-gateway] GET /api/v1/products 200 146ms
+2026-11-28 12:03:15.417 INFO  [payment-service] Payment intent ba7b20c9 created
+2026-11-28 12:03:15.769 INFO  [search-service] Query served in 57ms (hits=354)
+2026-11-28 12:03:16.199 INFO  [payment-service] Payment intent a14b1211 created
+2026-11-28 12:03:16.470 DEBUG [auth-service] Token refreshed for session b07b5176
+2026-11-28 12:03:16.671 INFO  [api-gateway] GET /api/v1/products 200 157ms
+2026-11-28 12:03:17.036 INFO  [api-gateway] GET /api/v1/products 200 52ms
+2026-11-28 12:03:17.454 INFO  [payment-service] Payment intent 7affa143 created
+2026-11-28 12:03:17.641 INFO  [search-service] Query served in 105ms (hits=895)
+2026-11-28 12:03:17.991 INFO  [inventory-service] Stock check sku-538 ok
+2026-11-28 12:03:18.274 INFO  [payment-service] Payment intent 8f25ac18 created
+2026-11-28 12:03:18.725 INFO  [inventory-service] Stock check sku-479 ok
+2026-11-28 12:03:18.908 INFO  [payment-service] Payment intent fa9a5f13 created
+2026-11-28 12:03:19.202 INFO  [search-service] Query served in 173ms (hits=6)
+2026-11-28 12:03:19.615 DEBUG [auth-service] Token refreshed for session f23070d0
+2026-11-28 12:03:19.961 DEBUG [auth-service] Token refreshed for session 45df8758
+2026-11-28 12:03:20.170 INFO  [api-gateway] GET /api/v1/products 200 128ms
+2026-11-28 12:03:20.540 DEBUG [auth-service] Token refreshed for session 19d52946
+2026-11-28 12:03:21.007 INFO  [search-service] Query served in 157ms (hits=149)
+2026-11-28 12:03:21.299 INFO  [payment-service] Payment intent 4ce909df created
+2026-11-28 12:03:21.529 DEBUG [auth-service] Token refreshed for session e40b225d
+2026-11-28 12:03:21.966 INFO  [api-gateway] GET /api/v1/cart 200 168ms
+2026-11-28 12:03:22.464 INFO  [inventory-service] Stock check sku-287 ok
+2026-11-28 12:03:22.909 INFO  [payment-service] Payment intent 7381cd9e created
+2026-11-28 12:03:23.205 INFO  [search-service] Query served in 178ms (hits=765)
+2026-11-28 12:03:23.569 DEBUG [auth-service] Token refreshed for session ccbbf8df
+2026-11-28 12:03:23.794 INFO  [payment-service] Payment intent 6587ecaa created
+2026-11-28 12:03:24.290 INFO  [search-service] Query served in 13ms (hits=722)
+2026-11-28 12:03:24.776 INFO  [payment-service] Payment intent 73b77f30 created
+2026-11-28 12:03:25.001 INFO  [payment-service] Payment intent 8ce64abc created
+2026-11-28 12:03:25.312 INFO  [search-service] Query served in 146ms (hits=394)
+2026-11-28 12:03:25.712 INFO  [payment-service] Payment intent bd8d8a60 created
+2026-11-28 12:03:26.184 INFO  [search-service] Query served in 160ms (hits=776)
+2026-11-28 12:03:26.605 INFO  [search-service] Query served in 117ms (hits=479)
+2026-11-28 12:03:26.794 INFO  [api-gateway] GET /api/v1/products 200 113ms
+2026-11-28 12:03:27.009 INFO  [payment-service] Payment intent afc30577 created
+2026-11-28 12:03:27.188 DEBUG [auth-service] Token refreshed for session ff610f15
+2026-11-28 12:03:27.574 INFO  [inventory-service] Stock check sku-898 ok
+2026-11-28 12:03:28.004 DEBUG [auth-service] Token refreshed for session 2df472d5
+2026-11-28 12:03:28.298 DEBUG [auth-service] Token refreshed for session 72059795
+2026-11-28 12:03:28.798 INFO  [api-gateway] GET /api/v1/cart 200 36ms
+2026-11-28 12:03:29.121 INFO  [checkout-service] Order 056d488f validated
+2026-11-28 12:03:29.559 INFO  [inventory-service] Stock check sku-910 ok
+2026-11-28 12:03:29.735 INFO  [checkout-service] Order e701c87e validated
+2026-11-28 12:03:30.053 INFO  [payment-service] Payment intent 03cf7602 created
+2026-11-28 12:03:30.523 INFO  [inventory-service] Stock check sku-858 ok
+2026-11-28 12:03:30.787 INFO  [api-gateway] GET /api/v1/cart 200 133ms
+2026-11-28 12:03:31.111 INFO  [checkout-service] Order 4babe089 validated
+2026-11-28 12:03:31.592 DEBUG [auth-service] Token refreshed for session 886815cc
+2026-11-28 12:03:32.039 INFO  [inventory-service] Stock check sku-294 ok
+2026-11-28 12:03:32.406 INFO  [api-gateway] GET /api/v1/products 200 100ms
+2026-11-28 12:03:32.623 INFO  [checkout-service] Order 6d82d566 validated
+2026-11-28 12:03:33.055 INFO  [search-service] Query served in 24ms (hits=629)
+2026-11-28 12:03:33.490 DEBUG [auth-service] Token refreshed for session d977bf35
+2026-11-28 12:03:33.858 INFO  [inventory-service] Stock check sku-635 ok
+2026-11-28 12:03:34.084 INFO  [inventory-service] Stock check sku-901 ok
+2026-11-28 12:03:34.289 INFO  [search-service] Query served in 175ms (hits=213)
+2026-11-28 12:03:34.546 DEBUG [auth-service] Token refreshed for session 1cb5a902
+2026-11-28 12:03:34.754 INFO  [search-service] Query served in 121ms (hits=852)
+2026-11-28 12:03:35.037 DEBUG [auth-service] Token refreshed for session 1073867b
+2026-11-28 12:03:35.346 INFO  [api-gateway] GET /api/v1/products 200 21ms
+2026-11-28 12:03:35.762 INFO  [checkout-service] Order ad192471 validated
+2026-11-28 12:03:36.051 INFO  [api-gateway] GET /api/v1/products 200 76ms
+2026-11-28 12:03:36.482 INFO  [api-gateway] GET /api/v1/products 200 83ms
+2026-11-28 12:03:36.903 INFO  [payment-service] Payment intent 9b66955c created
+2026-11-28 12:03:37.201 DEBUG [auth-service] Token refreshed for session c1369c22
+2026-11-28 12:03:37.539 INFO  [api-gateway] GET /api/v1/cart 200 124ms
+2026-11-28 12:03:37.754 INFO  [search-service] Query served in 180ms (hits=169)
+2026-11-28 12:03:38.146 INFO  [payment-service] Payment intent df9c8abc created
+2026-11-28 12:03:38.397 INFO  [checkout-service] Order 506c82b5 validated
+2026-11-28 12:03:38.743 INFO  [api-gateway] GET /api/v1/cart 200 83ms
+2026-11-28 12:03:39.198 INFO  [api-gateway] GET /api/v1/cart 200 148ms
+2026-11-28 12:03:39.417 INFO  [api-gateway] GET /api/v1/products 200 29ms
+2026-11-28 12:03:39.731 DEBUG [auth-service] Token refreshed for session d7f900f0
+2026-11-28 12:03:39.950 INFO  [inventory-service] Stock check sku-28 ok
+2026-11-28 12:03:40.138 DEBUG [auth-service] Token refreshed for session c285eec3
+2026-11-28 12:03:40.607 INFO  [checkout-service] Order 112c4831 validated
+2026-11-28 12:03:40.891 INFO  [inventory-service] Stock check sku-270 ok
+2026-11-28 12:03:41.267 INFO  [inventory-service] Stock check sku-24 ok
+2026-11-28 12:03:41.689 INFO  [inventory-service] Stock check sku-95 ok
+2026-11-28 12:03:42.074 INFO  [api-gateway] GET /api/v1/products 200 136ms
+2026-11-28 12:03:42.542 INFO  [inventory-service] Stock check sku-226 ok
+2026-11-28 12:03:42.933 INFO  [api-gateway] GET /api/v1/cart 200 112ms
+2026-11-28 12:03:43.165 INFO  [payment-service] Payment intent 371c0f5f created
+2026-11-28 12:03:43.408 DEBUG [auth-service] Token refreshed for session 2e8ceb93
+2026-11-28 12:03:43.667 DEBUG [auth-service] Token refreshed for session 1ea09a8e
+2026-11-28 12:03:44.114 INFO  [api-gateway] GET /api/v1/products 200 139ms
+2026-11-28 12:03:44.404 INFO  [checkout-service] Order e738db53 validated
+2026-11-28 12:03:44.604 INFO  [inventory-service] Stock check sku-401 ok
+2026-11-28 12:03:44.978 INFO  [inventory-service] Stock check sku-163 ok
+2026-11-28 12:03:45.407 DEBUG [auth-service] Token refreshed for session 5d9bc937
+2026-11-28 12:03:45.617 INFO  [inventory-service] Stock check sku-291 ok
+2026-11-28 12:03:45.955 DEBUG [auth-service] Token refreshed for session 11c775ac
+2026-11-28 12:03:46.366 DEBUG [auth-service] Token refreshed for session d06eccbf
+2026-11-28 12:03:46.729 INFO  [checkout-service] Order aa9f51dc validated
+2026-11-28 12:03:46.945 INFO  [inventory-service] Stock check sku-771 ok
+2026-11-28 12:03:47.185 DEBUG [auth-service] Token refreshed for session 9807150f
+2026-11-28 12:03:47.369 INFO  [inventory-service] Stock check sku-743 ok
+2026-11-28 12:03:47.682 INFO  [search-service] Query served in 77ms (hits=839)
+2026-11-28 12:03:48.126 INFO  [search-service] Query served in 21ms (hits=660)
+2026-11-28 12:03:48.531 INFO  [checkout-service] Order 6c862484 validated
+2026-11-28 12:03:48.911 INFO  [checkout-service] Order 062ab4a9 validated
+2026-11-28 12:03:49.296 INFO  [api-gateway] GET /api/v1/products 200 88ms
+2026-11-28 12:03:49.659 INFO  [checkout-service] Order ec59cd5c validated
+2026-11-28 12:03:49.891 INFO  [search-service] Query served in 152ms (hits=749)
+2026-11-28 12:03:50.124 INFO  [inventory-service] Stock check sku-549 ok
+2026-11-28 12:03:50.376 INFO  [search-service] Query served in 109ms (hits=454)
+2026-11-28 12:03:50.653 INFO  [search-service] Query served in 32ms (hits=366)
+2026-11-28 12:03:50.911 DEBUG [auth-service] Token refreshed for session a23a2ede
+2026-11-28 12:03:51.275 INFO  [api-gateway] GET /api/v1/cart 200 65ms
+2026-11-28 12:03:51.552 INFO  [search-service] Query served in 88ms (hits=702)
+2026-11-28 12:03:52.018 DEBUG [auth-service] Token refreshed for session 50938581
+2026-11-28 12:03:52.485 DEBUG [auth-service] Token refreshed for session d8681ae4
+2026-11-28 12:03:52.657 INFO  [api-gateway] GET /api/v1/products 200 54ms
+2026-11-28 12:03:52.879 DEBUG [auth-service] Token refreshed for session 0a08a064
+2026-11-28 12:03:53.209 INFO  [search-service] Query served in 101ms (hits=927)
+2026-11-28 12:03:53.568 DEBUG [auth-service] Token refreshed for session 48b7dcd3
+2026-11-28 12:03:53.906 INFO  [search-service] Query served in 62ms (hits=633)
+2026-11-28 12:03:54.329 INFO  [search-service] Query served in 102ms (hits=487)
+2026-11-28 12:03:54.559 INFO  [checkout-service] Order 0741f0d0 validated
+2026-11-28 12:03:54.919 INFO  [checkout-service] Order e654813f validated
+2026-11-28 12:03:55.313 INFO  [search-service] Query served in 109ms (hits=558)
+2026-11-28 12:03:55.554 INFO  [inventory-service] Stock check sku-11 ok
+2026-11-28 12:03:56.003 INFO  [payment-service] Payment intent 157e3b90 created
+2026-11-28 12:03:56.478 INFO  [checkout-service] Order 6391e896 validated
+2026-11-28 12:03:56.940 INFO  [search-service] Query served in 132ms (hits=838)
+2026-11-28 12:03:57.249 DEBUG [auth-service] Token refreshed for session 7a7ce8a3
+2026-11-28 12:03:57.725 INFO  [api-gateway] GET /api/v1/products 200 42ms
+2026-11-28 12:03:58.054 INFO  [api-gateway] GET /api/v1/cart 200 101ms
+2026-11-28 12:03:58.344 INFO  [api-gateway] GET /api/v1/cart 200 137ms
+2026-11-28 12:03:58.597 INFO  [search-service] Query served in 105ms (hits=975)
+2026-11-28 12:03:59.085 INFO  [payment-service] Payment intent 2d06736f created
+2026-11-28 12:03:59.534 DEBUG [auth-service] Token refreshed for session 8bbf780f
+2026-11-28 12:03:59.990 INFO  [inventory-service] Stock check sku-681 ok
+2026-11-28 12:04:00.419 INFO  [inventory-service] Stock check sku-149 ok
+2026-11-28 12:04:00.622 INFO  [checkout-service] Order 8d98249f validated
+2026-11-28 12:04:01.019 INFO  [api-gateway] GET /api/v1/cart 200 172ms
+2026-11-28 12:04:01.319 INFO  [api-gateway] GET /api/v1/products 200 153ms
+2026-11-28 12:04:01.548 INFO  [search-service] Query served in 160ms (hits=640)
+2026-11-28 12:04:01.993 INFO  [inventory-service] Stock check sku-811 ok
+2026-11-28 12:04:02.298 INFO  [api-gateway] GET /api/v1/cart 200 20ms
+2026-11-28 12:04:02.594 INFO  [api-gateway] GET /api/v1/products 200 55ms
+2026-11-28 12:04:02.816 INFO  [api-gateway] GET /api/v1/products 200 160ms
+2026-11-28 12:04:03.267 INFO  [api-gateway] GET /api/v1/cart 200 82ms
+2026-11-28 12:04:03.724 INFO  [payment-service] Payment intent 009a6d4d created
+2026-11-28 12:04:04.170 INFO  [api-gateway] GET /api/v1/products 200 76ms
+2026-11-28 12:04:04.363 INFO  [search-service] Query served in 125ms (hits=785)
+2026-11-28 12:04:04.698 INFO  [inventory-service] Stock check sku-172 ok
+2026-11-28 12:04:04.954 INFO  [api-gateway] GET /api/v1/cart 200 79ms
+2026-11-28 12:04:05.176 INFO  [api-gateway] GET /api/v1/cart 200 32ms
+2026-11-28 12:04:05.655 INFO  [api-gateway] GET /api/v1/products 200 95ms
+2026-11-28 12:04:06.107 DEBUG [auth-service] Token refreshed for session 7ce0a812
+2026-11-28 12:04:06.560 INFO  [inventory-service] Stock check sku-864 ok
+2026-11-28 12:04:06.758 INFO  [checkout-service] Order 3befa3fb validated
+2026-11-28 12:04:07.079 DEBUG [auth-service] Token refreshed for session 9252c736
+2026-11-28 12:04:07.309 INFO  [api-gateway] GET /api/v1/cart 200 55ms
+2026-11-28 12:04:07.486 INFO  [inventory-service] Stock check sku-189 ok
+2026-11-28 12:04:07.862 INFO  [api-gateway] GET /api/v1/products 200 127ms
+2026-11-28 12:04:08.314 INFO  [checkout-service] Order 2f22c569 validated
+2026-11-28 12:04:08.679 INFO  [api-gateway] GET /api/v1/products 200 128ms
+2026-11-28 12:04:08.878 INFO  [payment-service] Payment intent 8ae0450a created
+2026-11-28 12:04:09.200 INFO  [api-gateway] GET /api/v1/products 200 96ms
+2026-11-28 12:04:09.691 INFO  [api-gateway] GET /api/v1/products 200 97ms
+2026-11-28 12:04:09.977 INFO  [inventory-service] Stock check sku-320 ok
+2026-11-28 12:04:10.204 INFO  [api-gateway] GET /api/v1/products 200 41ms
+2026-11-28 12:04:10.678 INFO  [api-gateway] GET /api/v1/products 200 45ms
+2026-11-28 12:04:11.154 INFO  [inventory-service] Stock check sku-298 ok
+2026-11-28 12:04:11.624 INFO  [inventory-service] Stock check sku-269 ok
+2026-11-28 12:04:11.908 INFO  [search-service] Query served in 124ms (hits=391)
+2026-11-28 12:04:12.126 INFO  [api-gateway] GET /api/v1/products 200 28ms
+2026-11-28 12:04:12.321 INFO  [checkout-service] Order 7371d91c validated
+2026-11-28 12:04:12.497 INFO  [inventory-service] Stock check sku-141 ok
+2026-11-28 12:04:12.713 INFO  [payment-service] Payment intent 4fc83dc5 created
+2026-11-28 12:04:13.191 INFO  [search-service] Query served in 59ms (hits=925)
+2026-11-28 12:04:13.514 INFO  [inventory-service] Stock check sku-523 ok
+2026-11-28 12:04:13.894 INFO  [checkout-service] Order 436187b9 validated
+2026-11-28 12:04:14.246 DEBUG [auth-service] Token refreshed for session 08781df1
+2026-11-28 12:04:14.723 DEBUG [auth-service] Token refreshed for session 06f2f88d
+2026-11-28 12:04:15.054 DEBUG [auth-service] Token refreshed for session 9a51a85a
+2026-11-28 12:04:15.374 INFO  [checkout-service] Order 29af033f validated
+2026-11-28 12:04:15.790 DEBUG [auth-service] Token refreshed for session a3db63a3
+2026-11-28 12:04:16.250 INFO  [search-service] Query served in 57ms (hits=292)
+2026-11-28 12:04:16.467 INFO  [checkout-service] Order e099f47c validated
+2026-11-28 12:04:16.779 INFO  [payment-service] Payment intent 01b9e804 created
+2026-11-28 12:04:17.236 INFO  [api-gateway] GET /api/v1/products 200 169ms
+2026-11-28 12:04:17.691 INFO  [api-gateway] GET /api/v1/cart 200 149ms
+2026-11-28 12:04:17.993 INFO  [checkout-service] Order 7590558c validated
+2026-11-28 12:04:18.307 INFO  [checkout-service] Order 6072af7e validated
+2026-11-28 12:04:18.477 INFO  [checkout-service] Order 9c933c51 validated
+2026-11-28 12:04:18.859 INFO  [search-service] Query served in 60ms (hits=106)
+2026-11-28 12:04:19.292 INFO  [api-gateway] GET /api/v1/products 200 24ms
+2026-11-28 12:04:19.760 INFO  [checkout-service] Order 506a869b validated
+2026-11-28 12:04:20.252 DEBUG [auth-service] Token refreshed for session a816176d
+2026-11-28 12:04:20.427 INFO  [payment-service] Payment intent 4e3a615f created
+2026-11-28 12:04:20.614 INFO  [inventory-service] Stock check sku-744 ok
+2026-11-28 12:04:20.939 INFO  [checkout-service] Order cfbe3444 validated
+2026-11-28 12:04:21.366 INFO  [checkout-service] Order 266b4c6f validated
+2026-11-28 12:04:21.583 INFO  [api-gateway] GET /api/v1/products 200 159ms
+2026-11-28 12:04:21.980 INFO  [payment-service] Payment intent 6f46813b created
+2026-11-28 12:04:22.424 INFO  [api-gateway] GET /api/v1/cart 200 175ms
+2026-11-28 12:04:22.885 INFO  [search-service] Query served in 27ms (hits=241)
+2026-11-28 12:04:23.170 INFO  [payment-service] Payment intent fe7d66c9 created
+2026-11-28 12:04:23.553 INFO  [api-gateway] GET /api/v1/products 200 180ms
+2026-11-28 12:04:23.894 INFO  [api-gateway] GET /api/v1/products 200 47ms
+2026-11-28 12:04:24.372 INFO  [search-service] Query served in 15ms (hits=191)
+2026-11-28 12:04:24.632 INFO  [inventory-service] Stock check sku-130 ok
+2026-11-28 12:04:25.060 INFO  [checkout-service] Order 4464a08d validated
+2026-11-28 12:04:25.488 INFO  [search-service] Query served in 28ms (hits=262)
+2026-11-28 12:04:25.986 INFO  [api-gateway] GET /api/v1/cart 200 152ms
+2026-11-28 12:04:26.446 INFO  [payment-service] Payment intent 8dd7771d created
+2026-11-28 12:04:26.690 INFO  [inventory-service] Stock check sku-382 ok
+2026-11-28 12:04:27.085 INFO  [search-service] Query served in 29ms (hits=310)
+2026-11-28 12:04:27.560 INFO  [api-gateway] GET /api/v1/cart 200 92ms
+2026-11-28 12:04:27.845 INFO  [api-gateway] GET /api/v1/products 200 55ms
+2026-11-28 12:04:28.216 INFO  [api-gateway] GET /api/v1/cart 200 23ms
+2026-11-28 12:04:28.404 INFO  [inventory-service] Stock check sku-555 ok
+2026-11-28 12:04:28.570 INFO  [checkout-service] Order e690fa3d validated
+2026-11-28 12:04:28.810 INFO  [payment-service] Payment intent 36fa8d83 created
+2026-11-28 12:04:29.023 INFO  [checkout-service] Order 25aea385 validated
+2026-11-28 12:04:29.473 INFO  [api-gateway] GET /api/v1/cart 200 93ms
+2026-11-28 12:04:29.827 INFO  [search-service] Query served in 151ms (hits=293)
+2026-11-28 12:04:30.106 INFO  [search-service] Query served in 136ms (hits=128)
+2026-11-28 12:04:30.595 INFO  [api-gateway] GET /api/v1/products 200 41ms
+2026-11-28 12:04:31.023 DEBUG [auth-service] Token refreshed for session f21cc759
+2026-11-28 12:04:31.314 INFO  [payment-service] Payment intent 05b00d1f created
+2026-11-28 12:04:31.728 INFO  [api-gateway] GET /api/v1/cart 200 20ms
+2026-11-28 12:04:31.916 INFO  [inventory-service] Stock check sku-426 ok
+2026-11-28 12:04:32.278 DEBUG [auth-service] Token refreshed for session 010a08d3
+2026-11-28 12:04:32.480 INFO  [api-gateway] GET /api/v1/products 200 14ms
+2026-11-28 12:04:32.717 INFO  [payment-service] Payment intent 3dd1352e created
+2026-11-28 12:04:32.961 INFO  [checkout-service] Order 0f0b342e validated
+2026-11-28 12:04:33.183 INFO  [inventory-service] Stock check sku-874 ok
+2026-11-28 12:04:33.613 INFO  [payment-service] Payment intent f4a74901 created
+2026-11-28 12:04:33.873 INFO  [payment-service] Payment intent 7487027a created
+2026-11-28 12:04:34.355 INFO  [api-gateway] GET /api/v1/products 200 26ms
+2026-11-28 12:04:34.839 INFO  [inventory-service] Stock check sku-195 ok
+2026-11-28 12:04:35.192 INFO  [inventory-service] Stock check sku-32 ok
+2026-11-28 12:04:35.592 DEBUG [auth-service] Token refreshed for session fe9d60f3
+2026-11-28 12:04:36.007 INFO  [inventory-service] Stock check sku-416 ok
+2026-11-28 12:04:36.347 INFO  [api-gateway] GET /api/v1/cart 200 20ms
+2026-11-28 12:04:36.636 INFO  [search-service] Query served in 45ms (hits=386)
+2026-11-28 12:04:36.835 INFO  [checkout-service] Order 17271035 validated
+2026-11-28 12:04:37.207 INFO  [api-gateway] GET /api/v1/cart 200 156ms
+2026-11-28 12:04:37.707 INFO  [search-service] Query served in 122ms (hits=564)
+2026-11-28 12:04:38.128 INFO  [payment-service] Payment intent e2995bf5 created
+2026-11-28 12:04:38.380 INFO  [checkout-service] Order 73bcc691 validated
+2026-11-28 12:04:38.845 INFO  [api-gateway] GET /api/v1/products 200 106ms
+2026-11-28 12:04:39.075 INFO  [checkout-service] Order ead01c72 validated
+2026-11-28 12:04:39.410 INFO  [search-service] Query served in 47ms (hits=607)
+2026-11-28 12:04:39.619 INFO  [api-gateway] GET /api/v1/products 200 152ms
+2026-11-28 12:04:39.852 INFO  [api-gateway] GET /api/v1/products 200 74ms
+2026-11-28 12:04:40.223 INFO  [api-gateway] GET /api/v1/products 200 90ms
+2026-11-28 12:04:40.489 INFO  [payment-service] Payment intent 72c40770 created
+2026-11-28 12:04:40.962 DEBUG [auth-service] Token refreshed for session e434a285
+2026-11-28 12:04:41.425 INFO  [api-gateway] GET /api/v1/products 200 36ms
+2026-11-28 12:04:41.646 INFO  [api-gateway] GET /api/v1/cart 200 105ms
+2026-11-28 12:04:42.144 INFO  [search-service] Query served in 23ms (hits=120)
+2026-11-28 12:04:42.414 INFO  [payment-service] Payment intent 85611df7 created
+2026-11-28 12:04:42.683 INFO  [inventory-service] Stock check sku-373 ok
+2026-11-28 12:04:43.038 INFO  [api-gateway] GET /api/v1/cart 200 143ms
+2026-11-28 12:04:43.310 DEBUG [auth-service] Token refreshed for session 7e9bf8b2
+2026-11-28 12:04:43.672 INFO  [payment-service] Payment intent c360641a created
+2026-11-28 12:04:44.135 INFO  [search-service] Query served in 82ms (hits=195)
+2026-11-28 12:04:44.502 INFO  [checkout-service] Order e4e8a637 validated
+2026-11-28 12:04:44.972 INFO  [checkout-service] Order 05dd848c validated
+2026-11-28 12:04:45.367 DEBUG [auth-service] Token refreshed for session 6bc9f617
+2026-11-28 12:04:45.595 DEBUG [auth-service] Token refreshed for session 2a59ffc2
+2026-11-28 12:04:46.064 INFO  [api-gateway] GET /api/v1/cart 200 27ms
+2026-11-28 12:04:46.366 INFO  [payment-service] Payment intent 3baa8d14 created
+2026-11-28 12:04:46.663 INFO  [inventory-service] Stock check sku-738 ok
+2026-11-28 12:04:47.129 INFO  [checkout-service] Order 2fcac698 validated
+2026-11-28 12:04:47.620 INFO  [payment-service] Payment intent b8bad65b created
+2026-11-28 12:04:47.815 INFO  [payment-service] Payment intent ed004377 created
+2026-11-28 12:04:48.281 INFO  [api-gateway] GET /api/v1/products 200 53ms
+2026-11-28 12:04:48.526 INFO  [inventory-service] Stock check sku-692 ok
+2026-11-28 12:04:48.698 INFO  [checkout-service] Order f1fcee68 validated
+2026-11-28 12:04:49.010 INFO  [api-gateway] GET /api/v1/cart 200 74ms
+2026-11-28 12:04:49.484 INFO  [api-gateway] GET /api/v1/cart 200 170ms
+2026-11-28 12:04:49.682 INFO  [checkout-service] Order c07d1080 validated
+2026-11-28 12:04:50.086 INFO  [payment-service] Payment intent 217686ba created
+2026-11-28 12:04:50.518 INFO  [inventory-service] Stock check sku-881 ok
+2026-11-28 12:04:50.820 INFO  [inventory-service] Stock check sku-196 ok
+2026-11-28 12:04:51.068 INFO  [api-gateway] GET /api/v1/products 200 36ms
+2026-11-28 12:04:51.273 INFO  [api-gateway] GET /api/v1/cart 200 79ms
+2026-11-28 12:04:51.594 INFO  [search-service] Query served in 149ms (hits=424)
+2026-11-28 12:04:51.960 DEBUG [auth-service] Token refreshed for session 311266e6
+2026-11-28 12:04:52.358 INFO  [api-gateway] GET /api/v1/products 200 130ms
+2026-11-28 12:04:52.733 INFO  [payment-service] Payment intent 50b428f5 created
+2026-11-28 12:04:53.103 INFO  [checkout-service] Order 0ac592d7 validated
+2026-11-28 12:04:53.411 INFO  [api-gateway] GET /api/v1/cart 200 27ms
+2026-11-28 12:04:53.596 INFO  [payment-service] Payment intent 7ecb5856 created
+2026-11-28 12:04:53.768 INFO  [checkout-service] Order 3a0c1451 validated
+2026-11-28 12:04:54.254 INFO  [inventory-service] Stock check sku-418 ok
+2026-11-28 12:04:54.753 DEBUG [auth-service] Token refreshed for session d60753cb
+2026-11-28 12:04:55.109 INFO  [inventory-service] Stock check sku-793 ok
+2026-11-28 12:04:55.456 INFO  [api-gateway] GET /api/v1/cart 200 81ms
+2026-11-28 12:04:55.649 INFO  [payment-service] Payment intent 631031f4 created
+2026-11-28 12:04:55.856 INFO  [payment-service] Payment intent e314c189 created
+2026-11-28 12:04:56.304 INFO  [api-gateway] GET /api/v1/cart 200 122ms
+2026-11-28 12:04:56.487 INFO  [payment-service] Payment intent cb341774 created
+2026-11-28 12:04:56.898 INFO  [api-gateway] GET /api/v1/cart 200 135ms
+2026-11-28 12:04:57.385 INFO  [api-gateway] GET /api/v1/products 200 18ms
+2026-11-28 12:04:57.570 INFO  [search-service] Query served in 13ms (hits=978)
+2026-11-28 12:04:58.060 INFO  [search-service] Query served in 167ms (hits=115)
+2026-11-28 12:04:58.279 INFO  [api-gateway] GET /api/v1/products 200 153ms
+2026-11-28 12:04:58.574 INFO  [inventory-service] Stock check sku-580 ok
+2026-11-28 12:04:58.830 INFO  [inventory-service] Stock check sku-993 ok
+2026-11-28 12:04:59.243 INFO  [api-gateway] GET /api/v1/products 200 20ms
+2026-11-28 12:04:59.695 INFO  [payment-service] Payment intent 380df7d1 created
+2026-11-28 12:04:59.998 DEBUG [auth-service] Token refreshed for session 52d204d8
+2026-11-28 12:05:00.220 WARN  [redis-sentinel] +sdown master session-cache 10.20.7.31 6379 (no reply to PING for 5000ms)
+2026-11-28 12:05:03.220 ERROR [redis-sentinel] -failover-abort-no-good-slave master session-cache: no replica available for promotion
+2026-11-28 12:05:01.057 INFO  [api-gateway] GET /api/v1/cart 200 128ms
+2026-11-28 12:05:01.057 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:01.057 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:01.647 INFO  [inventory-service] Stock check sku-322 ok
+2026-11-28 12:05:02.140 INFO  [api-gateway] GET /api/v1/cart 200 132ms
+2026-11-28 12:05:03.009 INFO  [checkout-service] Order e509122f validated
+2026-11-28 12:05:03.009 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:03.009 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:03.009 WARN  [api-gateway] GET /api/v1/cart latency 7824ms exceeded 2000ms SLO
+2026-11-28 12:05:03.735 INFO  [inventory-service] Stock check sku-95 ok
+2026-11-28 12:05:03.735 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:04.107 INFO  [api-gateway] GET /api/v1/products 200 172ms
+2026-11-28 12:05:04.824 INFO  [api-gateway] GET /api/v1/products 200 92ms
+2026-11-28 12:05:04.824 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:04.824 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:05.199 DEBUG [auth-service] Token refreshed for session 25bb0cb7
+2026-11-28 12:05:05.199 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:05.199 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:05.199 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:05:05.921 INFO  [inventory-service] Stock check sku-186 ok
+2026-11-28 12:05:06.603 INFO  [payment-service] Payment intent 3a5f0cc7 created
+2026-11-28 12:05:06.603 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:06.603 WARN  [api-gateway] GET /api/v1/cart latency 4135ms exceeded 2000ms SLO
+2026-11-28 12:05:07.141 INFO  [api-gateway] GET /api/v1/cart 200 57ms
+2026-11-28 12:05:07.141 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:07.502 INFO  [search-service] Query served in 120ms (hits=361)
+2026-11-28 12:05:08.390 INFO  [api-gateway] GET /api/v1/cart 200 97ms
+2026-11-28 12:05:08.738 INFO  [search-service] Query served in 157ms (hits=422)
+2026-11-28 12:05:09.114 INFO  [payment-service] Payment intent 45aca645 created
+2026-11-28 12:05:09.114 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:09.114 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:05:09.863 INFO  [api-gateway] GET /api/v1/products 200 25ms
+2026-11-28 12:05:09.863 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:09.863 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:05:10.442 INFO  [api-gateway] GET /api/v1/cart 200 109ms
+2026-11-28 12:05:10.442 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:11.020 INFO  [payment-service] Payment intent 1043e7ff created
+2026-11-28 12:05:11.020 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:11.020 WARN  [api-gateway] GET /api/v1/cart latency 6769ms exceeded 2000ms SLO
+2026-11-28 12:05:11.626 INFO  [payment-service] Payment intent a9e434e1 created
+2026-11-28 12:05:11.626 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:12.347 INFO  [checkout-service] Order 3e5686f7 validated
+2026-11-28 12:05:12.965 INFO  [search-service] Query served in 162ms (hits=897)
+2026-11-28 12:05:13.651 INFO  [search-service] Query served in 67ms (hits=480)
+2026-11-28 12:05:13.651 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:13.651 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:05:14.129 DEBUG [auth-service] Token refreshed for session 7a7c608f
+2026-11-28 12:05:14.739 DEBUG [auth-service] Token refreshed for session ef433f96
+2026-11-28 12:05:14.739 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:15.311 INFO  [checkout-service] Order 1cc56391 validated
+2026-11-28 12:05:15.311 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:15.311 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:05:16.193 INFO  [search-service] Query served in 89ms (hits=347)
+2026-11-28 12:05:16.941 INFO  [api-gateway] GET /api/v1/products 200 132ms
+2026-11-28 12:05:17.363 INFO  [inventory-service] Stock check sku-45 ok
+2026-11-28 12:05:17.363 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:17.363 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:17.363 WARN  [api-gateway] GET /api/v1/cart latency 3537ms exceeded 2000ms SLO
+2026-11-28 12:05:17.901 INFO  [search-service] Query served in 134ms (hits=397)
+2026-11-28 12:05:17.901 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:17.901 WARN  [api-gateway] GET /api/v1/cart latency 3970ms exceeded 2000ms SLO
+2026-11-28 12:05:18.509 INFO  [inventory-service] Stock check sku-44 ok
+2026-11-28 12:05:19.066 INFO  [checkout-service] Order 35b7bc04 validated
+2026-11-28 12:05:19.535 INFO  [checkout-service] Order e3a2867d validated
+2026-11-28 12:05:19.967 DEBUG [auth-service] Token refreshed for session c6c2f042
+2026-11-28 12:05:20.268 DEBUG [auth-service] Token refreshed for session 18a26a04
+2026-11-28 12:05:20.268 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:20.268 WARN  [api-gateway] GET /api/v1/cart latency 8538ms exceeded 2000ms SLO
+2026-11-28 12:05:20.781 INFO  [api-gateway] GET /api/v1/products 200 51ms
+2026-11-28 12:05:21.554 INFO  [api-gateway] GET /api/v1/cart 200 134ms
+2026-11-28 12:05:21.554 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:21.554 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:21.554 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:05:22.005 INFO  [checkout-service] Order 503258e3 validated
+2026-11-28 12:05:22.005 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:22.005 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:22.005 WARN  [api-gateway] GET /api/v1/cart latency 4770ms exceeded 2000ms SLO
+2026-11-28 12:05:22.005 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:05:22.742 INFO  [api-gateway] GET /api/v1/products 200 12ms
+2026-11-28 12:05:23.582 INFO  [checkout-service] Order 3b12a479 validated
+2026-11-28 12:05:23.582 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:23.582 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:23.582 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:05:24.137 DEBUG [auth-service] Token refreshed for session 1489c459
+2026-11-28 12:05:25.031 INFO  [search-service] Query served in 100ms (hits=349)
+2026-11-28 12:05:25.339 DEBUG [auth-service] Token refreshed for session ec124007
+2026-11-28 12:05:25.919 INFO  [inventory-service] Stock check sku-413 ok
+2026-11-28 12:05:26.567 INFO  [api-gateway] GET /api/v1/cart 200 114ms
+2026-11-28 12:05:26.567 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:26.567 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:26.567 WARN  [api-gateway] GET /api/v1/cart latency 4342ms exceeded 2000ms SLO
+2026-11-28 12:05:27.209 INFO  [checkout-service] Order cc634313 validated
+2026-11-28 12:05:27.804 INFO  [search-service] Query served in 172ms (hits=386)
+2026-11-28 12:05:27.804 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:27.804 WARN  [api-gateway] GET /api/v1/cart latency 7186ms exceeded 2000ms SLO
+2026-11-28 12:05:28.154 INFO  [checkout-service] Order 366c8fbd validated
+2026-11-28 12:05:28.154 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:28.154 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:28.154 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:05:28.844 DEBUG [auth-service] Token refreshed for session ee4dada2
+2026-11-28 12:05:29.704 INFO  [api-gateway] GET /api/v1/cart 200 177ms
+2026-11-28 12:05:29.704 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:29.704 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:30.537 INFO  [checkout-service] Order 9594d32e validated
+2026-11-28 12:05:30.537 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:30.537 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:30.537 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:05:31.353 INFO  [search-service] Query served in 147ms (hits=79)
+2026-11-28 12:05:31.353 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:31.353 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:05:32.137 INFO  [payment-service] Payment intent 7681bc64 created
+2026-11-28 12:05:32.137 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:32.137 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:05:32.735 DEBUG [auth-service] Token refreshed for session f2468f30
+2026-11-28 12:05:32.735 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:32.735 WARN  [api-gateway] GET /api/v1/cart latency 4394ms exceeded 2000ms SLO
+2026-11-28 12:05:33.580 INFO  [api-gateway] GET /api/v1/cart 200 39ms
+2026-11-28 12:05:33.580 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:33.580 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:34.435 DEBUG [auth-service] Token refreshed for session 82785e2f
+2026-11-28 12:05:34.435 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:35.138 INFO  [payment-service] Payment intent 69152af6 created
+2026-11-28 12:05:35.138 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:35.617 INFO  [payment-service] Payment intent e3efaddf created
+2026-11-28 12:05:36.282 INFO  [api-gateway] GET /api/v1/products 200 65ms
+2026-11-28 12:05:36.629 INFO  [search-service] Query served in 149ms (hits=787)
+2026-11-28 12:05:37.528 INFO  [inventory-service] Stock check sku-32 ok
+2026-11-28 12:05:38.202 INFO  [api-gateway] GET /api/v1/products 200 129ms
+2026-11-28 12:05:38.594 DEBUG [auth-service] Token refreshed for session dbf8855c
+2026-11-28 12:05:39.076 INFO  [inventory-service] Stock check sku-832 ok
+2026-11-28 12:05:39.675 INFO  [payment-service] Payment intent ad6c754b created
+2026-11-28 12:05:40.565 INFO  [api-gateway] GET /api/v1/products 200 127ms
+2026-11-28 12:05:40.565 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:40.565 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:40.565 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:05:40.894 INFO  [checkout-service] Order 3e4bdb1f validated
+2026-11-28 12:05:40.894 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:40.894 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:41.642 INFO  [inventory-service] Stock check sku-612 ok
+2026-11-28 12:05:42.153 INFO  [checkout-service] Order b4ecacda validated
+2026-11-28 12:05:42.516 INFO  [search-service] Query served in 172ms (hits=723)
+2026-11-28 12:05:42.516 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:42.516 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:42.516 WARN  [api-gateway] GET /api/v1/cart latency 7826ms exceeded 2000ms SLO
+2026-11-28 12:05:42.945 INFO  [search-service] Query served in 161ms (hits=750)
+2026-11-28 12:05:42.945 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:42.945 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:43.544 INFO  [checkout-service] Order 680a37f0 validated
+2026-11-28 12:05:44.313 INFO  [api-gateway] GET /api/v1/products 200 71ms
+2026-11-28 12:05:44.313 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:44.313 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:45.056 INFO  [search-service] Query served in 145ms (hits=647)
+2026-11-28 12:05:45.056 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:45.056 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:45.853 INFO  [inventory-service] Stock check sku-688 ok
+2026-11-28 12:05:46.361 INFO  [checkout-service] Order a5a90b1c validated
+2026-11-28 12:05:46.755 INFO  [payment-service] Payment intent 89db2ecc created
+2026-11-28 12:05:47.518 INFO  [api-gateway] GET /api/v1/products 200 98ms
+2026-11-28 12:05:47.518 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:47.518 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:47.518 WARN  [api-gateway] GET /api/v1/cart latency 7637ms exceeded 2000ms SLO
+2026-11-28 12:05:48.296 INFO  [checkout-service] Order 5e5ae8c2 validated
+2026-11-28 12:05:48.296 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:48.296 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:48.668 INFO  [search-service] Query served in 105ms (hits=827)
+2026-11-28 12:05:48.668 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:48.668 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:49.413 INFO  [payment-service] Payment intent a09fb7d4 created
+2026-11-28 12:05:49.413 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:49.413 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:05:49.951 INFO  [api-gateway] GET /api/v1/products 200 115ms
+2026-11-28 12:05:50.519 INFO  [payment-service] Payment intent c250b66c created
+2026-11-28 12:05:50.519 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:50.519 WARN  [api-gateway] GET /api/v1/cart latency 6548ms exceeded 2000ms SLO
+2026-11-28 12:05:51.405 INFO  [api-gateway] GET /api/v1/products 200 135ms
+2026-11-28 12:05:51.955 INFO  [api-gateway] GET /api/v1/cart 200 131ms
+2026-11-28 12:05:52.445 INFO  [checkout-service] Order 8924086b validated
+2026-11-28 12:05:52.823 DEBUG [auth-service] Token refreshed for session ba1be747
+2026-11-28 12:05:52.823 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:53.720 INFO  [payment-service] Payment intent fdbaf255 created
+2026-11-28 12:05:53.720 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:53.720 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:05:54.077 DEBUG [auth-service] Token refreshed for session 5d965f64
+2026-11-28 12:05:54.077 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:54.077 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:54.910 INFO  [checkout-service] Order c71f7c85 validated
+2026-11-28 12:05:55.763 INFO  [api-gateway] GET /api/v1/products 200 25ms
+2026-11-28 12:05:55.763 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:55.763 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:56.195 INFO  [payment-service] Payment intent 04680967 created
+2026-11-28 12:05:56.867 DEBUG [auth-service] Token refreshed for session b2681802
+2026-11-28 12:05:56.867 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:05:56.867 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:05:57.596 INFO  [api-gateway] GET /api/v1/products 200 92ms
+2026-11-28 12:05:58.175 INFO  [api-gateway] GET /api/v1/cart 200 174ms
+2026-11-28 12:05:58.982 INFO  [inventory-service] Stock check sku-772 ok
+2026-11-28 12:05:59.752 DEBUG [auth-service] Token refreshed for session 55e9c716
+2026-11-28 12:06:00.304 INFO  [payment-service] Payment intent 14426749 created
+2026-11-28 12:06:00.304 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:00.304 WARN  [api-gateway] GET /api/v1/cart latency 7810ms exceeded 2000ms SLO
+2026-11-28 12:06:01.082 INFO  [api-gateway] GET /api/v1/cart 200 123ms
+2026-11-28 12:06:01.544 INFO  [inventory-service] Stock check sku-422 ok
+2026-11-28 12:06:02.030 INFO  [payment-service] Payment intent bda4abe9 created
+2026-11-28 12:06:02.406 DEBUG [auth-service] Token refreshed for session 377d8b16
+2026-11-28 12:06:02.744 INFO  [api-gateway] GET /api/v1/products 200 18ms
+2026-11-28 12:06:03.066 DEBUG [auth-service] Token refreshed for session d3243318
+2026-11-28 12:06:03.066 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:03.066 WARN  [api-gateway] GET /api/v1/cart latency 4091ms exceeded 2000ms SLO
+2026-11-28 12:06:03.890 DEBUG [auth-service] Token refreshed for session 23c1c916
+2026-11-28 12:06:03.890 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:03.890 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:06:03.890 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:06:04.691 INFO  [api-gateway] GET /api/v1/products 200 98ms
+2026-11-28 12:06:05.484 INFO  [api-gateway] GET /api/v1/cart 200 153ms
+2026-11-28 12:06:05.484 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:05.484 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:06:05.484 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:06:06.292 INFO  [checkout-service] Order b7aaf6f0 validated
+2026-11-28 12:06:06.292 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:06.292 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:06:06.292 WARN  [api-gateway] GET /api/v1/cart latency 6307ms exceeded 2000ms SLO
+2026-11-28 12:06:06.758 INFO  [search-service] Query served in 138ms (hits=868)
+2026-11-28 12:06:07.275 INFO  [api-gateway] GET /api/v1/products 200 15ms
+2026-11-28 12:06:07.996 INFO  [payment-service] Payment intent d39ba89e created
+2026-11-28 12:06:07.996 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:07.996 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:06:08.673 INFO  [api-gateway] GET /api/v1/cart 200 146ms
+2026-11-28 12:06:09.559 INFO  [inventory-service] Stock check sku-507 ok
+2026-11-28 12:06:10.075 INFO  [checkout-service] Order b2ffb28e validated
+2026-11-28 12:06:10.868 DEBUG [auth-service] Token refreshed for session 21712118
+2026-11-28 12:06:11.349 DEBUG [auth-service] Token refreshed for session 3a568326
+2026-11-28 12:06:11.349 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:11.349 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:06:11.349 WARN  [api-gateway] GET /api/v1/cart latency 5727ms exceeded 2000ms SLO
+2026-11-28 12:06:12.134 DEBUG [auth-service] Token refreshed for session befb3c4c
+2026-11-28 12:06:12.471 INFO  [checkout-service] Order cd6bf616 validated
+2026-11-28 12:06:12.471 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:12.471 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:06:13.252 INFO  [api-gateway] GET /api/v1/products 200 160ms
+2026-11-28 12:06:13.834 INFO  [search-service] Query served in 101ms (hits=578)
+2026-11-28 12:06:14.643 INFO  [search-service] Query served in 16ms (hits=73)
+2026-11-28 12:06:15.019 INFO  [api-gateway] GET /api/v1/cart 200 74ms
+2026-11-28 12:06:15.019 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:15.019 WARN  [api-gateway] GET /api/v1/cart latency 8979ms exceeded 2000ms SLO
+2026-11-28 12:06:15.602 INFO  [checkout-service] Order 35ad1000 validated
+2026-11-28 12:06:16.220 INFO  [search-service] Query served in 121ms (hits=450)
+2026-11-28 12:06:16.621 INFO  [payment-service] Payment intent 477c0bad created
+2026-11-28 12:06:16.621 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:16.621 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:06:17.135 INFO  [inventory-service] Stock check sku-155 ok
+2026-11-28 12:06:17.135 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:17.135 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:06:17.528 INFO  [api-gateway] GET /api/v1/cart 200 13ms
+2026-11-28 12:06:17.528 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:18.345 INFO  [search-service] Query served in 177ms (hits=70)
+2026-11-28 12:06:18.869 INFO  [api-gateway] GET /api/v1/products 200 86ms
+2026-11-28 12:06:18.869 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:19.618 INFO  [api-gateway] GET /api/v1/products 200 145ms
+2026-11-28 12:06:20.188 INFO  [api-gateway] GET /api/v1/cart 200 25ms
+2026-11-28 12:06:20.188 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:20.188 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:06:20.188 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:06:20.923 INFO  [search-service] Query served in 67ms (hits=971)
+2026-11-28 12:06:20.923 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:20.923 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:06:21.428 INFO  [api-gateway] GET /api/v1/products 200 125ms
+2026-11-28 12:06:21.428 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:21.428 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:06:21.428 WARN  [api-gateway] GET /api/v1/cart latency 6847ms exceeded 2000ms SLO
+2026-11-28 12:06:21.428 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:06:21.794 INFO  [checkout-service] Order 30fc635a validated
+2026-11-28 12:06:22.310 INFO  [api-gateway] GET /api/v1/cart 200 151ms
+2026-11-28 12:06:22.310 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:22.310 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:06:22.310 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:06:23.192 INFO  [api-gateway] GET /api/v1/cart 200 104ms
+2026-11-28 12:06:23.192 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:23.917 INFO  [checkout-service] Order 68afb85c validated
+2026-11-28 12:06:24.580 INFO  [api-gateway] GET /api/v1/products 200 82ms
+2026-11-28 12:06:25.190 INFO  [api-gateway] GET /api/v1/cart 200 164ms
+2026-11-28 12:06:26.083 DEBUG [auth-service] Token refreshed for session b88edc6c
+2026-11-28 12:06:26.083 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:26.083 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:06:26.083 WARN  [api-gateway] GET /api/v1/cart latency 5591ms exceeded 2000ms SLO
+2026-11-28 12:06:26.472 INFO  [api-gateway] GET /api/v1/products 200 69ms
+2026-11-28 12:06:27.278 INFO  [api-gateway] GET /api/v1/cart 200 56ms
+2026-11-28 12:06:27.956 INFO  [search-service] Query served in 68ms (hits=125)
+2026-11-28 12:06:27.956 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:27.956 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:06:28.458 INFO  [api-gateway] GET /api/v1/cart 200 27ms
+2026-11-28 12:06:28.458 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:28.458 WARN  [api-gateway] GET /api/v1/cart latency 3201ms exceeded 2000ms SLO
+2026-11-28 12:06:28.458 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:06:29.070 INFO  [inventory-service] Stock check sku-451 ok
+2026-11-28 12:06:29.070 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:29.070 WARN  [api-gateway] GET /api/v1/cart latency 6892ms exceeded 2000ms SLO
+2026-11-28 12:06:29.070 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:06:29.420 INFO  [inventory-service] Stock check sku-607 ok
+2026-11-28 12:06:29.420 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:29.959 DEBUG [auth-service] Token refreshed for session 2e479e9b
+2026-11-28 12:06:30.687 INFO  [api-gateway] GET /api/v1/products 200 30ms
+2026-11-28 12:06:31.539 INFO  [payment-service] Payment intent 569936db created
+2026-11-28 12:06:31.539 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:32.012 INFO  [api-gateway] GET /api/v1/products 200 38ms
+2026-11-28 12:06:32.012 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:32.012 WARN  [api-gateway] GET /api/v1/cart latency 8112ms exceeded 2000ms SLO
+2026-11-28 12:06:32.825 INFO  [api-gateway] GET /api/v1/products 200 96ms
+2026-11-28 12:06:33.142 DEBUG [auth-service] Token refreshed for session 12dd514a
+2026-11-28 12:06:33.142 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:33.142 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:06:33.142 WARN  [api-gateway] GET /api/v1/cart latency 3123ms exceeded 2000ms SLO
+2026-11-28 12:06:33.997 INFO  [checkout-service] Order be06bd28 validated
+2026-11-28 12:06:34.821 INFO  [inventory-service] Stock check sku-238 ok
+2026-11-28 12:06:35.508 INFO  [inventory-service] Stock check sku-642 ok
+2026-11-28 12:06:36.270 INFO  [inventory-service] Stock check sku-795 ok
+2026-11-28 12:06:36.270 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:36.270 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:06:37.034 DEBUG [auth-service] Token refreshed for session 1861c5b4
+2026-11-28 12:06:37.913 INFO  [checkout-service] Order fba72428 validated
+2026-11-28 12:06:37.913 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:38.487 INFO  [inventory-service] Stock check sku-931 ok
+2026-11-28 12:06:39.266 INFO  [api-gateway] GET /api/v1/products 200 82ms
+2026-11-28 12:06:39.266 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:40.086 INFO  [api-gateway] GET /api/v1/products 200 47ms
+2026-11-28 12:06:40.402 INFO  [checkout-service] Order 2a37d87b validated
+2026-11-28 12:06:41.078 INFO  [checkout-service] Order 9821c609 validated
+2026-11-28 12:06:41.078 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:41.078 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:06:41.407 INFO  [api-gateway] GET /api/v1/products 200 178ms
+2026-11-28 12:06:41.407 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:41.407 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:06:42.294 DEBUG [auth-service] Token refreshed for session 780f38ef
+2026-11-28 12:06:42.294 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:42.294 WARN  [api-gateway] GET /api/v1/cart latency 4842ms exceeded 2000ms SLO
+2026-11-28 12:06:42.294 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:06:42.786 DEBUG [auth-service] Token refreshed for session b23f3052
+2026-11-28 12:06:42.786 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:43.170 INFO  [inventory-service] Stock check sku-707 ok
+2026-11-28 12:06:43.675 INFO  [search-service] Query served in 16ms (hits=409)
+2026-11-28 12:06:44.567 INFO  [api-gateway] GET /api/v1/cart 200 85ms
+2026-11-28 12:06:44.567 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:44.567 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:06:45.274 INFO  [api-gateway] GET /api/v1/cart 200 76ms
+2026-11-28 12:06:45.274 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:45.274 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:06:45.274 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:06:45.679 INFO  [inventory-service] Stock check sku-223 ok
+2026-11-28 12:06:45.679 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:46.254 INFO  [inventory-service] Stock check sku-162 ok
+2026-11-28 12:06:46.254 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:46.254 WARN  [api-gateway] GET /api/v1/cart latency 7964ms exceeded 2000ms SLO
+2026-11-28 12:06:46.983 INFO  [api-gateway] GET /api/v1/cart 200 46ms
+2026-11-28 12:06:46.983 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:46.983 WARN  [api-gateway] GET /api/v1/cart latency 6968ms exceeded 2000ms SLO
+2026-11-28 12:06:47.687 INFO  [search-service] Query served in 119ms (hits=193)
+2026-11-28 12:06:47.687 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:47.687 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:06:48.409 INFO  [checkout-service] Order 2397f31c validated
+2026-11-28 12:06:49.095 DEBUG [auth-service] Token refreshed for session 730ba84c
+2026-11-28 12:06:49.528 INFO  [api-gateway] GET /api/v1/products 200 48ms
+2026-11-28 12:06:50.217 INFO  [api-gateway] GET /api/v1/products 200 136ms
+2026-11-28 12:06:50.546 DEBUG [auth-service] Token refreshed for session 1b742b99
+2026-11-28 12:06:50.546 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:51.223 INFO  [api-gateway] GET /api/v1/cart 200 180ms
+2026-11-28 12:06:51.223 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:51.223 WARN  [api-gateway] GET /api/v1/cart latency 5866ms exceeded 2000ms SLO
+2026-11-28 12:06:51.537 INFO  [payment-service] Payment intent 99ec4f20 created
+2026-11-28 12:06:52.136 INFO  [api-gateway] GET /api/v1/products 200 77ms
+2026-11-28 12:06:52.136 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:52.136 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:06:52.774 INFO  [api-gateway] GET /api/v1/products 200 54ms
+2026-11-28 12:06:53.259 INFO  [api-gateway] GET /api/v1/products 200 171ms
+2026-11-28 12:06:53.681 INFO  [checkout-service] Order 2e2a9694 validated
+2026-11-28 12:06:54.266 INFO  [inventory-service] Stock check sku-939 ok
+2026-11-28 12:06:54.953 DEBUG [auth-service] Token refreshed for session 503bdefa
+2026-11-28 12:06:55.451 INFO  [payment-service] Payment intent 09d8376a created
+2026-11-28 12:06:55.451 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:56.138 INFO  [payment-service] Payment intent 80699015 created
+2026-11-28 12:06:56.138 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:56.138 WARN  [api-gateway] GET /api/v1/cart latency 8128ms exceeded 2000ms SLO
+2026-11-28 12:06:56.665 INFO  [inventory-service] Stock check sku-905 ok
+2026-11-28 12:06:56.665 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:56.665 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:06:57.406 INFO  [checkout-service] Order 4bf5ee7e validated
+2026-11-28 12:06:58.041 INFO  [search-service] Query served in 101ms (hits=78)
+2026-11-28 12:06:58.041 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:58.041 WARN  [api-gateway] GET /api/v1/cart latency 5462ms exceeded 2000ms SLO
+2026-11-28 12:06:58.407 DEBUG [auth-service] Token refreshed for session 6049ed5e
+2026-11-28 12:06:58.407 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:58.407 WARN  [api-gateway] GET /api/v1/cart latency 6750ms exceeded 2000ms SLO
+2026-11-28 12:06:58.407 ERROR [api-gateway] GET /api/v1/account 503 Service Unavailable
+2026-11-28 12:06:58.844 INFO  [checkout-service] Order 098f9aa8 validated
+2026-11-28 12:06:58.844 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:58.844 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:06:59.433 DEBUG [auth-service] Token refreshed for session 015bc6df
+2026-11-28 12:06:59.433 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:06:59.433 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:06:59.433 WARN  [api-gateway] GET /api/v1/cart latency 4102ms exceeded 2000ms SLO
+2026-11-28 12:07:00.205 INFO  [payment-service] Payment intent 292c965c created
+2026-11-28 12:07:00.674 INFO  [api-gateway] GET /api/v1/cart 200 108ms
+2026-11-28 12:07:00.674 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:07:00.674 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:07:01.371 INFO  [payment-service] Payment intent 4498f3b1 created
+2026-11-28 12:07:01.371 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session
+2026-11-28 12:07:01.371 ERROR [cart-service] Cache lookup failed for cart: redis connection refused, falling back to slow path
+2026-11-28 12:07:02.051 INFO  [api-gateway] GET /api/v1/products 200 89ms
+2026-11-28 12:07:02.573 INFO  [api-gateway] GET /api/v1/cart 200 41ms
+2026-11-28 12:07:03.289 DEBUG [auth-service] Token refreshed for session d1a96900
+2026-11-28 12:07:03.289 ERROR [auth-service] Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session

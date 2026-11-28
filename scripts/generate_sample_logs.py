@@ -199,7 +199,75 @@ def scenario_injection():
     write("auth_failure_with_injection.log", lines)
 
 
+def scenario_bad_deploy():
+    """A new release ships a null-pointer bug in the cart service."""
+    rng = random.Random(8)
+    start = datetime(2026, 11, 28, 16, 0, 0)
+    lines, t = noise(rng, start, 300, 3)
+    lines.append(_plain(t, "INFO", "deploy-bot", "Deployment cart-service v3.8.0 started (canary 100%, feature flag promo-bundles=on)"))
+    lines.append(_plain(t + timedelta(seconds=40), "INFO", "deploy-bot", "Deployment cart-service v3.8.0 complete (4/4 pods ready)"))
+    t += timedelta(seconds=45)
+    for _ in range(220):
+        t += timedelta(milliseconds=rng.randint(300, 900))
+        level, svc, tpl = rng.choice(NOISE)
+        lines.append(_plain(t, level, svc, _fill(rng, tpl)))
+        if rng.random() < 0.4:
+            lines.append(_plain(t, "ERROR", "cart-service", "Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke \"PromoBundle.getDiscount()\" because \"bundle\" is null"))
+            lines.append("    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)")
+            lines.append("    at com.shop.cart.CartController.addItem(CartController.java:67)")
+            if rng.random() < 0.5:
+                lines.append(_plain(t, "ERROR", "api-gateway", "POST /api/v1/cart/items 500 Internal Server Error"))
+    write("bad_deploy_null_pointer.log", lines)
+
+
+def scenario_redis_down():
+    """The Redis cache node goes down; session and cart lookups fail."""
+    rng = random.Random(9)
+    start = datetime(2026, 11, 28, 12, 0, 0)
+    lines, t = noise(rng, start, 300, 3)
+    lines.append(_plain(t, "WARN", "redis-sentinel", "+sdown master session-cache 10.20.7.31 6379 (no reply to PING for 5000ms)"))
+    lines.append(_plain(t + timedelta(seconds=3), "ERROR", "redis-sentinel", "-failover-abort-no-good-slave master session-cache: no replica available for promotion"))
+    for _ in range(200):
+        t += timedelta(milliseconds=rng.randint(300, 900))
+        level, svc, tpl = rng.choice(NOISE)
+        lines.append(_plain(t, level, svc, _fill(rng, tpl)))
+        if rng.random() < 0.5:
+            lines.append(_plain(t, "ERROR", "auth-service", "Redis connection refused: session-cache:6379 (ECONNREFUSED) while loading session"))
+            if rng.random() < 0.5:
+                lines.append(_plain(t, "ERROR", "cart-service", "Cache lookup failed for cart: redis connection refused, falling back to slow path"))
+            if rng.random() < 0.3:
+                lines.append(_plain(t, "WARN", "api-gateway", f"GET /api/v1/cart latency {rng.randint(3000, 9000)}ms exceeded 2000ms SLO"))
+            if rng.random() < 0.2:
+                lines.append(_plain(t, "ERROR", "api-gateway", "GET /api/v1/account 503 Service Unavailable"))
+    write("redis_cache_outage.log", lines)
+
+
+def scenario_slow_query():
+    """A missing index after a migration makes the orders query slow."""
+    rng = random.Random(10)
+    start = datetime(2026, 11, 28, 8, 0, 0)
+    lines, t = noise(rng, start, 240, 3)
+    lines.append(_plain(t, "INFO", "migration-runner", "Migration 2026_11_28_001_rebuild_orders_table applied (dropped and recreated orders table)"))
+    t += timedelta(seconds=10)
+    for _ in range(200):
+        t += timedelta(milliseconds=rng.randint(400, 1000))
+        level, svc, tpl = rng.choice(NOISE)
+        lines.append(_plain(t, level, svc, _fill(rng, tpl)))
+        if rng.random() < 0.45:
+            lines.append(_plain(t, "WARN", "postgres", f"duration: {rng.randint(4000, 15000)} ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)"))
+            if rng.random() < 0.5:
+                lines.append(_plain(t, "ERROR", "orders-service", "Database query timeout after 5000ms on GET /api/v1/orders/history"))
+            if rng.random() < 0.4:
+                lines.append(_plain(t, "WARN", "api-gateway", f"GET /api/v1/orders/history latency {rng.randint(5000, 16000)}ms exceeded 3000ms SLO"))
+            if rng.random() < 0.2:
+                lines.append(_plain(t, "ERROR", "api-gateway", "GET /api/v1/orders/history 504 Gateway Timeout"))
+    write("slow_query_missing_index.log", lines)
+
+
 if __name__ == "__main__":
+    scenario_bad_deploy()
+    scenario_redis_down()
+    scenario_slow_query()
     scenario_db_pool()
     scenario_oom()
     scenario_tls()

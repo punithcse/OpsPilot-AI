@@ -9,7 +9,16 @@ EXPECTED = {
     "disk_full.log": "disk",
     "api_rate_limit.log": "rate_limit",
     "auth_failure_with_injection.log": "auth",
+    "bad_deploy_null_pointer.log": "application",
+    "redis_cache_outage.log": "cache",
+    "slow_query_missing_index.log": "database",
 }
+
+
+def test_change_events_become_contributing_factors():
+    _, _, state = _run("bad_deploy_null_pointer.log")
+    assert state["summary"]["change_events"]
+    assert any("v3.8.0" in f for f in state["root_cause"]["contributing_factors"])
 
 
 def _run(name: str):

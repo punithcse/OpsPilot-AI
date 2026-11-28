@@ -1,0 +1,1433 @@
+2026-11-28 16:00:00.000 INFO  [api-gateway] GET /api/v1/cart 200 106ms
+2026-11-28 16:00:00.230 INFO  [api-gateway] GET /api/v1/cart 200 23ms
+2026-11-28 16:00:00.522 INFO  [search-service] Query served in 141ms (hits=411)
+2026-11-28 16:00:01.016 INFO  [api-gateway] GET /api/v1/products 200 129ms
+2026-11-28 16:00:01.381 INFO  [inventory-service] Stock check sku-919 ok
+2026-11-28 16:00:01.753 INFO  [api-gateway] GET /api/v1/products 200 136ms
+2026-11-28 16:00:01.929 INFO  [payment-service] Payment intent 852a5fba created
+2026-11-28 16:00:02.337 INFO  [inventory-service] Stock check sku-265 ok
+2026-11-28 16:00:02.552 INFO  [search-service] Query served in 28ms (hits=636)
+2026-11-28 16:00:02.911 INFO  [api-gateway] GET /api/v1/products 200 26ms
+2026-11-28 16:00:03.121 INFO  [inventory-service] Stock check sku-924 ok
+2026-11-28 16:00:03.393 DEBUG [auth-service] Token refreshed for session 9b51c632
+2026-11-28 16:00:03.835 INFO  [api-gateway] GET /api/v1/products 200 137ms
+2026-11-28 16:00:04.076 INFO  [search-service] Query served in 160ms (hits=747)
+2026-11-28 16:00:04.541 INFO  [inventory-service] Stock check sku-366 ok
+2026-11-28 16:00:04.925 INFO  [api-gateway] GET /api/v1/cart 200 52ms
+2026-11-28 16:00:05.140 DEBUG [auth-service] Token refreshed for session b3bfcd5d
+2026-11-28 16:00:05.635 INFO  [search-service] Query served in 138ms (hits=639)
+2026-11-28 16:00:05.902 INFO  [checkout-service] Order 5b11b76f validated
+2026-11-28 16:00:06.213 DEBUG [auth-service] Token refreshed for session 1248a2a4
+2026-11-28 16:00:06.638 INFO  [payment-service] Payment intent 384ef90a created
+2026-11-28 16:00:06.928 INFO  [api-gateway] GET /api/v1/products 200 87ms
+2026-11-28 16:00:07.230 INFO  [api-gateway] GET /api/v1/products 200 120ms
+2026-11-28 16:00:07.548 INFO  [search-service] Query served in 118ms (hits=674)
+2026-11-28 16:00:07.916 INFO  [api-gateway] GET /api/v1/products 200 54ms
+2026-11-28 16:00:08.095 INFO  [api-gateway] GET /api/v1/cart 200 53ms
+2026-11-28 16:00:08.267 INFO  [search-service] Query served in 109ms (hits=857)
+2026-11-28 16:00:08.520 DEBUG [auth-service] Token refreshed for session e7b6c558
+2026-11-28 16:00:08.757 INFO  [inventory-service] Stock check sku-417 ok
+2026-11-28 16:00:09.136 INFO  [api-gateway] GET /api/v1/products 200 162ms
+2026-11-28 16:00:09.350 INFO  [api-gateway] GET /api/v1/products 200 33ms
+2026-11-28 16:00:09.782 DEBUG [auth-service] Token refreshed for session 2756064e
+2026-11-28 16:00:10.206 INFO  [inventory-service] Stock check sku-619 ok
+2026-11-28 16:00:10.404 INFO  [api-gateway] GET /api/v1/cart 200 16ms
+2026-11-28 16:00:10.744 INFO  [inventory-service] Stock check sku-124 ok
+2026-11-28 16:00:11.063 INFO  [checkout-service] Order f707c19e validated
+2026-11-28 16:00:11.230 INFO  [payment-service] Payment intent 35c7ee33 created
+2026-11-28 16:00:11.712 INFO  [api-gateway] GET /api/v1/products 200 160ms
+2026-11-28 16:00:12.050 INFO  [inventory-service] Stock check sku-86 ok
+2026-11-28 16:00:12.318 DEBUG [auth-service] Token refreshed for session 7f4906cc
+2026-11-28 16:00:12.726 INFO  [search-service] Query served in 51ms (hits=125)
+2026-11-28 16:00:12.947 DEBUG [auth-service] Token refreshed for session a5ddc167
+2026-11-28 16:00:13.338 DEBUG [auth-service] Token refreshed for session b72a5029
+2026-11-28 16:00:13.745 DEBUG [auth-service] Token refreshed for session d1039d1d
+2026-11-28 16:00:14.144 INFO  [api-gateway] GET /api/v1/cart 200 25ms
+2026-11-28 16:00:14.538 INFO  [api-gateway] GET /api/v1/products 200 39ms
+2026-11-28 16:00:14.706 INFO  [payment-service] Payment intent 9c8c775d created
+2026-11-28 16:00:14.883 INFO  [payment-service] Payment intent d44ab53b created
+2026-11-28 16:00:15.319 INFO  [api-gateway] GET /api/v1/products 200 165ms
+2026-11-28 16:00:15.776 INFO  [api-gateway] GET /api/v1/cart 200 140ms
+2026-11-28 16:00:16.211 INFO  [inventory-service] Stock check sku-201 ok
+2026-11-28 16:00:16.380 INFO  [checkout-service] Order 4be649d8 validated
+2026-11-28 16:00:16.586 INFO  [payment-service] Payment intent ed75e1cc created
+2026-11-28 16:00:16.958 INFO  [api-gateway] GET /api/v1/cart 200 173ms
+2026-11-28 16:00:17.404 INFO  [inventory-service] Stock check sku-965 ok
+2026-11-28 16:00:17.734 DEBUG [auth-service] Token refreshed for session a0075992
+2026-11-28 16:00:18.082 INFO  [search-service] Query served in 87ms (hits=867)
+2026-11-28 16:00:18.303 INFO  [api-gateway] GET /api/v1/cart 200 136ms
+2026-11-28 16:00:18.768 INFO  [search-service] Query served in 91ms (hits=298)
+2026-11-28 16:00:19.137 DEBUG [auth-service] Token refreshed for session d7b71a7d
+2026-11-28 16:00:19.571 INFO  [payment-service] Payment intent d227f468 created
+2026-11-28 16:00:20.046 DEBUG [auth-service] Token refreshed for session ac4fc879
+2026-11-28 16:00:20.312 INFO  [inventory-service] Stock check sku-859 ok
+2026-11-28 16:00:20.519 INFO  [checkout-service] Order 119190a0 validated
+2026-11-28 16:00:20.823 INFO  [inventory-service] Stock check sku-850 ok
+2026-11-28 16:00:21.129 INFO  [checkout-service] Order cde1a562 validated
+2026-11-28 16:00:21.553 INFO  [checkout-service] Order feca05aa validated
+2026-11-28 16:00:22.042 INFO  [inventory-service] Stock check sku-252 ok
+2026-11-28 16:00:22.334 INFO  [search-service] Query served in 141ms (hits=469)
+2026-11-28 16:00:22.627 INFO  [api-gateway] GET /api/v1/cart 200 164ms
+2026-11-28 16:00:22.893 INFO  [checkout-service] Order c7e04d15 validated
+2026-11-28 16:00:23.116 INFO  [inventory-service] Stock check sku-175 ok
+2026-11-28 16:00:23.572 INFO  [inventory-service] Stock check sku-932 ok
+2026-11-28 16:00:23.808 INFO  [api-gateway] GET /api/v1/products 200 168ms
+2026-11-28 16:00:24.109 INFO  [api-gateway] GET /api/v1/products 200 36ms
+2026-11-28 16:00:24.419 DEBUG [auth-service] Token refreshed for session 2057cc6b
+2026-11-28 16:00:24.768 INFO  [search-service] Query served in 179ms (hits=328)
+2026-11-28 16:00:24.953 INFO  [search-service] Query served in 33ms (hits=141)
+2026-11-28 16:00:25.453 INFO  [search-service] Query served in 105ms (hits=849)
+2026-11-28 16:00:25.657 INFO  [search-service] Query served in 71ms (hits=38)
+2026-11-28 16:00:26.130 INFO  [search-service] Query served in 93ms (hits=304)
+2026-11-28 16:00:26.479 INFO  [checkout-service] Order 85224357 validated
+2026-11-28 16:00:26.703 INFO  [payment-service] Payment intent 59199590 created
+2026-11-28 16:00:26.950 INFO  [api-gateway] GET /api/v1/cart 200 77ms
+2026-11-28 16:00:27.192 INFO  [inventory-service] Stock check sku-548 ok
+2026-11-28 16:00:27.471 INFO  [api-gateway] GET /api/v1/products 200 87ms
+2026-11-28 16:00:27.809 INFO  [payment-service] Payment intent 1be8130d created
+2026-11-28 16:00:28.001 INFO  [api-gateway] GET /api/v1/products 200 154ms
+2026-11-28 16:00:28.257 INFO  [search-service] Query served in 55ms (hits=655)
+2026-11-28 16:00:28.590 INFO  [checkout-service] Order bc74303a validated
+2026-11-28 16:00:29.001 INFO  [api-gateway] GET /api/v1/products 200 156ms
+2026-11-28 16:00:29.209 INFO  [api-gateway] GET /api/v1/cart 200 45ms
+2026-11-28 16:00:29.486 INFO  [inventory-service] Stock check sku-139 ok
+2026-11-28 16:00:29.877 INFO  [api-gateway] GET /api/v1/products 200 126ms
+2026-11-28 16:00:30.357 INFO  [checkout-service] Order d07b51fd validated
+2026-11-28 16:00:30.746 DEBUG [auth-service] Token refreshed for session b12eaac2
+2026-11-28 16:00:31.162 INFO  [search-service] Query served in 105ms (hits=865)
+2026-11-28 16:00:31.598 INFO  [api-gateway] GET /api/v1/cart 200 91ms
+2026-11-28 16:00:32.007 INFO  [search-service] Query served in 44ms (hits=858)
+2026-11-28 16:00:32.314 INFO  [inventory-service] Stock check sku-519 ok
+2026-11-28 16:00:32.753 INFO  [search-service] Query served in 143ms (hits=827)
+2026-11-28 16:00:33.030 DEBUG [auth-service] Token refreshed for session 64021bd7
+2026-11-28 16:00:33.265 INFO  [search-service] Query served in 137ms (hits=488)
+2026-11-28 16:00:33.494 INFO  [checkout-service] Order 0834d8a3 validated
+2026-11-28 16:00:33.850 DEBUG [auth-service] Token refreshed for session 58d7eb6c
+2026-11-28 16:00:34.030 DEBUG [auth-service] Token refreshed for session d48c1a07
+2026-11-28 16:00:34.203 INFO  [api-gateway] GET /api/v1/products 200 59ms
+2026-11-28 16:00:34.434 INFO  [search-service] Query served in 120ms (hits=646)
+2026-11-28 16:00:34.896 INFO  [api-gateway] GET /api/v1/products 200 107ms
+2026-11-28 16:00:35.082 DEBUG [auth-service] Token refreshed for session 5e646b01
+2026-11-28 16:00:35.302 INFO  [checkout-service] Order 1a24f767 validated
+2026-11-28 16:00:35.554 INFO  [payment-service] Payment intent 7a11127f created
+2026-11-28 16:00:36.015 INFO  [checkout-service] Order c0dd3c82 validated
+2026-11-28 16:00:36.400 INFO  [checkout-service] Order ab948ea8 validated
+2026-11-28 16:00:36.638 INFO  [payment-service] Payment intent 502920f2 created
+2026-11-28 16:00:36.820 INFO  [api-gateway] GET /api/v1/cart 200 142ms
+2026-11-28 16:00:37.173 INFO  [inventory-service] Stock check sku-309 ok
+2026-11-28 16:00:37.410 INFO  [payment-service] Payment intent c931f958 created
+2026-11-28 16:00:37.801 INFO  [payment-service] Payment intent 9584b163 created
+2026-11-28 16:00:38.100 INFO  [inventory-service] Stock check sku-413 ok
+2026-11-28 16:00:38.520 INFO  [inventory-service] Stock check sku-92 ok
+2026-11-28 16:00:38.941 INFO  [payment-service] Payment intent 574d685a created
+2026-11-28 16:00:39.403 INFO  [payment-service] Payment intent 5c82c1b9 created
+2026-11-28 16:00:39.876 INFO  [payment-service] Payment intent 5c9a8b19 created
+2026-11-28 16:00:40.335 INFO  [inventory-service] Stock check sku-536 ok
+2026-11-28 16:00:40.803 INFO  [api-gateway] GET /api/v1/cart 200 49ms
+2026-11-28 16:00:40.986 INFO  [api-gateway] GET /api/v1/products 200 152ms
+2026-11-28 16:00:41.311 INFO  [api-gateway] GET /api/v1/cart 200 49ms
+2026-11-28 16:00:41.606 INFO  [search-service] Query served in 62ms (hits=119)
+2026-11-28 16:00:41.779 INFO  [api-gateway] GET /api/v1/products 200 125ms
+2026-11-28 16:00:42.053 INFO  [checkout-service] Order 0724a3af validated
+2026-11-28 16:00:42.227 INFO  [payment-service] Payment intent 936dfb73 created
+2026-11-28 16:00:42.720 INFO  [checkout-service] Order 0b504b14 validated
+2026-11-28 16:00:42.995 INFO  [checkout-service] Order daca4a4c validated
+2026-11-28 16:00:43.373 INFO  [api-gateway] GET /api/v1/cart 200 12ms
+2026-11-28 16:00:43.588 DEBUG [auth-service] Token refreshed for session 33da74e6
+2026-11-28 16:00:43.969 INFO  [api-gateway] GET /api/v1/products 200 120ms
+2026-11-28 16:00:44.173 INFO  [api-gateway] GET /api/v1/cart 200 180ms
+2026-11-28 16:00:44.516 DEBUG [auth-service] Token refreshed for session a82718d9
+2026-11-28 16:00:44.811 INFO  [inventory-service] Stock check sku-29 ok
+2026-11-28 16:00:45.122 INFO  [api-gateway] GET /api/v1/products 200 136ms
+2026-11-28 16:00:45.370 INFO  [api-gateway] GET /api/v1/cart 200 26ms
+2026-11-28 16:00:45.694 INFO  [checkout-service] Order 85b67081 validated
+2026-11-28 16:00:46.168 INFO  [api-gateway] GET /api/v1/products 200 115ms
+2026-11-28 16:00:46.442 INFO  [api-gateway] GET /api/v1/cart 200 40ms
+2026-11-28 16:00:46.861 INFO  [api-gateway] GET /api/v1/cart 200 92ms
+2026-11-28 16:00:47.069 INFO  [inventory-service] Stock check sku-519 ok
+2026-11-28 16:00:47.516 INFO  [payment-service] Payment intent e8b5f983 created
+2026-11-28 16:00:47.995 INFO  [checkout-service] Order 23075a7d validated
+2026-11-28 16:00:48.245 INFO  [inventory-service] Stock check sku-532 ok
+2026-11-28 16:00:48.583 DEBUG [auth-service] Token refreshed for session 8e26089e
+2026-11-28 16:00:48.862 INFO  [inventory-service] Stock check sku-206 ok
+2026-11-28 16:00:49.200 INFO  [payment-service] Payment intent 90360a0b created
+2026-11-28 16:00:49.502 INFO  [api-gateway] GET /api/v1/products 200 125ms
+2026-11-28 16:00:49.740 INFO  [payment-service] Payment intent b84fb0bb created
+2026-11-28 16:00:50.109 INFO  [search-service] Query served in 17ms (hits=323)
+2026-11-28 16:00:50.479 INFO  [checkout-service] Order 1e565040 validated
+2026-11-28 16:00:50.842 INFO  [payment-service] Payment intent 694a27fb created
+2026-11-28 16:00:51.013 INFO  [inventory-service] Stock check sku-734 ok
+2026-11-28 16:00:51.281 INFO  [api-gateway] GET /api/v1/products 200 15ms
+2026-11-28 16:00:51.757 INFO  [payment-service] Payment intent 51a3da42 created
+2026-11-28 16:00:52.170 DEBUG [auth-service] Token refreshed for session 9c859a6a
+2026-11-28 16:00:52.394 INFO  [api-gateway] GET /api/v1/products 200 125ms
+2026-11-28 16:00:52.840 INFO  [api-gateway] GET /api/v1/products 200 62ms
+2026-11-28 16:00:53.044 INFO  [api-gateway] GET /api/v1/products 200 97ms
+2026-11-28 16:00:53.370 INFO  [inventory-service] Stock check sku-988 ok
+2026-11-28 16:00:53.787 INFO  [payment-service] Payment intent a0f00a60 created
+2026-11-28 16:00:53.983 INFO  [inventory-service] Stock check sku-781 ok
+2026-11-28 16:00:54.275 INFO  [search-service] Query served in 150ms (hits=684)
+2026-11-28 16:00:54.470 DEBUG [auth-service] Token refreshed for session a66c7fa1
+2026-11-28 16:00:54.865 DEBUG [auth-service] Token refreshed for session e060284f
+2026-11-28 16:00:55.112 INFO  [api-gateway] GET /api/v1/products 200 158ms
+2026-11-28 16:00:55.539 INFO  [search-service] Query served in 55ms (hits=338)
+2026-11-28 16:00:55.855 DEBUG [auth-service] Token refreshed for session f3bbb1dd
+2026-11-28 16:00:56.340 INFO  [api-gateway] GET /api/v1/products 200 126ms
+2026-11-28 16:00:56.658 INFO  [api-gateway] GET /api/v1/cart 200 103ms
+2026-11-28 16:00:56.852 INFO  [payment-service] Payment intent 9b549ba2 created
+2026-11-28 16:00:57.158 INFO  [api-gateway] GET /api/v1/products 200 75ms
+2026-11-28 16:00:57.565 INFO  [inventory-service] Stock check sku-966 ok
+2026-11-28 16:00:57.828 INFO  [inventory-service] Stock check sku-668 ok
+2026-11-28 16:00:58.026 INFO  [payment-service] Payment intent 1178983d created
+2026-11-28 16:00:58.394 INFO  [api-gateway] GET /api/v1/products 200 152ms
+2026-11-28 16:00:58.654 INFO  [payment-service] Payment intent 5295caf1 created
+2026-11-28 16:00:58.941 INFO  [payment-service] Payment intent 70202748 created
+2026-11-28 16:00:59.301 INFO  [api-gateway] GET /api/v1/products 200 145ms
+2026-11-28 16:00:59.528 DEBUG [auth-service] Token refreshed for session 7db5a6e8
+2026-11-28 16:00:59.714 DEBUG [auth-service] Token refreshed for session 718cb61f
+2026-11-28 16:01:00.068 INFO  [checkout-service] Order e87c9dc8 validated
+2026-11-28 16:01:00.287 INFO  [api-gateway] GET /api/v1/cart 200 136ms
+2026-11-28 16:01:00.683 INFO  [api-gateway] GET /api/v1/products 200 45ms
+2026-11-28 16:01:00.913 INFO  [inventory-service] Stock check sku-341 ok
+2026-11-28 16:01:01.345 INFO  [payment-service] Payment intent 983d0f98 created
+2026-11-28 16:01:01.705 INFO  [inventory-service] Stock check sku-854 ok
+2026-11-28 16:01:01.935 INFO  [search-service] Query served in 30ms (hits=187)
+2026-11-28 16:01:02.221 INFO  [inventory-service] Stock check sku-622 ok
+2026-11-28 16:01:02.674 INFO  [search-service] Query served in 50ms (hits=981)
+2026-11-28 16:01:03.107 INFO  [api-gateway] GET /api/v1/products 200 97ms
+2026-11-28 16:01:03.459 INFO  [api-gateway] GET /api/v1/products 200 54ms
+2026-11-28 16:01:03.912 INFO  [search-service] Query served in 118ms (hits=742)
+2026-11-28 16:01:04.231 INFO  [api-gateway] GET /api/v1/cart 200 68ms
+2026-11-28 16:01:04.403 DEBUG [auth-service] Token refreshed for session e6db092b
+2026-11-28 16:01:04.682 INFO  [api-gateway] GET /api/v1/products 200 52ms
+2026-11-28 16:01:05.101 INFO  [checkout-service] Order 63256f58 validated
+2026-11-28 16:01:05.492 INFO  [payment-service] Payment intent f51c10ff created
+2026-11-28 16:01:05.854 INFO  [inventory-service] Stock check sku-343 ok
+2026-11-28 16:01:06.267 INFO  [payment-service] Payment intent 4f4e522a created
+2026-11-28 16:01:06.455 DEBUG [auth-service] Token refreshed for session 054df82b
+2026-11-28 16:01:06.938 INFO  [checkout-service] Order b427839a validated
+2026-11-28 16:01:07.110 INFO  [payment-service] Payment intent ff275eec created
+2026-11-28 16:01:07.465 INFO  [api-gateway] GET /api/v1/products 200 178ms
+2026-11-28 16:01:07.950 INFO  [api-gateway] GET /api/v1/products 200 151ms
+2026-11-28 16:01:08.142 DEBUG [auth-service] Token refreshed for session 0d760def
+2026-11-28 16:01:08.359 INFO  [checkout-service] Order 3ff54f8a validated
+2026-11-28 16:01:08.710 INFO  [search-service] Query served in 102ms (hits=516)
+2026-11-28 16:01:09.151 INFO  [checkout-service] Order 3dc09b31 validated
+2026-11-28 16:01:09.645 INFO  [api-gateway] GET /api/v1/cart 200 142ms
+2026-11-28 16:01:09.861 INFO  [payment-service] Payment intent 07b0ee0b created
+2026-11-28 16:01:10.038 INFO  [api-gateway] GET /api/v1/products 200 116ms
+2026-11-28 16:01:10.460 INFO  [checkout-service] Order fa2f60b9 validated
+2026-11-28 16:01:10.793 INFO  [checkout-service] Order 61703f28 validated
+2026-11-28 16:01:11.229 INFO  [api-gateway] GET /api/v1/cart 200 170ms
+2026-11-28 16:01:11.719 INFO  [payment-service] Payment intent 28e6f866 created
+2026-11-28 16:01:12.023 INFO  [payment-service] Payment intent 8720c1c0 created
+2026-11-28 16:01:12.508 DEBUG [auth-service] Token refreshed for session 8da3b6ab
+2026-11-28 16:01:12.828 DEBUG [auth-service] Token refreshed for session 350b56d3
+2026-11-28 16:01:13.065 INFO  [payment-service] Payment intent b89e8337 created
+2026-11-28 16:01:13.540 INFO  [api-gateway] GET /api/v1/cart 200 102ms
+2026-11-28 16:01:13.839 INFO  [checkout-service] Order b66854b1 validated
+2026-11-28 16:01:14.074 INFO  [checkout-service] Order 71dd5ec2 validated
+2026-11-28 16:01:14.357 INFO  [search-service] Query served in 145ms (hits=691)
+2026-11-28 16:01:14.844 INFO  [search-service] Query served in 151ms (hits=845)
+2026-11-28 16:01:15.053 DEBUG [auth-service] Token refreshed for session f5401fff
+2026-11-28 16:01:15.219 INFO  [search-service] Query served in 85ms (hits=907)
+2026-11-28 16:01:15.643 INFO  [api-gateway] GET /api/v1/products 200 81ms
+2026-11-28 16:01:16.106 INFO  [inventory-service] Stock check sku-914 ok
+2026-11-28 16:01:16.592 INFO  [payment-service] Payment intent 87d168ed created
+2026-11-28 16:01:16.765 INFO  [payment-service] Payment intent 20f9d922 created
+2026-11-28 16:01:17.251 DEBUG [auth-service] Token refreshed for session e316e726
+2026-11-28 16:01:17.587 DEBUG [auth-service] Token refreshed for session 38757c4f
+2026-11-28 16:01:17.945 DEBUG [auth-service] Token refreshed for session f00c0319
+2026-11-28 16:01:18.361 INFO  [inventory-service] Stock check sku-739 ok
+2026-11-28 16:01:18.792 DEBUG [auth-service] Token refreshed for session 7db488b1
+2026-11-28 16:01:19.006 INFO  [search-service] Query served in 111ms (hits=331)
+2026-11-28 16:01:19.389 INFO  [search-service] Query served in 139ms (hits=386)
+2026-11-28 16:01:19.863 INFO  [payment-service] Payment intent f4478dc9 created
+2026-11-28 16:01:20.130 INFO  [search-service] Query served in 71ms (hits=164)
+2026-11-28 16:01:20.494 INFO  [inventory-service] Stock check sku-270 ok
+2026-11-28 16:01:20.941 INFO  [checkout-service] Order 02be52d8 validated
+2026-11-28 16:01:21.260 INFO  [api-gateway] GET /api/v1/cart 200 119ms
+2026-11-28 16:01:21.559 INFO  [search-service] Query served in 135ms (hits=63)
+2026-11-28 16:01:21.973 DEBUG [auth-service] Token refreshed for session dbb58529
+2026-11-28 16:01:22.227 INFO  [checkout-service] Order def789f8 validated
+2026-11-28 16:01:22.475 INFO  [search-service] Query served in 71ms (hits=839)
+2026-11-28 16:01:22.672 INFO  [payment-service] Payment intent 612e9103 created
+2026-11-28 16:01:23.105 INFO  [api-gateway] GET /api/v1/cart 200 156ms
+2026-11-28 16:01:23.322 INFO  [api-gateway] GET /api/v1/cart 200 78ms
+2026-11-28 16:01:23.565 INFO  [payment-service] Payment intent 143f8429 created
+2026-11-28 16:01:23.781 DEBUG [auth-service] Token refreshed for session 87813567
+2026-11-28 16:01:24.280 INFO  [api-gateway] GET /api/v1/products 200 160ms
+2026-11-28 16:01:24.512 INFO  [payment-service] Payment intent a4248ce8 created
+2026-11-28 16:01:24.855 INFO  [checkout-service] Order bb14d744 validated
+2026-11-28 16:01:25.091 INFO  [search-service] Query served in 158ms (hits=898)
+2026-11-28 16:01:25.585 INFO  [payment-service] Payment intent c1169c69 created
+2026-11-28 16:01:25.755 INFO  [api-gateway] GET /api/v1/products 200 124ms
+2026-11-28 16:01:26.127 INFO  [api-gateway] GET /api/v1/cart 200 26ms
+2026-11-28 16:01:26.532 INFO  [checkout-service] Order e9d73108 validated
+2026-11-28 16:01:26.908 INFO  [api-gateway] GET /api/v1/cart 200 80ms
+2026-11-28 16:01:27.109 INFO  [api-gateway] GET /api/v1/products 200 69ms
+2026-11-28 16:01:27.545 INFO  [inventory-service] Stock check sku-301 ok
+2026-11-28 16:01:27.831 INFO  [checkout-service] Order e2760f55 validated
+2026-11-28 16:01:28.206 INFO  [api-gateway] GET /api/v1/products 200 12ms
+2026-11-28 16:01:28.388 INFO  [payment-service] Payment intent 3a640554 created
+2026-11-28 16:01:28.607 INFO  [search-service] Query served in 32ms (hits=631)
+2026-11-28 16:01:29.087 DEBUG [auth-service] Token refreshed for session 2eb0ce0d
+2026-11-28 16:01:29.479 INFO  [inventory-service] Stock check sku-32 ok
+2026-11-28 16:01:29.928 INFO  [checkout-service] Order 0cdbd819 validated
+2026-11-28 16:01:30.273 INFO  [api-gateway] GET /api/v1/products 200 81ms
+2026-11-28 16:01:30.596 INFO  [inventory-service] Stock check sku-247 ok
+2026-11-28 16:01:30.793 INFO  [api-gateway] GET /api/v1/products 200 70ms
+2026-11-28 16:01:30.983 INFO  [search-service] Query served in 41ms (hits=911)
+2026-11-28 16:01:31.431 INFO  [checkout-service] Order b9570f35 validated
+2026-11-28 16:01:31.655 INFO  [api-gateway] GET /api/v1/cart 200 92ms
+2026-11-28 16:01:31.999 INFO  [search-service] Query served in 137ms (hits=500)
+2026-11-28 16:01:32.413 DEBUG [auth-service] Token refreshed for session d45f363e
+2026-11-28 16:01:32.753 INFO  [inventory-service] Stock check sku-316 ok
+2026-11-28 16:01:33.065 INFO  [inventory-service] Stock check sku-759 ok
+2026-11-28 16:01:33.357 INFO  [api-gateway] GET /api/v1/products 200 79ms
+2026-11-28 16:01:33.796 DEBUG [auth-service] Token refreshed for session cc93a457
+2026-11-28 16:01:33.978 INFO  [api-gateway] GET /api/v1/products 200 39ms
+2026-11-28 16:01:34.254 DEBUG [auth-service] Token refreshed for session 7261e870
+2026-11-28 16:01:34.525 INFO  [api-gateway] GET /api/v1/products 200 85ms
+2026-11-28 16:01:34.852 INFO  [checkout-service] Order 27e190fb validated
+2026-11-28 16:01:35.334 INFO  [inventory-service] Stock check sku-269 ok
+2026-11-28 16:01:35.649 INFO  [api-gateway] GET /api/v1/cart 200 115ms
+2026-11-28 16:01:35.829 INFO  [payment-service] Payment intent 0488ca1a created
+2026-11-28 16:01:36.107 INFO  [payment-service] Payment intent 8cff489c created
+2026-11-28 16:01:36.566 INFO  [api-gateway] GET /api/v1/cart 200 47ms
+2026-11-28 16:01:36.782 INFO  [api-gateway] GET /api/v1/cart 200 78ms
+2026-11-28 16:01:37.039 DEBUG [auth-service] Token refreshed for session aeb3d6aa
+2026-11-28 16:01:37.361 INFO  [inventory-service] Stock check sku-926 ok
+2026-11-28 16:01:37.740 INFO  [payment-service] Payment intent 285910c1 created
+2026-11-28 16:01:37.906 INFO  [search-service] Query served in 128ms (hits=860)
+2026-11-28 16:01:38.141 INFO  [checkout-service] Order 1ed4711e validated
+2026-11-28 16:01:38.448 INFO  [api-gateway] GET /api/v1/products 200 21ms
+2026-11-28 16:01:38.940 INFO  [search-service] Query served in 59ms (hits=927)
+2026-11-28 16:01:39.317 INFO  [checkout-service] Order 6b00bb65 validated
+2026-11-28 16:01:39.504 DEBUG [auth-service] Token refreshed for session f6709d78
+2026-11-28 16:01:39.741 INFO  [inventory-service] Stock check sku-133 ok
+2026-11-28 16:01:40.137 INFO  [api-gateway] GET /api/v1/cart 200 79ms
+2026-11-28 16:01:40.501 INFO  [checkout-service] Order d33a1b38 validated
+2026-11-28 16:01:40.963 INFO  [checkout-service] Order 0405915c validated
+2026-11-28 16:01:41.212 INFO  [inventory-service] Stock check sku-93 ok
+2026-11-28 16:01:41.537 INFO  [checkout-service] Order 2a1c6a76 validated
+2026-11-28 16:01:41.836 DEBUG [auth-service] Token refreshed for session 9f042a89
+2026-11-28 16:01:42.229 INFO  [inventory-service] Stock check sku-202 ok
+2026-11-28 16:01:42.682 INFO  [search-service] Query served in 117ms (hits=311)
+2026-11-28 16:01:42.869 INFO  [payment-service] Payment intent 83d0bc23 created
+2026-11-28 16:01:43.324 INFO  [payment-service] Payment intent efb714b7 created
+2026-11-28 16:01:43.572 INFO  [search-service] Query served in 131ms (hits=628)
+2026-11-28 16:01:43.844 INFO  [search-service] Query served in 34ms (hits=119)
+2026-11-28 16:01:44.074 INFO  [checkout-service] Order aaca0cf3 validated
+2026-11-28 16:01:44.347 INFO  [payment-service] Payment intent f306c173 created
+2026-11-28 16:01:44.592 INFO  [inventory-service] Stock check sku-310 ok
+2026-11-28 16:01:44.966 INFO  [api-gateway] GET /api/v1/cart 200 18ms
+2026-11-28 16:01:45.346 DEBUG [auth-service] Token refreshed for session 052f4562
+2026-11-28 16:01:45.629 INFO  [checkout-service] Order 432bd72c validated
+2026-11-28 16:01:46.020 INFO  [api-gateway] GET /api/v1/products 200 22ms
+2026-11-28 16:01:46.456 INFO  [api-gateway] GET /api/v1/cart 200 93ms
+2026-11-28 16:01:46.686 INFO  [api-gateway] GET /api/v1/cart 200 105ms
+2026-11-28 16:01:46.934 INFO  [api-gateway] GET /api/v1/products 200 16ms
+2026-11-28 16:01:47.339 INFO  [api-gateway] GET /api/v1/products 200 147ms
+2026-11-28 16:01:47.522 INFO  [checkout-service] Order 26d952a9 validated
+2026-11-28 16:01:47.783 INFO  [payment-service] Payment intent b7337ee1 created
+2026-11-28 16:01:48.272 INFO  [api-gateway] GET /api/v1/cart 200 155ms
+2026-11-28 16:01:48.502 INFO  [checkout-service] Order 0ae9a205 validated
+2026-11-28 16:01:48.948 INFO  [checkout-service] Order 34440a2d validated
+2026-11-28 16:01:49.361 INFO  [inventory-service] Stock check sku-165 ok
+2026-11-28 16:01:49.600 DEBUG [auth-service] Token refreshed for session c58f9e50
+2026-11-28 16:01:49.963 INFO  [inventory-service] Stock check sku-727 ok
+2026-11-28 16:01:50.334 INFO  [api-gateway] GET /api/v1/products 200 164ms
+2026-11-28 16:01:50.683 INFO  [api-gateway] GET /api/v1/cart 200 41ms
+2026-11-28 16:01:51.136 INFO  [api-gateway] GET /api/v1/products 200 177ms
+2026-11-28 16:01:51.355 INFO  [api-gateway] GET /api/v1/cart 200 22ms
+2026-11-28 16:01:51.591 INFO  [inventory-service] Stock check sku-124 ok
+2026-11-28 16:01:52.051 INFO  [checkout-service] Order ed5b787b validated
+2026-11-28 16:01:52.492 INFO  [api-gateway] GET /api/v1/products 200 138ms
+2026-11-28 16:01:52.803 DEBUG [auth-service] Token refreshed for session aa300e4d
+2026-11-28 16:01:53.026 INFO  [inventory-service] Stock check sku-991 ok
+2026-11-28 16:01:53.404 INFO  [checkout-service] Order 7bf4f733 validated
+2026-11-28 16:01:53.781 INFO  [search-service] Query served in 171ms (hits=353)
+2026-11-28 16:01:53.980 INFO  [search-service] Query served in 153ms (hits=488)
+2026-11-28 16:01:54.225 INFO  [checkout-service] Order 68e80e4b validated
+2026-11-28 16:01:54.461 INFO  [api-gateway] GET /api/v1/products 200 31ms
+2026-11-28 16:01:54.851 INFO  [inventory-service] Stock check sku-410 ok
+2026-11-28 16:01:55.284 INFO  [checkout-service] Order 2f134ba2 validated
+2026-11-28 16:01:55.474 INFO  [api-gateway] GET /api/v1/cart 200 49ms
+2026-11-28 16:01:55.915 INFO  [api-gateway] GET /api/v1/products 200 86ms
+2026-11-28 16:01:56.270 INFO  [api-gateway] GET /api/v1/products 200 143ms
+2026-11-28 16:01:56.711 INFO  [inventory-service] Stock check sku-52 ok
+2026-11-28 16:01:57.203 DEBUG [auth-service] Token refreshed for session 3d1b7a10
+2026-11-28 16:01:57.481 DEBUG [auth-service] Token refreshed for session 8345542f
+2026-11-28 16:01:57.803 INFO  [checkout-service] Order b3b7a7c8 validated
+2026-11-28 16:01:58.162 INFO  [api-gateway] GET /api/v1/products 200 101ms
+2026-11-28 16:01:58.507 INFO  [api-gateway] GET /api/v1/products 200 114ms
+2026-11-28 16:01:58.981 INFO  [inventory-service] Stock check sku-823 ok
+2026-11-28 16:01:59.283 INFO  [search-service] Query served in 46ms (hits=796)
+2026-11-28 16:01:59.765 INFO  [search-service] Query served in 52ms (hits=445)
+2026-11-28 16:01:59.972 INFO  [api-gateway] GET /api/v1/products 200 174ms
+2026-11-28 16:02:00.268 DEBUG [auth-service] Token refreshed for session 641e24a5
+2026-11-28 16:02:00.753 INFO  [api-gateway] GET /api/v1/cart 200 50ms
+2026-11-28 16:02:01.108 INFO  [api-gateway] GET /api/v1/cart 200 13ms
+2026-11-28 16:02:01.410 INFO  [api-gateway] GET /api/v1/products 200 157ms
+2026-11-28 16:02:01.770 INFO  [api-gateway] GET /api/v1/products 200 76ms
+2026-11-28 16:02:02.011 DEBUG [auth-service] Token refreshed for session 922afe48
+2026-11-28 16:02:02.183 INFO  [checkout-service] Order 3a7fcf9e validated
+2026-11-28 16:02:02.644 INFO  [checkout-service] Order ceda6f7b validated
+2026-11-28 16:02:02.848 DEBUG [auth-service] Token refreshed for session 7ebac277
+2026-11-28 16:02:03.260 DEBUG [auth-service] Token refreshed for session 2962a315
+2026-11-28 16:02:03.748 INFO  [checkout-service] Order 86b7d9dc validated
+2026-11-28 16:02:04.135 INFO  [inventory-service] Stock check sku-945 ok
+2026-11-28 16:02:04.548 DEBUG [auth-service] Token refreshed for session db4b4745
+2026-11-28 16:02:04.789 INFO  [checkout-service] Order 9dd96a57 validated
+2026-11-28 16:02:05.223 INFO  [api-gateway] GET /api/v1/cart 200 166ms
+2026-11-28 16:02:05.538 INFO  [search-service] Query served in 86ms (hits=548)
+2026-11-28 16:02:05.753 INFO  [api-gateway] GET /api/v1/cart 200 63ms
+2026-11-28 16:02:06.128 INFO  [search-service] Query served in 151ms (hits=599)
+2026-11-28 16:02:06.426 INFO  [payment-service] Payment intent 1458a79e created
+2026-11-28 16:02:06.687 DEBUG [auth-service] Token refreshed for session 670aabe8
+2026-11-28 16:02:06.942 INFO  [inventory-service] Stock check sku-884 ok
+2026-11-28 16:02:07.228 INFO  [api-gateway] GET /api/v1/products 200 75ms
+2026-11-28 16:02:07.474 INFO  [api-gateway] GET /api/v1/cart 200 124ms
+2026-11-28 16:02:07.737 INFO  [checkout-service] Order 5749e2a4 validated
+2026-11-28 16:02:07.922 INFO  [checkout-service] Order 47af07b6 validated
+2026-11-28 16:02:08.422 INFO  [checkout-service] Order 2f07ee7c validated
+2026-11-28 16:02:08.603 DEBUG [auth-service] Token refreshed for session 3049cb34
+2026-11-28 16:02:08.919 INFO  [api-gateway] GET /api/v1/cart 200 94ms
+2026-11-28 16:02:09.122 INFO  [payment-service] Payment intent 923347b2 created
+2026-11-28 16:02:09.446 INFO  [search-service] Query served in 51ms (hits=840)
+2026-11-28 16:02:09.622 DEBUG [auth-service] Token refreshed for session a6fd7d1e
+2026-11-28 16:02:09.987 INFO  [api-gateway] GET /api/v1/cart 200 66ms
+2026-11-28 16:02:10.217 INFO  [checkout-service] Order 57cde6e1 validated
+2026-11-28 16:02:10.428 INFO  [payment-service] Payment intent 767c28d8 created
+2026-11-28 16:02:10.629 DEBUG [auth-service] Token refreshed for session d5e0f599
+2026-11-28 16:02:10.944 INFO  [payment-service] Payment intent dd00967a created
+2026-11-28 16:02:11.122 INFO  [search-service] Query served in 169ms (hits=664)
+2026-11-28 16:02:11.525 DEBUG [auth-service] Token refreshed for session f7b2036b
+2026-11-28 16:02:11.850 INFO  [inventory-service] Stock check sku-230 ok
+2026-11-28 16:02:12.157 INFO  [payment-service] Payment intent 1bc8e520 created
+2026-11-28 16:02:12.609 INFO  [api-gateway] GET /api/v1/cart 200 90ms
+2026-11-28 16:02:12.810 INFO  [checkout-service] Order a6dbc949 validated
+2026-11-28 16:02:13.195 INFO  [search-service] Query served in 121ms (hits=149)
+2026-11-28 16:02:13.417 INFO  [api-gateway] GET /api/v1/products 200 75ms
+2026-11-28 16:02:13.841 DEBUG [auth-service] Token refreshed for session 3acd4c57
+2026-11-28 16:02:14.013 DEBUG [auth-service] Token refreshed for session 7a73725f
+2026-11-28 16:02:14.209 DEBUG [auth-service] Token refreshed for session d7f60cec
+2026-11-28 16:02:14.489 INFO  [inventory-service] Stock check sku-800 ok
+2026-11-28 16:02:14.845 INFO  [checkout-service] Order 6a5495ba validated
+2026-11-28 16:02:15.186 INFO  [payment-service] Payment intent c1fe9a6c created
+2026-11-28 16:02:15.409 INFO  [api-gateway] GET /api/v1/products 200 22ms
+2026-11-28 16:02:15.608 INFO  [api-gateway] GET /api/v1/cart 200 55ms
+2026-11-28 16:02:16.032 DEBUG [auth-service] Token refreshed for session b185b774
+2026-11-28 16:02:16.262 INFO  [api-gateway] GET /api/v1/cart 200 147ms
+2026-11-28 16:02:16.631 INFO  [inventory-service] Stock check sku-673 ok
+2026-11-28 16:02:16.982 DEBUG [auth-service] Token refreshed for session f0ba4d09
+2026-11-28 16:02:17.428 INFO  [payment-service] Payment intent d1742f08 created
+2026-11-28 16:02:17.878 INFO  [inventory-service] Stock check sku-287 ok
+2026-11-28 16:02:18.261 INFO  [api-gateway] GET /api/v1/cart 200 142ms
+2026-11-28 16:02:18.585 INFO  [search-service] Query served in 130ms (hits=590)
+2026-11-28 16:02:18.902 INFO  [payment-service] Payment intent 8ce7088b created
+2026-11-28 16:02:19.110 INFO  [inventory-service] Stock check sku-254 ok
+2026-11-28 16:02:19.524 INFO  [api-gateway] GET /api/v1/products 200 16ms
+2026-11-28 16:02:19.924 INFO  [api-gateway] GET /api/v1/products 200 141ms
+2026-11-28 16:02:20.199 DEBUG [auth-service] Token refreshed for session 80aba32a
+2026-11-28 16:02:20.382 INFO  [search-service] Query served in 68ms (hits=346)
+2026-11-28 16:02:20.818 INFO  [api-gateway] GET /api/v1/cart 200 103ms
+2026-11-28 16:02:21.088 INFO  [checkout-service] Order 5579db58 validated
+2026-11-28 16:02:21.564 INFO  [inventory-service] Stock check sku-77 ok
+2026-11-28 16:02:21.863 INFO  [inventory-service] Stock check sku-145 ok
+2026-11-28 16:02:22.231 INFO  [api-gateway] GET /api/v1/cart 200 58ms
+2026-11-28 16:02:22.407 INFO  [api-gateway] GET /api/v1/products 200 158ms
+2026-11-28 16:02:22.740 INFO  [api-gateway] GET /api/v1/products 200 97ms
+2026-11-28 16:02:23.233 INFO  [api-gateway] GET /api/v1/products 200 39ms
+2026-11-28 16:02:23.637 INFO  [checkout-service] Order d250d9a5 validated
+2026-11-28 16:02:23.877 INFO  [api-gateway] GET /api/v1/products 200 70ms
+2026-11-28 16:02:24.219 INFO  [inventory-service] Stock check sku-304 ok
+2026-11-28 16:02:24.607 INFO  [payment-service] Payment intent bf7ade86 created
+2026-11-28 16:02:24.910 INFO  [api-gateway] GET /api/v1/products 200 34ms
+2026-11-28 16:02:25.197 INFO  [payment-service] Payment intent 0adb6d26 created
+2026-11-28 16:02:25.657 INFO  [api-gateway] GET /api/v1/cart 200 109ms
+2026-11-28 16:02:25.823 INFO  [api-gateway] GET /api/v1/products 200 21ms
+2026-11-28 16:02:26.205 INFO  [api-gateway] GET /api/v1/cart 200 44ms
+2026-11-28 16:02:26.626 INFO  [search-service] Query served in 99ms (hits=769)
+2026-11-28 16:02:26.895 INFO  [payment-service] Payment intent e5963eca created
+2026-11-28 16:02:27.298 INFO  [search-service] Query served in 95ms (hits=205)
+2026-11-28 16:02:27.617 INFO  [api-gateway] GET /api/v1/products 200 49ms
+2026-11-28 16:02:28.050 DEBUG [auth-service] Token refreshed for session fd390756
+2026-11-28 16:02:28.216 INFO  [inventory-service] Stock check sku-716 ok
+2026-11-28 16:02:28.542 INFO  [checkout-service] Order 2826ebb4 validated
+2026-11-28 16:02:28.821 INFO  [search-service] Query served in 42ms (hits=87)
+2026-11-28 16:02:29.261 INFO  [inventory-service] Stock check sku-951 ok
+2026-11-28 16:02:29.671 INFO  [inventory-service] Stock check sku-98 ok
+2026-11-28 16:02:30.027 INFO  [payment-service] Payment intent 5367ff0a created
+2026-11-28 16:02:30.351 INFO  [search-service] Query served in 96ms (hits=83)
+2026-11-28 16:02:30.848 INFO  [payment-service] Payment intent 8fcff5c6 created
+2026-11-28 16:02:31.323 INFO  [inventory-service] Stock check sku-508 ok
+2026-11-28 16:02:31.605 INFO  [checkout-service] Order fa221796 validated
+2026-11-28 16:02:31.835 DEBUG [auth-service] Token refreshed for session 1b4fa785
+2026-11-28 16:02:32.277 DEBUG [auth-service] Token refreshed for session 6683ecdf
+2026-11-28 16:02:32.745 INFO  [inventory-service] Stock check sku-33 ok
+2026-11-28 16:02:33.161 INFO  [search-service] Query served in 163ms (hits=554)
+2026-11-28 16:02:33.612 DEBUG [auth-service] Token refreshed for session 59b3404b
+2026-11-28 16:02:33.901 INFO  [search-service] Query served in 142ms (hits=195)
+2026-11-28 16:02:34.193 INFO  [api-gateway] GET /api/v1/cart 200 81ms
+2026-11-28 16:02:34.472 INFO  [search-service] Query served in 53ms (hits=511)
+2026-11-28 16:02:34.933 INFO  [search-service] Query served in 141ms (hits=112)
+2026-11-28 16:02:35.219 INFO  [api-gateway] GET /api/v1/products 200 175ms
+2026-11-28 16:02:35.574 INFO  [api-gateway] GET /api/v1/cart 200 20ms
+2026-11-28 16:02:35.907 DEBUG [auth-service] Token refreshed for session 44c668e0
+2026-11-28 16:02:36.223 INFO  [search-service] Query served in 31ms (hits=519)
+2026-11-28 16:02:36.487 INFO  [api-gateway] GET /api/v1/products 200 35ms
+2026-11-28 16:02:36.759 INFO  [search-service] Query served in 137ms (hits=987)
+2026-11-28 16:02:37.119 INFO  [payment-service] Payment intent 4bceef63 created
+2026-11-28 16:02:37.618 INFO  [inventory-service] Stock check sku-815 ok
+2026-11-28 16:02:38.058 DEBUG [auth-service] Token refreshed for session 2a9783ec
+2026-11-28 16:02:38.489 DEBUG [auth-service] Token refreshed for session 3ce02e31
+2026-11-28 16:02:38.928 INFO  [checkout-service] Order 816d78e2 validated
+2026-11-28 16:02:39.157 INFO  [payment-service] Payment intent ae2a0e2f created
+2026-11-28 16:02:39.513 INFO  [inventory-service] Stock check sku-990 ok
+2026-11-28 16:02:39.991 INFO  [api-gateway] GET /api/v1/products 200 113ms
+2026-11-28 16:02:40.435 INFO  [api-gateway] GET /api/v1/cart 200 49ms
+2026-11-28 16:02:40.640 INFO  [api-gateway] GET /api/v1/products 200 157ms
+2026-11-28 16:02:40.971 INFO  [payment-service] Payment intent 445cb512 created
+2026-11-28 16:02:41.167 INFO  [api-gateway] GET /api/v1/cart 200 43ms
+2026-11-28 16:02:41.481 DEBUG [auth-service] Token refreshed for session a4969dbe
+2026-11-28 16:02:41.895 INFO  [payment-service] Payment intent fd81bd5f created
+2026-11-28 16:02:42.132 INFO  [api-gateway] GET /api/v1/cart 200 147ms
+2026-11-28 16:02:42.341 INFO  [search-service] Query served in 61ms (hits=566)
+2026-11-28 16:02:42.727 INFO  [search-service] Query served in 84ms (hits=66)
+2026-11-28 16:02:42.961 INFO  [payment-service] Payment intent e43a0d59 created
+2026-11-28 16:02:43.244 INFO  [search-service] Query served in 114ms (hits=952)
+2026-11-28 16:02:43.669 INFO  [payment-service] Payment intent 067bbc4e created
+2026-11-28 16:02:44.044 INFO  [api-gateway] GET /api/v1/products 200 125ms
+2026-11-28 16:02:44.506 INFO  [checkout-service] Order c13a8884 validated
+2026-11-28 16:02:44.930 DEBUG [auth-service] Token refreshed for session 46f35530
+2026-11-28 16:02:45.358 INFO  [payment-service] Payment intent 6b951463 created
+2026-11-28 16:02:45.533 INFO  [api-gateway] GET /api/v1/cart 200 165ms
+2026-11-28 16:02:45.853 INFO  [search-service] Query served in 164ms (hits=949)
+2026-11-28 16:02:46.026 INFO  [payment-service] Payment intent a136db09 created
+2026-11-28 16:02:46.480 DEBUG [auth-service] Token refreshed for session e0371c9d
+2026-11-28 16:02:46.688 INFO  [payment-service] Payment intent c722a956 created
+2026-11-28 16:02:47.052 DEBUG [auth-service] Token refreshed for session 9016c5c8
+2026-11-28 16:02:47.400 INFO  [api-gateway] GET /api/v1/products 200 142ms
+2026-11-28 16:02:47.838 INFO  [search-service] Query served in 12ms (hits=665)
+2026-11-28 16:02:48.177 DEBUG [auth-service] Token refreshed for session 23abd272
+2026-11-28 16:02:48.572 INFO  [search-service] Query served in 29ms (hits=225)
+2026-11-28 16:02:48.964 INFO  [api-gateway] GET /api/v1/cart 200 164ms
+2026-11-28 16:02:49.394 INFO  [payment-service] Payment intent 6892218c created
+2026-11-28 16:02:49.565 INFO  [api-gateway] GET /api/v1/products 200 36ms
+2026-11-28 16:02:49.821 INFO  [checkout-service] Order 8972cab9 validated
+2026-11-28 16:02:50.263 DEBUG [auth-service] Token refreshed for session 4a55c750
+2026-11-28 16:02:50.575 INFO  [payment-service] Payment intent 43bdbd3c created
+2026-11-28 16:02:50.874 INFO  [checkout-service] Order 04770e0c validated
+2026-11-28 16:02:51.042 INFO  [search-service] Query served in 50ms (hits=152)
+2026-11-28 16:02:51.484 INFO  [checkout-service] Order 225d37ba validated
+2026-11-28 16:02:51.660 INFO  [checkout-service] Order 0074ad32 validated
+2026-11-28 16:02:52.017 INFO  [api-gateway] GET /api/v1/cart 200 139ms
+2026-11-28 16:02:52.246 INFO  [search-service] Query served in 23ms (hits=123)
+2026-11-28 16:02:52.554 INFO  [inventory-service] Stock check sku-762 ok
+2026-11-28 16:02:52.852 INFO  [inventory-service] Stock check sku-909 ok
+2026-11-28 16:02:53.129 INFO  [search-service] Query served in 160ms (hits=27)
+2026-11-28 16:02:53.356 INFO  [inventory-service] Stock check sku-312 ok
+2026-11-28 16:02:53.658 INFO  [search-service] Query served in 17ms (hits=324)
+2026-11-28 16:02:53.930 INFO  [inventory-service] Stock check sku-4 ok
+2026-11-28 16:02:54.163 INFO  [checkout-service] Order 9d08eb3b validated
+2026-11-28 16:02:54.625 INFO  [checkout-service] Order 74fbf967 validated
+2026-11-28 16:02:55.067 INFO  [checkout-service] Order 97c39dfb validated
+2026-11-28 16:02:55.336 DEBUG [auth-service] Token refreshed for session 8cf3bbf3
+2026-11-28 16:02:55.516 INFO  [api-gateway] GET /api/v1/products 200 144ms
+2026-11-28 16:02:56.004 INFO  [inventory-service] Stock check sku-915 ok
+2026-11-28 16:02:56.503 INFO  [search-service] Query served in 136ms (hits=720)
+2026-11-28 16:02:56.765 INFO  [payment-service] Payment intent 8a63f951 created
+2026-11-28 16:02:57.220 INFO  [checkout-service] Order 7aff75f0 validated
+2026-11-28 16:02:57.655 INFO  [inventory-service] Stock check sku-934 ok
+2026-11-28 16:02:57.958 DEBUG [auth-service] Token refreshed for session e9ae2a07
+2026-11-28 16:02:58.395 INFO  [checkout-service] Order af6eb40e validated
+2026-11-28 16:02:58.840 DEBUG [auth-service] Token refreshed for session 06cc2272
+2026-11-28 16:02:59.075 INFO  [checkout-service] Order 4cdc68be validated
+2026-11-28 16:02:59.301 INFO  [payment-service] Payment intent eb9c401d created
+2026-11-28 16:02:59.528 INFO  [search-service] Query served in 111ms (hits=853)
+2026-11-28 16:02:59.806 INFO  [inventory-service] Stock check sku-606 ok
+2026-11-28 16:03:00.030 DEBUG [auth-service] Token refreshed for session 6827bb2e
+2026-11-28 16:03:00.436 INFO  [checkout-service] Order b06a2811 validated
+2026-11-28 16:03:00.735 INFO  [search-service] Query served in 167ms (hits=967)
+2026-11-28 16:03:01.047 INFO  [checkout-service] Order 8348dbe3 validated
+2026-11-28 16:03:01.308 INFO  [api-gateway] GET /api/v1/products 200 112ms
+2026-11-28 16:03:01.654 INFO  [checkout-service] Order 2837b375 validated
+2026-11-28 16:03:01.858 INFO  [search-service] Query served in 78ms (hits=911)
+2026-11-28 16:03:02.040 INFO  [checkout-service] Order 136a894c validated
+2026-11-28 16:03:02.346 INFO  [checkout-service] Order f1dcefb8 validated
+2026-11-28 16:03:02.717 INFO  [api-gateway] GET /api/v1/products 200 145ms
+2026-11-28 16:03:03.020 INFO  [search-service] Query served in 15ms (hits=653)
+2026-11-28 16:03:03.502 INFO  [api-gateway] GET /api/v1/cart 200 124ms
+2026-11-28 16:03:03.956 INFO  [api-gateway] GET /api/v1/products 200 130ms
+2026-11-28 16:03:04.350 INFO  [api-gateway] GET /api/v1/products 200 137ms
+2026-11-28 16:03:04.843 INFO  [api-gateway] GET /api/v1/products 200 122ms
+2026-11-28 16:03:05.220 DEBUG [auth-service] Token refreshed for session 3b4ae2f6
+2026-11-28 16:03:05.570 INFO  [payment-service] Payment intent 03b24f15 created
+2026-11-28 16:03:06.028 INFO  [search-service] Query served in 46ms (hits=720)
+2026-11-28 16:03:06.500 DEBUG [auth-service] Token refreshed for session 6efa6d30
+2026-11-28 16:03:06.810 INFO  [api-gateway] GET /api/v1/products 200 156ms
+2026-11-28 16:03:07.188 INFO  [inventory-service] Stock check sku-508 ok
+2026-11-28 16:03:07.520 INFO  [payment-service] Payment intent 119ccb5f created
+2026-11-28 16:03:07.802 INFO  [checkout-service] Order 8fdd9c82 validated
+2026-11-28 16:03:08.269 INFO  [payment-service] Payment intent 160e19a7 created
+2026-11-28 16:03:08.657 INFO  [api-gateway] GET /api/v1/cart 200 96ms
+2026-11-28 16:03:09.138 INFO  [payment-service] Payment intent 5321c1cf created
+2026-11-28 16:03:09.492 INFO  [api-gateway] GET /api/v1/cart 200 103ms
+2026-11-28 16:03:09.978 DEBUG [auth-service] Token refreshed for session 5ed9fc5c
+2026-11-28 16:03:10.379 INFO  [search-service] Query served in 26ms (hits=505)
+2026-11-28 16:03:10.772 INFO  [checkout-service] Order bc16c31f validated
+2026-11-28 16:03:11.184 INFO  [inventory-service] Stock check sku-389 ok
+2026-11-28 16:03:11.415 INFO  [api-gateway] GET /api/v1/products 200 66ms
+2026-11-28 16:03:11.908 INFO  [search-service] Query served in 136ms (hits=157)
+2026-11-28 16:03:12.367 INFO  [payment-service] Payment intent be4a05d4 created
+2026-11-28 16:03:12.540 INFO  [checkout-service] Order b714c6c0 validated
+2026-11-28 16:03:12.888 INFO  [checkout-service] Order 92cdf6e3 validated
+2026-11-28 16:03:13.110 INFO  [api-gateway] GET /api/v1/products 200 101ms
+2026-11-28 16:03:13.476 INFO  [payment-service] Payment intent 228b45fa created
+2026-11-28 16:03:13.651 INFO  [inventory-service] Stock check sku-171 ok
+2026-11-28 16:03:14.086 DEBUG [auth-service] Token refreshed for session 806cdc09
+2026-11-28 16:03:14.368 INFO  [checkout-service] Order 7a5ee88e validated
+2026-11-28 16:03:14.808 DEBUG [auth-service] Token refreshed for session 318bf95e
+2026-11-28 16:03:15.041 INFO  [checkout-service] Order d505a23e validated
+2026-11-28 16:03:15.371 INFO  [checkout-service] Order bc576f19 validated
+2026-11-28 16:03:15.743 INFO  [api-gateway] GET /api/v1/products 200 155ms
+2026-11-28 16:03:16.102 INFO  [inventory-service] Stock check sku-897 ok
+2026-11-28 16:03:16.333 INFO  [payment-service] Payment intent 79bdd237 created
+2026-11-28 16:03:16.773 DEBUG [auth-service] Token refreshed for session 279fb686
+2026-11-28 16:03:17.069 DEBUG [auth-service] Token refreshed for session 097c4334
+2026-11-28 16:03:17.236 INFO  [search-service] Query served in 83ms (hits=576)
+2026-11-28 16:03:17.540 INFO  [api-gateway] GET /api/v1/cart 200 73ms
+2026-11-28 16:03:17.881 INFO  [api-gateway] GET /api/v1/products 200 137ms
+2026-11-28 16:03:18.372 INFO  [payment-service] Payment intent 6e64ebab created
+2026-11-28 16:03:18.763 INFO  [search-service] Query served in 171ms (hits=467)
+2026-11-28 16:03:19.185 DEBUG [auth-service] Token refreshed for session 54671fae
+2026-11-28 16:03:19.410 INFO  [api-gateway] GET /api/v1/cart 200 146ms
+2026-11-28 16:03:19.714 INFO  [api-gateway] GET /api/v1/products 200 141ms
+2026-11-28 16:03:19.949 INFO  [search-service] Query served in 58ms (hits=769)
+2026-11-28 16:03:20.288 INFO  [checkout-service] Order 23250e77 validated
+2026-11-28 16:03:20.677 INFO  [api-gateway] GET /api/v1/cart 200 85ms
+2026-11-28 16:03:21.064 DEBUG [auth-service] Token refreshed for session 2ff444b6
+2026-11-28 16:03:21.357 DEBUG [auth-service] Token refreshed for session 8b12414e
+2026-11-28 16:03:21.616 INFO  [search-service] Query served in 74ms (hits=376)
+2026-11-28 16:03:22.088 INFO  [search-service] Query served in 57ms (hits=116)
+2026-11-28 16:03:22.375 INFO  [search-service] Query served in 103ms (hits=644)
+2026-11-28 16:03:22.554 INFO  [inventory-service] Stock check sku-76 ok
+2026-11-28 16:03:22.981 INFO  [api-gateway] GET /api/v1/cart 200 119ms
+2026-11-28 16:03:23.162 INFO  [api-gateway] GET /api/v1/cart 200 127ms
+2026-11-28 16:03:23.474 INFO  [inventory-service] Stock check sku-54 ok
+2026-11-28 16:03:23.706 INFO  [api-gateway] GET /api/v1/cart 200 34ms
+2026-11-28 16:03:24.059 INFO  [payment-service] Payment intent c2ecbfb4 created
+2026-11-28 16:03:24.315 INFO  [checkout-service] Order 4db1cac8 validated
+2026-11-28 16:03:24.511 INFO  [payment-service] Payment intent 728867ed created
+2026-11-28 16:03:24.799 INFO  [api-gateway] GET /api/v1/products 200 114ms
+2026-11-28 16:03:25.209 INFO  [api-gateway] GET /api/v1/products 200 128ms
+2026-11-28 16:03:25.569 INFO  [search-service] Query served in 68ms (hits=655)
+2026-11-28 16:03:25.828 INFO  [search-service] Query served in 172ms (hits=776)
+2026-11-28 16:03:26.147 INFO  [api-gateway] GET /api/v1/cart 200 154ms
+2026-11-28 16:03:26.485 INFO  [inventory-service] Stock check sku-419 ok
+2026-11-28 16:03:26.791 INFO  [api-gateway] GET /api/v1/products 200 72ms
+2026-11-28 16:03:27.182 INFO  [api-gateway] GET /api/v1/cart 200 86ms
+2026-11-28 16:03:27.630 INFO  [payment-service] Payment intent 11002ec8 created
+2026-11-28 16:03:27.932 INFO  [payment-service] Payment intent 2186a42a created
+2026-11-28 16:03:28.349 DEBUG [auth-service] Token refreshed for session 59893108
+2026-11-28 16:03:28.531 INFO  [inventory-service] Stock check sku-880 ok
+2026-11-28 16:03:28.880 INFO  [api-gateway] GET /api/v1/cart 200 84ms
+2026-11-28 16:03:29.255 INFO  [api-gateway] GET /api/v1/products 200 121ms
+2026-11-28 16:03:29.567 INFO  [checkout-service] Order 0a4bed1c validated
+2026-11-28 16:03:29.826 INFO  [search-service] Query served in 132ms (hits=716)
+2026-11-28 16:03:30.193 INFO  [checkout-service] Order 5f66766f validated
+2026-11-28 16:03:30.519 INFO  [api-gateway] GET /api/v1/products 200 116ms
+2026-11-28 16:03:30.769 INFO  [inventory-service] Stock check sku-143 ok
+2026-11-28 16:03:30.938 INFO  [inventory-service] Stock check sku-221 ok
+2026-11-28 16:03:31.374 INFO  [checkout-service] Order 188f9476 validated
+2026-11-28 16:03:31.624 INFO  [api-gateway] GET /api/v1/products 200 26ms
+2026-11-28 16:03:32.121 INFO  [search-service] Query served in 23ms (hits=218)
+2026-11-28 16:03:32.509 INFO  [api-gateway] GET /api/v1/cart 200 71ms
+2026-11-28 16:03:32.841 DEBUG [auth-service] Token refreshed for session eec73f47
+2026-11-28 16:03:33.273 INFO  [inventory-service] Stock check sku-741 ok
+2026-11-28 16:03:33.642 INFO  [checkout-service] Order 24ce1b57 validated
+2026-11-28 16:03:33.937 DEBUG [auth-service] Token refreshed for session 9a7ca322
+2026-11-28 16:03:34.298 INFO  [inventory-service] Stock check sku-384 ok
+2026-11-28 16:03:34.551 INFO  [api-gateway] GET /api/v1/cart 200 24ms
+2026-11-28 16:03:34.874 INFO  [api-gateway] GET /api/v1/cart 200 113ms
+2026-11-28 16:03:35.159 INFO  [checkout-service] Order dd683e30 validated
+2026-11-28 16:03:35.587 INFO  [checkout-service] Order 6f353230 validated
+2026-11-28 16:03:35.908 INFO  [api-gateway] GET /api/v1/cart 200 90ms
+2026-11-28 16:03:36.133 INFO  [inventory-service] Stock check sku-248 ok
+2026-11-28 16:03:36.543 DEBUG [auth-service] Token refreshed for session 3bdcc424
+2026-11-28 16:03:37.007 INFO  [checkout-service] Order 1df71103 validated
+2026-11-28 16:03:37.312 INFO  [search-service] Query served in 78ms (hits=355)
+2026-11-28 16:03:37.516 DEBUG [auth-service] Token refreshed for session 696bc9d7
+2026-11-28 16:03:37.976 INFO  [api-gateway] GET /api/v1/cart 200 157ms
+2026-11-28 16:03:38.208 INFO  [checkout-service] Order f4ba94b4 validated
+2026-11-28 16:03:38.696 INFO  [payment-service] Payment intent ace6feb8 created
+2026-11-28 16:03:38.917 INFO  [checkout-service] Order 23bec8e7 validated
+2026-11-28 16:03:39.218 INFO  [search-service] Query served in 98ms (hits=108)
+2026-11-28 16:03:39.448 INFO  [payment-service] Payment intent f473bdb6 created
+2026-11-28 16:03:39.944 INFO  [inventory-service] Stock check sku-386 ok
+2026-11-28 16:03:40.199 INFO  [checkout-service] Order 6054221f validated
+2026-11-28 16:03:40.439 INFO  [payment-service] Payment intent 30ce85f5 created
+2026-11-28 16:03:40.641 INFO  [inventory-service] Stock check sku-960 ok
+2026-11-28 16:03:40.904 INFO  [payment-service] Payment intent 9d41aa7f created
+2026-11-28 16:03:41.368 INFO  [api-gateway] GET /api/v1/products 200 172ms
+2026-11-28 16:03:41.625 INFO  [inventory-service] Stock check sku-16 ok
+2026-11-28 16:03:41.998 DEBUG [auth-service] Token refreshed for session 86d13c1b
+2026-11-28 16:03:42.277 INFO  [api-gateway] GET /api/v1/cart 200 50ms
+2026-11-28 16:03:42.515 INFO  [inventory-service] Stock check sku-267 ok
+2026-11-28 16:03:42.725 INFO  [payment-service] Payment intent 215dd15d created
+2026-11-28 16:03:42.998 DEBUG [auth-service] Token refreshed for session 172db107
+2026-11-28 16:03:43.204 INFO  [search-service] Query served in 153ms (hits=360)
+2026-11-28 16:03:43.642 INFO  [checkout-service] Order 76763d6c validated
+2026-11-28 16:03:43.898 DEBUG [auth-service] Token refreshed for session 5bc69263
+2026-11-28 16:03:44.341 INFO  [api-gateway] GET /api/v1/cart 200 64ms
+2026-11-28 16:03:44.650 INFO  [payment-service] Payment intent bde9f643 created
+2026-11-28 16:03:45.092 INFO  [api-gateway] GET /api/v1/products 200 96ms
+2026-11-28 16:03:45.336 INFO  [api-gateway] GET /api/v1/cart 200 20ms
+2026-11-28 16:03:45.680 INFO  [inventory-service] Stock check sku-409 ok
+2026-11-28 16:03:45.922 DEBUG [auth-service] Token refreshed for session 9a832d55
+2026-11-28 16:03:46.134 INFO  [payment-service] Payment intent 347a46d0 created
+2026-11-28 16:03:46.473 INFO  [checkout-service] Order 8e994cc9 validated
+2026-11-28 16:03:46.767 DEBUG [auth-service] Token refreshed for session a6a1b037
+2026-11-28 16:03:47.089 INFO  [payment-service] Payment intent 351fd212 created
+2026-11-28 16:03:47.427 INFO  [payment-service] Payment intent 5e6bd525 created
+2026-11-28 16:03:47.899 DEBUG [auth-service] Token refreshed for session e8740e82
+2026-11-28 16:03:48.096 INFO  [inventory-service] Stock check sku-783 ok
+2026-11-28 16:03:48.290 INFO  [search-service] Query served in 53ms (hits=905)
+2026-11-28 16:03:48.498 INFO  [api-gateway] GET /api/v1/products 200 95ms
+2026-11-28 16:03:48.704 INFO  [api-gateway] GET /api/v1/cart 200 17ms
+2026-11-28 16:03:49.072 INFO  [api-gateway] GET /api/v1/cart 200 155ms
+2026-11-28 16:03:49.571 INFO  [api-gateway] GET /api/v1/cart 200 104ms
+2026-11-28 16:03:49.803 INFO  [api-gateway] GET /api/v1/cart 200 70ms
+2026-11-28 16:03:50.225 DEBUG [auth-service] Token refreshed for session 3f204ff7
+2026-11-28 16:03:50.724 INFO  [payment-service] Payment intent 9c82918e created
+2026-11-28 16:03:51.219 INFO  [search-service] Query served in 121ms (hits=175)
+2026-11-28 16:03:51.540 INFO  [api-gateway] GET /api/v1/products 200 51ms
+2026-11-28 16:03:51.898 INFO  [search-service] Query served in 75ms (hits=876)
+2026-11-28 16:03:52.154 INFO  [inventory-service] Stock check sku-313 ok
+2026-11-28 16:03:52.473 INFO  [search-service] Query served in 110ms (hits=306)
+2026-11-28 16:03:52.686 DEBUG [auth-service] Token refreshed for session 427ff328
+2026-11-28 16:03:53.122 INFO  [payment-service] Payment intent 9710e9c9 created
+2026-11-28 16:03:53.402 INFO  [api-gateway] GET /api/v1/cart 200 58ms
+2026-11-28 16:03:53.873 INFO  [search-service] Query served in 148ms (hits=699)
+2026-11-28 16:03:54.136 INFO  [payment-service] Payment intent b262824d created
+2026-11-28 16:03:54.436 INFO  [payment-service] Payment intent 90f4ea17 created
+2026-11-28 16:03:54.768 INFO  [checkout-service] Order fed6893c validated
+2026-11-28 16:03:55.083 INFO  [checkout-service] Order 5aa85bde validated
+2026-11-28 16:03:55.249 INFO  [payment-service] Payment intent 66c9fb6e created
+2026-11-28 16:03:55.502 INFO  [inventory-service] Stock check sku-266 ok
+2026-11-28 16:03:55.970 INFO  [search-service] Query served in 153ms (hits=82)
+2026-11-28 16:03:56.247 INFO  [search-service] Query served in 151ms (hits=745)
+2026-11-28 16:03:56.483 DEBUG [auth-service] Token refreshed for session 6003f588
+2026-11-28 16:03:56.821 DEBUG [auth-service] Token refreshed for session 316f7a16
+2026-11-28 16:03:56.998 INFO  [api-gateway] GET /api/v1/products 200 36ms
+2026-11-28 16:03:57.352 INFO  [api-gateway] GET /api/v1/cart 200 110ms
+2026-11-28 16:03:57.687 INFO  [inventory-service] Stock check sku-807 ok
+2026-11-28 16:03:57.883 INFO  [api-gateway] GET /api/v1/products 200 149ms
+2026-11-28 16:03:58.315 INFO  [inventory-service] Stock check sku-590 ok
+2026-11-28 16:03:58.675 INFO  [inventory-service] Stock check sku-613 ok
+2026-11-28 16:03:58.983 INFO  [checkout-service] Order e3dc995c validated
+2026-11-28 16:03:59.377 INFO  [payment-service] Payment intent bb114fd3 created
+2026-11-28 16:03:59.631 INFO  [inventory-service] Stock check sku-348 ok
+2026-11-28 16:04:00.049 INFO  [search-service] Query served in 44ms (hits=842)
+2026-11-28 16:04:00.248 INFO  [inventory-service] Stock check sku-185 ok
+2026-11-28 16:04:00.463 INFO  [payment-service] Payment intent 64bbfbc0 created
+2026-11-28 16:04:00.806 DEBUG [auth-service] Token refreshed for session bb6e7b3e
+2026-11-28 16:04:00.987 INFO  [api-gateway] GET /api/v1/cart 200 171ms
+2026-11-28 16:04:01.288 INFO  [api-gateway] GET /api/v1/cart 200 175ms
+2026-11-28 16:04:01.605 INFO  [inventory-service] Stock check sku-113 ok
+2026-11-28 16:04:02.078 INFO  [payment-service] Payment intent e28177cc created
+2026-11-28 16:04:02.341 INFO  [checkout-service] Order 742bfe78 validated
+2026-11-28 16:04:02.651 INFO  [api-gateway] GET /api/v1/cart 200 139ms
+2026-11-28 16:04:03.054 INFO  [api-gateway] GET /api/v1/products 200 13ms
+2026-11-28 16:04:03.243 INFO  [inventory-service] Stock check sku-386 ok
+2026-11-28 16:04:03.455 INFO  [checkout-service] Order e0b402c1 validated
+2026-11-28 16:04:03.703 INFO  [search-service] Query served in 12ms (hits=387)
+2026-11-28 16:04:03.985 INFO  [payment-service] Payment intent d7e4347f created
+2026-11-28 16:04:04.385 INFO  [api-gateway] GET /api/v1/products 200 91ms
+2026-11-28 16:04:04.779 INFO  [search-service] Query served in 53ms (hits=329)
+2026-11-28 16:04:05.201 INFO  [api-gateway] GET /api/v1/cart 200 18ms
+2026-11-28 16:04:05.461 INFO  [payment-service] Payment intent e7ce4df1 created
+2026-11-28 16:04:05.753 INFO  [api-gateway] GET /api/v1/products 200 19ms
+2026-11-28 16:04:06.021 DEBUG [auth-service] Token refreshed for session d565d61c
+2026-11-28 16:04:06.474 INFO  [inventory-service] Stock check sku-290 ok
+2026-11-28 16:04:06.736 DEBUG [auth-service] Token refreshed for session 28e02c77
+2026-11-28 16:04:06.902 INFO  [inventory-service] Stock check sku-63 ok
+2026-11-28 16:04:07.262 INFO  [payment-service] Payment intent 8c79853f created
+2026-11-28 16:04:07.559 INFO  [checkout-service] Order 17854d38 validated
+2026-11-28 16:04:07.894 INFO  [inventory-service] Stock check sku-42 ok
+2026-11-28 16:04:08.219 INFO  [search-service] Query served in 120ms (hits=804)
+2026-11-28 16:04:08.440 INFO  [api-gateway] GET /api/v1/cart 200 68ms
+2026-11-28 16:04:08.754 INFO  [checkout-service] Order 48f8828e validated
+2026-11-28 16:04:09.043 INFO  [api-gateway] GET /api/v1/cart 200 100ms
+2026-11-28 16:04:09.299 INFO  [api-gateway] GET /api/v1/cart 200 88ms
+2026-11-28 16:04:09.616 INFO  [api-gateway] GET /api/v1/cart 200 66ms
+2026-11-28 16:04:09.793 INFO  [search-service] Query served in 160ms (hits=471)
+2026-11-28 16:04:10.057 INFO  [api-gateway] GET /api/v1/cart 200 167ms
+2026-11-28 16:04:10.353 INFO  [checkout-service] Order 75585139 validated
+2026-11-28 16:04:10.685 INFO  [search-service] Query served in 127ms (hits=314)
+2026-11-28 16:04:11.142 INFO  [checkout-service] Order 0ef4bbda validated
+2026-11-28 16:04:11.399 INFO  [search-service] Query served in 156ms (hits=565)
+2026-11-28 16:04:11.827 INFO  [payment-service] Payment intent a2524b70 created
+2026-11-28 16:04:12.310 INFO  [api-gateway] GET /api/v1/products 200 159ms
+2026-11-28 16:04:12.568 DEBUG [auth-service] Token refreshed for session d596ccf9
+2026-11-28 16:04:12.809 INFO  [search-service] Query served in 22ms (hits=7)
+2026-11-28 16:04:13.282 INFO  [checkout-service] Order a211029c validated
+2026-11-28 16:04:13.570 INFO  [payment-service] Payment intent 3c99d140 created
+2026-11-28 16:04:13.916 INFO  [api-gateway] GET /api/v1/cart 200 173ms
+2026-11-28 16:04:14.133 INFO  [payment-service] Payment intent faa469be created
+2026-11-28 16:04:14.325 INFO  [api-gateway] GET /api/v1/cart 200 148ms
+2026-11-28 16:04:14.749 INFO  [payment-service] Payment intent 6b1e1337 created
+2026-11-28 16:04:15.099 INFO  [search-service] Query served in 29ms (hits=683)
+2026-11-28 16:04:15.511 INFO  [inventory-service] Stock check sku-665 ok
+2026-11-28 16:04:15.830 INFO  [api-gateway] GET /api/v1/cart 200 179ms
+2026-11-28 16:04:16.120 INFO  [payment-service] Payment intent 38881b57 created
+2026-11-28 16:04:16.497 INFO  [api-gateway] GET /api/v1/cart 200 133ms
+2026-11-28 16:04:16.730 INFO  [search-service] Query served in 177ms (hits=111)
+2026-11-28 16:04:17.181 INFO  [inventory-service] Stock check sku-824 ok
+2026-11-28 16:04:17.441 INFO  [payment-service] Payment intent a3f4ef73 created
+2026-11-28 16:04:17.923 INFO  [api-gateway] GET /api/v1/products 200 179ms
+2026-11-28 16:04:18.191 DEBUG [auth-service] Token refreshed for session ba9091ea
+2026-11-28 16:04:18.420 INFO  [api-gateway] GET /api/v1/cart 200 160ms
+2026-11-28 16:04:18.607 INFO  [search-service] Query served in 138ms (hits=626)
+2026-11-28 16:04:18.972 INFO  [inventory-service] Stock check sku-25 ok
+2026-11-28 16:04:19.285 INFO  [search-service] Query served in 71ms (hits=480)
+2026-11-28 16:04:19.508 DEBUG [auth-service] Token refreshed for session e295131c
+2026-11-28 16:04:19.871 INFO  [search-service] Query served in 171ms (hits=158)
+2026-11-28 16:04:20.042 INFO  [inventory-service] Stock check sku-652 ok
+2026-11-28 16:04:20.322 DEBUG [auth-service] Token refreshed for session 65ced7f1
+2026-11-28 16:04:20.491 INFO  [api-gateway] GET /api/v1/cart 200 55ms
+2026-11-28 16:04:20.673 DEBUG [auth-service] Token refreshed for session bcd8d79e
+2026-11-28 16:04:21.084 INFO  [inventory-service] Stock check sku-719 ok
+2026-11-28 16:04:21.450 INFO  [api-gateway] GET /api/v1/products 200 176ms
+2026-11-28 16:04:21.620 INFO  [inventory-service] Stock check sku-269 ok
+2026-11-28 16:04:21.860 INFO  [search-service] Query served in 113ms (hits=890)
+2026-11-28 16:04:22.145 INFO  [search-service] Query served in 133ms (hits=308)
+2026-11-28 16:04:22.511 INFO  [inventory-service] Stock check sku-560 ok
+2026-11-28 16:04:22.901 INFO  [api-gateway] GET /api/v1/products 200 23ms
+2026-11-28 16:04:23.118 DEBUG [auth-service] Token refreshed for session d0c99a11
+2026-11-28 16:04:23.353 INFO  [inventory-service] Stock check sku-662 ok
+2026-11-28 16:04:23.629 INFO  [payment-service] Payment intent 89f96dc9 created
+2026-11-28 16:04:23.812 INFO  [search-service] Query served in 23ms (hits=963)
+2026-11-28 16:04:24.298 INFO  [api-gateway] GET /api/v1/products 200 171ms
+2026-11-28 16:04:24.776 INFO  [api-gateway] GET /api/v1/cart 200 117ms
+2026-11-28 16:04:25.061 DEBUG [auth-service] Token refreshed for session e2d1741b
+2026-11-28 16:04:25.490 INFO  [search-service] Query served in 68ms (hits=572)
+2026-11-28 16:04:25.919 INFO  [api-gateway] GET /api/v1/cart 200 163ms
+2026-11-28 16:04:26.158 INFO  [api-gateway] GET /api/v1/cart 200 113ms
+2026-11-28 16:04:26.632 INFO  [api-gateway] GET /api/v1/products 200 108ms
+2026-11-28 16:04:26.956 INFO  [search-service] Query served in 75ms (hits=727)
+2026-11-28 16:04:27.130 INFO  [api-gateway] GET /api/v1/products 200 45ms
+2026-11-28 16:04:27.301 INFO  [payment-service] Payment intent 1dda2481 created
+2026-11-28 16:04:27.741 INFO  [api-gateway] GET /api/v1/cart 200 88ms
+2026-11-28 16:04:28.147 DEBUG [auth-service] Token refreshed for session 11717e16
+2026-11-28 16:04:28.603 INFO  [payment-service] Payment intent a071ad52 created
+2026-11-28 16:04:28.913 INFO  [checkout-service] Order 74dd55d9 validated
+2026-11-28 16:04:29.317 DEBUG [auth-service] Token refreshed for session c45d1479
+2026-11-28 16:04:29.600 INFO  [search-service] Query served in 35ms (hits=436)
+2026-11-28 16:04:29.860 INFO  [payment-service] Payment intent 9447f399 created
+2026-11-28 16:04:30.069 INFO  [payment-service] Payment intent 9f9c8f20 created
+2026-11-28 16:04:30.528 INFO  [inventory-service] Stock check sku-730 ok
+2026-11-28 16:04:30.985 INFO  [checkout-service] Order c1687751 validated
+2026-11-28 16:04:31.197 INFO  [payment-service] Payment intent d16db0dd created
+2026-11-28 16:04:31.545 INFO  [api-gateway] GET /api/v1/products 200 130ms
+2026-11-28 16:04:31.757 INFO  [search-service] Query served in 159ms (hits=215)
+2026-11-28 16:04:32.025 INFO  [search-service] Query served in 94ms (hits=302)
+2026-11-28 16:04:32.432 INFO  [payment-service] Payment intent ce0504ae created
+2026-11-28 16:04:32.917 INFO  [api-gateway] GET /api/v1/products 200 173ms
+2026-11-28 16:04:33.390 INFO  [checkout-service] Order 3f8708b6 validated
+2026-11-28 16:04:33.807 INFO  [checkout-service] Order fb616790 validated
+2026-11-28 16:04:34.109 INFO  [checkout-service] Order e44046c5 validated
+2026-11-28 16:04:34.376 INFO  [payment-service] Payment intent d977ccde created
+2026-11-28 16:04:34.584 DEBUG [auth-service] Token refreshed for session e277329d
+2026-11-28 16:04:34.768 INFO  [checkout-service] Order 23e13d2c validated
+2026-11-28 16:04:35.253 INFO  [api-gateway] GET /api/v1/products 200 113ms
+2026-11-28 16:04:35.734 INFO  [search-service] Query served in 25ms (hits=471)
+2026-11-28 16:04:36.193 INFO  [api-gateway] GET /api/v1/cart 200 85ms
+2026-11-28 16:04:36.484 INFO  [inventory-service] Stock check sku-952 ok
+2026-11-28 16:04:36.663 INFO  [checkout-service] Order 7dc1ec84 validated
+2026-11-28 16:04:37.086 INFO  [api-gateway] GET /api/v1/products 200 129ms
+2026-11-28 16:04:37.262 DEBUG [auth-service] Token refreshed for session bf332b73
+2026-11-28 16:04:37.759 INFO  [payment-service] Payment intent 122327a1 created
+2026-11-28 16:04:38.007 INFO  [search-service] Query served in 39ms (hits=21)
+2026-11-28 16:04:38.258 INFO  [payment-service] Payment intent 54e50b9d created
+2026-11-28 16:04:38.493 INFO  [inventory-service] Stock check sku-346 ok
+2026-11-28 16:04:38.724 INFO  [inventory-service] Stock check sku-240 ok
+2026-11-28 16:04:39.223 INFO  [checkout-service] Order 9a4ce8a4 validated
+2026-11-28 16:04:39.591 INFO  [search-service] Query served in 21ms (hits=170)
+2026-11-28 16:04:40.039 INFO  [search-service] Query served in 38ms (hits=781)
+2026-11-28 16:04:40.522 INFO  [search-service] Query served in 127ms (hits=2)
+2026-11-28 16:04:40.911 INFO  [payment-service] Payment intent 24fcd429 created
+2026-11-28 16:04:41.232 INFO  [inventory-service] Stock check sku-101 ok
+2026-11-28 16:04:41.472 DEBUG [auth-service] Token refreshed for session 35ff3c6f
+2026-11-28 16:04:41.813 INFO  [api-gateway] GET /api/v1/cart 200 12ms
+2026-11-28 16:04:42.278 INFO  [search-service] Query served in 27ms (hits=167)
+2026-11-28 16:04:42.545 DEBUG [auth-service] Token refreshed for session 470196b6
+2026-11-28 16:04:42.973 INFO  [search-service] Query served in 174ms (hits=703)
+2026-11-28 16:04:43.383 INFO  [inventory-service] Stock check sku-482 ok
+2026-11-28 16:04:43.568 DEBUG [auth-service] Token refreshed for session fdec103a
+2026-11-28 16:04:43.791 INFO  [api-gateway] GET /api/v1/cart 200 106ms
+2026-11-28 16:04:44.239 INFO  [search-service] Query served in 77ms (hits=80)
+2026-11-28 16:04:44.506 INFO  [payment-service] Payment intent 655c79d8 created
+2026-11-28 16:04:44.928 DEBUG [auth-service] Token refreshed for session 73410810
+2026-11-28 16:04:45.186 INFO  [checkout-service] Order 1086a8cc validated
+2026-11-28 16:04:45.603 INFO  [api-gateway] GET /api/v1/products 200 78ms
+2026-11-28 16:04:45.784 INFO  [checkout-service] Order 2b0bfacf validated
+2026-11-28 16:04:46.049 INFO  [checkout-service] Order a61bb49f validated
+2026-11-28 16:04:46.260 INFO  [api-gateway] GET /api/v1/products 200 130ms
+2026-11-28 16:04:46.469 INFO  [search-service] Query served in 24ms (hits=7)
+2026-11-28 16:04:46.907 INFO  [api-gateway] GET /api/v1/cart 200 107ms
+2026-11-28 16:04:47.159 INFO  [inventory-service] Stock check sku-791 ok
+2026-11-28 16:04:47.413 INFO  [api-gateway] GET /api/v1/cart 200 84ms
+2026-11-28 16:04:47.744 INFO  [search-service] Query served in 45ms (hits=456)
+2026-11-28 16:04:48.065 INFO  [search-service] Query served in 161ms (hits=132)
+2026-11-28 16:04:48.391 INFO  [search-service] Query served in 44ms (hits=693)
+2026-11-28 16:04:48.613 INFO  [api-gateway] GET /api/v1/products 200 67ms
+2026-11-28 16:04:49.005 INFO  [search-service] Query served in 45ms (hits=581)
+2026-11-28 16:04:49.256 INFO  [inventory-service] Stock check sku-244 ok
+2026-11-28 16:04:49.686 INFO  [inventory-service] Stock check sku-418 ok
+2026-11-28 16:04:50.140 INFO  [checkout-service] Order c89c0699 validated
+2026-11-28 16:04:50.531 INFO  [search-service] Query served in 118ms (hits=728)
+2026-11-28 16:04:50.978 INFO  [api-gateway] GET /api/v1/cart 200 163ms
+2026-11-28 16:04:51.338 INFO  [checkout-service] Order a515ac6a validated
+2026-11-28 16:04:51.651 INFO  [api-gateway] GET /api/v1/products 200 12ms
+2026-11-28 16:04:51.888 DEBUG [auth-service] Token refreshed for session d33eabe1
+2026-11-28 16:04:52.319 DEBUG [auth-service] Token refreshed for session 2d03df95
+2026-11-28 16:04:52.764 INFO  [api-gateway] GET /api/v1/cart 200 112ms
+2026-11-28 16:04:52.936 INFO  [search-service] Query served in 123ms (hits=777)
+2026-11-28 16:04:53.279 DEBUG [auth-service] Token refreshed for session 71de6163
+2026-11-28 16:04:53.697 DEBUG [auth-service] Token refreshed for session 77c0e55e
+2026-11-28 16:04:54.006 INFO  [api-gateway] GET /api/v1/products 200 160ms
+2026-11-28 16:04:54.288 INFO  [api-gateway] GET /api/v1/cart 200 55ms
+2026-11-28 16:04:54.505 INFO  [checkout-service] Order 652a3f6b validated
+2026-11-28 16:04:54.865 DEBUG [auth-service] Token refreshed for session 7b8b65fe
+2026-11-28 16:04:55.266 DEBUG [auth-service] Token refreshed for session 806eb1ad
+2026-11-28 16:04:55.461 INFO  [api-gateway] GET /api/v1/products 200 46ms
+2026-11-28 16:04:55.713 INFO  [api-gateway] GET /api/v1/products 200 69ms
+2026-11-28 16:04:56.026 INFO  [search-service] Query served in 119ms (hits=102)
+2026-11-28 16:04:56.231 INFO  [api-gateway] GET /api/v1/products 200 113ms
+2026-11-28 16:04:56.573 INFO  [search-service] Query served in 46ms (hits=333)
+2026-11-28 16:04:56.817 INFO  [api-gateway] GET /api/v1/cart 200 107ms
+2026-11-28 16:04:57.100 INFO  [api-gateway] GET /api/v1/products 200 35ms
+2026-11-28 16:04:57.280 DEBUG [auth-service] Token refreshed for session ceeb6855
+2026-11-28 16:04:57.533 DEBUG [auth-service] Token refreshed for session bfa2f6c9
+2026-11-28 16:04:57.889 INFO  [inventory-service] Stock check sku-239 ok
+2026-11-28 16:04:58.189 INFO  [payment-service] Payment intent fa125c51 created
+2026-11-28 16:04:58.656 DEBUG [auth-service] Token refreshed for session f9754ec6
+2026-11-28 16:04:59.095 INFO  [payment-service] Payment intent ba83c908 created
+2026-11-28 16:04:59.468 INFO  [search-service] Query served in 151ms (hits=145)
+2026-11-28 16:04:59.764 INFO  [api-gateway] GET /api/v1/products 200 43ms
+2026-11-28 16:05:00.014 INFO  [deploy-bot] Deployment cart-service v3.8.0 started (canary 100%, feature flag promo-bundles=on)
+2026-11-28 16:05:40.014 INFO  [deploy-bot] Deployment cart-service v3.8.0 complete (4/4 pods ready)
+2026-11-28 16:05:45.755 INFO  [api-gateway] GET /api/v1/products 200 178ms
+2026-11-28 16:05:46.161 INFO  [api-gateway] GET /api/v1/cart 200 126ms
+2026-11-28 16:05:46.945 INFO  [payment-service] Payment intent 2de7b271 created
+2026-11-28 16:05:47.251 INFO  [api-gateway] GET /api/v1/cart 200 136ms
+2026-11-28 16:05:47.756 INFO  [payment-service] Payment intent 727eab42 created
+2026-11-28 16:05:47.756 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:05:47.756 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:05:48.135 INFO  [payment-service] Payment intent a70a005c created
+2026-11-28 16:05:48.461 INFO  [checkout-service] Order f3543233 validated
+2026-11-28 16:05:48.461 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:05:48.461 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:05:49.073 INFO  [checkout-service] Order 03c79a36 validated
+2026-11-28 16:05:49.073 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:05:49.563 INFO  [api-gateway] GET /api/v1/products 200 49ms
+2026-11-28 16:05:49.563 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:05:49.563 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:05:50.152 INFO  [checkout-service] Order 3f24aea5 validated
+2026-11-28 16:05:50.527 INFO  [api-gateway] GET /api/v1/cart 200 152ms
+2026-11-28 16:05:50.971 INFO  [api-gateway] GET /api/v1/cart 200 167ms
+2026-11-28 16:05:51.776 INFO  [checkout-service] Order a9c4a1ca validated
+2026-11-28 16:05:52.325 INFO  [api-gateway] GET /api/v1/cart 200 49ms
+2026-11-28 16:05:53.091 DEBUG [auth-service] Token refreshed for session 2f9d89bd
+2026-11-28 16:05:53.091 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:05:53.872 INFO  [api-gateway] GET /api/v1/products 200 106ms
+2026-11-28 16:05:54.526 INFO  [inventory-service] Stock check sku-450 ok
+2026-11-28 16:05:55.238 INFO  [inventory-service] Stock check sku-538 ok
+2026-11-28 16:05:55.238 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:05:55.970 INFO  [checkout-service] Order 6e2fe525 validated
+2026-11-28 16:05:56.281 INFO  [api-gateway] GET /api/v1/products 200 86ms
+2026-11-28 16:05:56.281 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:05:56.955 INFO  [api-gateway] GET /api/v1/cart 200 63ms
+2026-11-28 16:05:57.633 INFO  [api-gateway] GET /api/v1/cart 200 23ms
+2026-11-28 16:05:58.024 INFO  [checkout-service] Order 91cbf13c validated
+2026-11-28 16:05:58.356 INFO  [inventory-service] Stock check sku-311 ok
+2026-11-28 16:05:58.851 DEBUG [auth-service] Token refreshed for session 90f29628
+2026-11-28 16:05:59.156 DEBUG [auth-service] Token refreshed for session 865cfede
+2026-11-28 16:05:59.156 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:05:59.156 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:05:59.570 INFO  [search-service] Query served in 88ms (hits=650)
+2026-11-28 16:06:00.122 INFO  [api-gateway] GET /api/v1/products 200 88ms
+2026-11-28 16:06:00.122 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:00.122 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:06:00.978 INFO  [api-gateway] GET /api/v1/cart 200 144ms
+2026-11-28 16:06:01.818 INFO  [checkout-service] Order 76a0df51 validated
+2026-11-28 16:06:02.223 INFO  [api-gateway] GET /api/v1/cart 200 28ms
+2026-11-28 16:06:03.088 INFO  [payment-service] Payment intent b5366680 created
+2026-11-28 16:06:03.515 INFO  [api-gateway] GET /api/v1/products 200 154ms
+2026-11-28 16:06:04.040 INFO  [search-service] Query served in 34ms (hits=486)
+2026-11-28 16:06:04.361 INFO  [api-gateway] GET /api/v1/products 200 117ms
+2026-11-28 16:06:04.679 INFO  [payment-service] Payment intent 63c672b2 created
+2026-11-28 16:06:04.679 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:05.509 INFO  [api-gateway] GET /api/v1/cart 200 169ms
+2026-11-28 16:06:05.509 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:05.973 INFO  [checkout-service] Order 0acad7f4 validated
+2026-11-28 16:06:05.973 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:05.973 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:06:06.593 INFO  [checkout-service] Order a497579e validated
+2026-11-28 16:06:07.113 INFO  [search-service] Query served in 33ms (hits=497)
+2026-11-28 16:06:07.113 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:07.717 INFO  [api-gateway] GET /api/v1/products 200 146ms
+2026-11-28 16:06:08.370 INFO  [payment-service] Payment intent 16f78f8d created
+2026-11-28 16:06:08.370 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:08.370 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:06:09.006 INFO  [inventory-service] Stock check sku-390 ok
+2026-11-28 16:06:09.562 INFO  [search-service] Query served in 143ms (hits=656)
+2026-11-28 16:06:09.562 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:09.562 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:06:10.042 INFO  [payment-service] Payment intent 214cd537 created
+2026-11-28 16:06:10.666 INFO  [search-service] Query served in 58ms (hits=62)
+2026-11-28 16:06:10.666 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:10.666 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:06:11.399 INFO  [checkout-service] Order 41d78786 validated
+2026-11-28 16:06:11.399 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:11.399 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:06:12.040 INFO  [inventory-service] Stock check sku-324 ok
+2026-11-28 16:06:12.724 INFO  [search-service] Query served in 50ms (hits=854)
+2026-11-28 16:06:12.724 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:13.133 INFO  [payment-service] Payment intent 1ef393cc created
+2026-11-28 16:06:13.133 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:13.657 DEBUG [auth-service] Token refreshed for session 62e6893b
+2026-11-28 16:06:14.008 INFO  [payment-service] Payment intent fa7666c4 created
+2026-11-28 16:06:14.457 INFO  [checkout-service] Order 02b2799a validated
+2026-11-28 16:06:14.457 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:14.457 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:06:15.337 INFO  [payment-service] Payment intent 292e3039 created
+2026-11-28 16:06:15.337 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:15.757 INFO  [api-gateway] GET /api/v1/cart 200 168ms
+2026-11-28 16:06:15.757 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:15.757 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:06:16.483 INFO  [payment-service] Payment intent eeeea2a2 created
+2026-11-28 16:06:17.350 INFO  [payment-service] Payment intent db2a7eeb created
+2026-11-28 16:06:17.350 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:17.350 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:06:17.940 INFO  [search-service] Query served in 39ms (hits=774)
+2026-11-28 16:06:18.244 INFO  [api-gateway] GET /api/v1/cart 200 177ms
+2026-11-28 16:06:18.602 INFO  [api-gateway] GET /api/v1/products 200 53ms
+2026-11-28 16:06:18.602 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:18.602 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:06:19.267 INFO  [search-service] Query served in 126ms (hits=167)
+2026-11-28 16:06:20.013 INFO  [api-gateway] GET /api/v1/cart 200 67ms
+2026-11-28 16:06:20.013 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:20.715 DEBUG [auth-service] Token refreshed for session 8b0b6aa5
+2026-11-28 16:06:21.438 INFO  [api-gateway] GET /api/v1/products 200 65ms
+2026-11-28 16:06:21.438 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:22.284 INFO  [checkout-service] Order f57741c5 validated
+2026-11-28 16:06:22.615 DEBUG [auth-service] Token refreshed for session 87a299a2
+2026-11-28 16:06:23.506 INFO  [api-gateway] GET /api/v1/cart 200 172ms
+2026-11-28 16:06:24.308 INFO  [inventory-service] Stock check sku-531 ok
+2026-11-28 16:06:25.118 INFO  [payment-service] Payment intent 4a3e3a46 created
+2026-11-28 16:06:25.536 INFO  [api-gateway] GET /api/v1/cart 200 160ms
+2026-11-28 16:06:26.342 INFO  [inventory-service] Stock check sku-818 ok
+2026-11-28 16:06:27.084 INFO  [search-service] Query served in 35ms (hits=700)
+2026-11-28 16:06:27.084 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:27.397 DEBUG [auth-service] Token refreshed for session 34b91fa9
+2026-11-28 16:06:27.921 INFO  [api-gateway] GET /api/v1/cart 200 13ms
+2026-11-28 16:06:28.284 INFO  [search-service] Query served in 179ms (hits=847)
+2026-11-28 16:06:29.035 INFO  [api-gateway] GET /api/v1/cart 200 134ms
+2026-11-28 16:06:29.391 INFO  [payment-service] Payment intent b8b68c98 created
+2026-11-28 16:06:29.391 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:30.117 INFO  [payment-service] Payment intent d3b77fdc created
+2026-11-28 16:06:30.483 INFO  [search-service] Query served in 167ms (hits=755)
+2026-11-28 16:06:31.362 DEBUG [auth-service] Token refreshed for session 378c561a
+2026-11-28 16:06:32.115 INFO  [inventory-service] Stock check sku-19 ok
+2026-11-28 16:06:32.854 INFO  [checkout-service] Order b67cbe19 validated
+2026-11-28 16:06:32.854 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:33.536 INFO  [search-service] Query served in 38ms (hits=417)
+2026-11-28 16:06:33.536 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:34.184 DEBUG [auth-service] Token refreshed for session 470a7a31
+2026-11-28 16:06:34.660 INFO  [checkout-service] Order 35993ac0 validated
+2026-11-28 16:06:35.300 INFO  [search-service] Query served in 103ms (hits=677)
+2026-11-28 16:06:36.185 INFO  [search-service] Query served in 120ms (hits=903)
+2026-11-28 16:06:36.502 INFO  [api-gateway] GET /api/v1/cart 200 111ms
+2026-11-28 16:06:36.502 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:36.967 INFO  [api-gateway] GET /api/v1/cart 200 80ms
+2026-11-28 16:06:36.967 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:36.967 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:06:37.666 INFO  [payment-service] Payment intent 8bd667c6 created
+2026-11-28 16:06:38.521 INFO  [search-service] Query served in 163ms (hits=458)
+2026-11-28 16:06:38.521 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:39.058 INFO  [payment-service] Payment intent ebd3491d created
+2026-11-28 16:06:39.469 INFO  [api-gateway] GET /api/v1/products 200 17ms
+2026-11-28 16:06:39.469 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:39.469 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:06:40.039 INFO  [api-gateway] GET /api/v1/products 200 130ms
+2026-11-28 16:06:40.039 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:40.829 INFO  [inventory-service] Stock check sku-159 ok
+2026-11-28 16:06:41.326 INFO  [checkout-service] Order c5001acf validated
+2026-11-28 16:06:41.326 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:41.326 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:06:42.158 INFO  [api-gateway] GET /api/v1/cart 200 40ms
+2026-11-28 16:06:42.849 DEBUG [auth-service] Token refreshed for session 2185ebec
+2026-11-28 16:06:43.721 INFO  [inventory-service] Stock check sku-551 ok
+2026-11-28 16:06:44.501 INFO  [inventory-service] Stock check sku-293 ok
+2026-11-28 16:06:44.501 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:45.366 INFO  [search-service] Query served in 45ms (hits=401)
+2026-11-28 16:06:45.771 INFO  [payment-service] Payment intent 54f2b1ed created
+2026-11-28 16:06:46.196 DEBUG [auth-service] Token refreshed for session 0a611119
+2026-11-28 16:06:46.196 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:46.196 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:06:46.535 INFO  [inventory-service] Stock check sku-992 ok
+2026-11-28 16:06:47.116 INFO  [search-service] Query served in 42ms (hits=719)
+2026-11-28 16:06:47.851 DEBUG [auth-service] Token refreshed for session 21f1800e
+2026-11-28 16:06:48.493 INFO  [checkout-service] Order a997895b validated
+2026-11-28 16:06:48.842 INFO  [api-gateway] GET /api/v1/cart 200 17ms
+2026-11-28 16:06:49.498 INFO  [inventory-service] Stock check sku-763 ok
+2026-11-28 16:06:49.498 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:49.498 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:06:50.224 INFO  [api-gateway] GET /api/v1/products 200 45ms
+2026-11-28 16:06:50.224 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:50.600 INFO  [inventory-service] Stock check sku-798 ok
+2026-11-28 16:06:50.913 INFO  [api-gateway] GET /api/v1/products 200 40ms
+2026-11-28 16:06:51.739 INFO  [search-service] Query served in 167ms (hits=567)
+2026-11-28 16:06:52.131 INFO  [payment-service] Payment intent a85a2338 created
+2026-11-28 16:06:52.452 INFO  [payment-service] Payment intent 7c5ac317 created
+2026-11-28 16:06:52.793 DEBUG [auth-service] Token refreshed for session 8f3fbb30
+2026-11-28 16:06:53.535 INFO  [api-gateway] GET /api/v1/products 200 113ms
+2026-11-28 16:06:53.535 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:54.160 INFO  [api-gateway] GET /api/v1/cart 200 107ms
+2026-11-28 16:06:54.769 INFO  [search-service] Query served in 125ms (hits=942)
+2026-11-28 16:06:54.769 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:55.585 INFO  [api-gateway] GET /api/v1/products 200 124ms
+2026-11-28 16:06:55.585 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:55.585 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:06:56.455 INFO  [api-gateway] GET /api/v1/cart 200 162ms
+2026-11-28 16:06:56.455 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:56.455 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:06:57.235 INFO  [search-service] Query served in 169ms (hits=559)
+2026-11-28 16:06:57.885 INFO  [inventory-service] Stock check sku-82 ok
+2026-11-28 16:06:58.452 INFO  [payment-service] Payment intent 10d20b09 created
+2026-11-28 16:06:58.452 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:06:58.452 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:06:59.125 INFO  [inventory-service] Stock check sku-444 ok
+2026-11-28 16:06:59.862 INFO  [search-service] Query served in 63ms (hits=774)
+2026-11-28 16:07:00.293 INFO  [payment-service] Payment intent fdce1c33 created
+2026-11-28 16:07:00.942 INFO  [inventory-service] Stock check sku-581 ok
+2026-11-28 16:07:00.942 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:00.942 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:07:01.344 INFO  [api-gateway] GET /api/v1/products 200 43ms
+2026-11-28 16:07:01.344 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:01.344 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:07:01.971 DEBUG [auth-service] Token refreshed for session 8dfb8373
+2026-11-28 16:07:02.526 INFO  [checkout-service] Order abf1321a validated
+2026-11-28 16:07:03.199 INFO  [api-gateway] GET /api/v1/products 200 148ms
+2026-11-28 16:07:03.778 INFO  [api-gateway] GET /api/v1/products 200 150ms
+2026-11-28 16:07:03.778 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:04.470 INFO  [checkout-service] Order ed068ddd validated
+2026-11-28 16:07:04.983 INFO  [api-gateway] GET /api/v1/cart 200 119ms
+2026-11-28 16:07:05.404 INFO  [api-gateway] GET /api/v1/products 200 126ms
+2026-11-28 16:07:06.180 INFO  [inventory-service] Stock check sku-427 ok
+2026-11-28 16:07:06.180 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:06.180 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:07:06.545 DEBUG [auth-service] Token refreshed for session 894c77a7
+2026-11-28 16:07:06.861 INFO  [api-gateway] GET /api/v1/products 200 112ms
+2026-11-28 16:07:06.861 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:07.315 INFO  [api-gateway] GET /api/v1/products 200 167ms
+2026-11-28 16:07:07.787 INFO  [api-gateway] GET /api/v1/cart 200 105ms
+2026-11-28 16:07:08.256 INFO  [checkout-service] Order d1d66a96 validated
+2026-11-28 16:07:08.256 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:08.943 INFO  [payment-service] Payment intent daab47b2 created
+2026-11-28 16:07:08.943 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:09.816 INFO  [api-gateway] GET /api/v1/cart 200 86ms
+2026-11-28 16:07:10.125 INFO  [api-gateway] GET /api/v1/cart 200 50ms
+2026-11-28 16:07:10.125 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:10.125 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:07:10.659 INFO  [payment-service] Payment intent 4b7f53e9 created
+2026-11-28 16:07:11.477 INFO  [api-gateway] GET /api/v1/products 200 71ms
+2026-11-28 16:07:12.057 INFO  [api-gateway] GET /api/v1/products 200 65ms
+2026-11-28 16:07:12.057 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:12.681 INFO  [search-service] Query served in 147ms (hits=606)
+2026-11-28 16:07:12.681 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:13.268 DEBUG [auth-service] Token refreshed for session 4fa8df4c
+2026-11-28 16:07:13.857 INFO  [api-gateway] GET /api/v1/cart 200 98ms
+2026-11-28 16:07:14.193 INFO  [api-gateway] GET /api/v1/cart 200 56ms
+2026-11-28 16:07:15.059 INFO  [payment-service] Payment intent a16f9fdd created
+2026-11-28 16:07:15.403 INFO  [api-gateway] GET /api/v1/cart 200 58ms
+2026-11-28 16:07:16.037 INFO  [api-gateway] GET /api/v1/products 200 78ms
+2026-11-28 16:07:16.037 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:16.750 DEBUG [auth-service] Token refreshed for session 38882177
+2026-11-28 16:07:17.650 INFO  [api-gateway] GET /api/v1/products 200 81ms
+2026-11-28 16:07:17.650 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:17.650 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:07:18.005 INFO  [api-gateway] GET /api/v1/cart 200 67ms
+2026-11-28 16:07:18.306 INFO  [search-service] Query served in 96ms (hits=514)
+2026-11-28 16:07:18.887 INFO  [api-gateway] GET /api/v1/products 200 31ms
+2026-11-28 16:07:19.597 INFO  [payment-service] Payment intent ef08c0fd created
+2026-11-28 16:07:19.597 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:19.898 DEBUG [auth-service] Token refreshed for session 9874ba8b
+2026-11-28 16:07:20.412 INFO  [api-gateway] GET /api/v1/cart 200 173ms
+2026-11-28 16:07:20.412 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:20.412 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:07:21.130 INFO  [checkout-service] Order f75c0d57 validated
+2026-11-28 16:07:21.130 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:21.130 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:07:21.722 DEBUG [auth-service] Token refreshed for session 43f28f96
+2026-11-28 16:07:22.177 DEBUG [auth-service] Token refreshed for session dc3bb05f
+2026-11-28 16:07:22.177 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:22.954 INFO  [api-gateway] GET /api/v1/cart 200 99ms
+2026-11-28 16:07:23.458 INFO  [inventory-service] Stock check sku-335 ok
+2026-11-28 16:07:23.458 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:23.458 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:07:23.912 INFO  [payment-service] Payment intent 54628554 created
+2026-11-28 16:07:23.912 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:24.546 INFO  [api-gateway] GET /api/v1/cart 200 122ms
+2026-11-28 16:07:24.546 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:24.546 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:07:25.039 INFO  [api-gateway] GET /api/v1/cart 200 129ms
+2026-11-28 16:07:25.039 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:25.707 INFO  [payment-service] Payment intent b9bfb78d created
+2026-11-28 16:07:25.707 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:25.707 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:07:26.177 INFO  [api-gateway] GET /api/v1/products 200 90ms
+2026-11-28 16:07:26.678 INFO  [inventory-service] Stock check sku-531 ok
+2026-11-28 16:07:26.678 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:26.678 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:07:27.052 INFO  [api-gateway] GET /api/v1/products 200 143ms
+2026-11-28 16:07:27.052 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:27.444 INFO  [checkout-service] Order 2bf5f60f validated
+2026-11-28 16:07:27.762 INFO  [checkout-service] Order a9bd1501 validated
+2026-11-28 16:07:27.762 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:28.520 DEBUG [auth-service] Token refreshed for session 1f291541
+2026-11-28 16:07:28.520 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:28.520 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:07:29.375 INFO  [payment-service] Payment intent b26a8766 created
+2026-11-28 16:07:29.375 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:29.375 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:07:29.680 INFO  [api-gateway] GET /api/v1/products 200 95ms
+2026-11-28 16:07:30.547 INFO  [api-gateway] GET /api/v1/products 200 85ms
+2026-11-28 16:07:30.924 INFO  [payment-service] Payment intent cfa555e2 created
+2026-11-28 16:07:31.242 INFO  [api-gateway] GET /api/v1/products 200 171ms
+2026-11-28 16:07:31.242 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:31.242 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:07:31.763 INFO  [api-gateway] GET /api/v1/cart 200 73ms
+2026-11-28 16:07:32.112 INFO  [inventory-service] Stock check sku-622 ok
+2026-11-28 16:07:32.936 INFO  [api-gateway] GET /api/v1/cart 200 58ms
+2026-11-28 16:07:32.936 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:33.799 INFO  [payment-service] Payment intent e1c201b5 created
+2026-11-28 16:07:34.460 INFO  [checkout-service] Order ece5e8fb validated
+2026-11-28 16:07:35.122 INFO  [payment-service] Payment intent d29cb66c created
+2026-11-28 16:07:35.122 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:35.122 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:07:35.874 INFO  [checkout-service] Order 9d52be8e validated
+2026-11-28 16:07:36.286 INFO  [checkout-service] Order 51064e08 validated
+2026-11-28 16:07:37.126 INFO  [api-gateway] GET /api/v1/cart 200 129ms
+2026-11-28 16:07:37.756 INFO  [api-gateway] GET /api/v1/cart 200 49ms
+2026-11-28 16:07:38.142 INFO  [api-gateway] GET /api/v1/cart 200 49ms
+2026-11-28 16:07:38.501 INFO  [inventory-service] Stock check sku-479 ok
+2026-11-28 16:07:38.501 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:39.369 INFO  [payment-service] Payment intent c4cbf15a created
+2026-11-28 16:07:40.056 DEBUG [auth-service] Token refreshed for session 136ec9b8
+2026-11-28 16:07:40.891 INFO  [api-gateway] GET /api/v1/products 200 89ms
+2026-11-28 16:07:40.891 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:41.243 INFO  [checkout-service] Order 31637af5 validated
+2026-11-28 16:07:41.243 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:41.971 INFO  [api-gateway] GET /api/v1/products 200 105ms
+2026-11-28 16:07:42.764 INFO  [checkout-service] Order 9f28539a validated
+2026-11-28 16:07:43.569 INFO  [api-gateway] GET /api/v1/products 200 52ms
+2026-11-28 16:07:44.232 DEBUG [auth-service] Token refreshed for session 3b87720f
+2026-11-28 16:07:44.232 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:44.232 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:07:44.597 INFO  [inventory-service] Stock check sku-984 ok
+2026-11-28 16:07:45.458 INFO  [checkout-service] Order 48b8c6a6 validated
+2026-11-28 16:07:46.313 INFO  [api-gateway] GET /api/v1/cart 200 48ms
+2026-11-28 16:07:46.313 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:46.313 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:07:46.948 INFO  [inventory-service] Stock check sku-729 ok
+2026-11-28 16:07:47.557 INFO  [checkout-service] Order 15f6ae40 validated
+2026-11-28 16:07:47.992 INFO  [search-service] Query served in 128ms (hits=437)
+2026-11-28 16:07:48.403 INFO  [api-gateway] GET /api/v1/products 200 92ms
+2026-11-28 16:07:48.403 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:48.403 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:07:48.906 DEBUG [auth-service] Token refreshed for session 6af130ab
+2026-11-28 16:07:48.906 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:48.906 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:07:49.348 INFO  [checkout-service] Order 3e3c0336 validated
+2026-11-28 16:07:50.092 INFO  [search-service] Query served in 141ms (hits=787)
+2026-11-28 16:07:50.580 INFO  [payment-service] Payment intent 46a7997b created
+2026-11-28 16:07:51.038 INFO  [inventory-service] Stock check sku-97 ok
+2026-11-28 16:07:51.800 INFO  [inventory-service] Stock check sku-462 ok
+2026-11-28 16:07:52.566 INFO  [inventory-service] Stock check sku-47 ok
+2026-11-28 16:07:52.566 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:52.566 ERROR [api-gateway] POST /api/v1/cart/items 500 Internal Server Error
+2026-11-28 16:07:53.460 INFO  [checkout-service] Order 19ba2223 validated
+2026-11-28 16:07:53.460 ERROR [cart-service] Unhandled exception in POST /api/v1/cart/items: java.lang.NullPointerException: Cannot invoke "PromoBundle.getDiscount()" because "bundle" is null
+    at com.shop.cart.PricingService.applyBundles(PricingService.java:212)
+    at com.shop.cart.CartController.addItem(CartController.java:67)
+2026-11-28 16:07:54.139 INFO  [payment-service] Payment intent 78d6266a created
+2026-11-28 16:07:54.572 INFO  [api-gateway] GET /api/v1/cart 200 17ms

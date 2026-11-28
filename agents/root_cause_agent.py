@@ -39,11 +39,11 @@ class RootCause(BaseModel):
     alternative_hypotheses: list[Alternative]
 
 
-def _evidence_lines(state: IncidentState, max_lines: int = 40) -> dict[int, str]:
+def _evidence_lines(state: IncidentState, max_lines: int = 25) -> dict[int, str]:
     """Pick a small, representative set of raw lines the model may cite."""
     lines = state["raw_log"].splitlines()
     summary = state["summary"]
-    chosen: list[int] = []
+    chosen: list[int] = [c["line"] for c in summary.get("change_events", [])]
     for cat in sorted(summary["categories"], key=lambda c: c["first_line"]):
         chosen.append(cat["first_line"])  # first occurrence of every category
     for sig in summary["signatures"]:
@@ -67,11 +67,16 @@ def _prompt(state: IncidentState, evidence: dict[int, str]) -> str:
     )
     sigs = "\n".join(
         f"- x{x['count']} [{x['level']}] [{x['category']}] {x['first_seen']} -> {x['last_seen']}: {clip(x['signature'], 180)}"
-        for x in s["signatures"][:12]
+        for x in s["signatures"][:8]
     )
     ev = "\n".join(f"L{n}: {text}" for n, text in evidence.items())
+    changes = "\n".join(f"- L{c['line']} {c['timestamp']} [{c['service']}] {clip(c['message'], 200)}"
+                        for c in s.get("change_events", [])) or "- none found"
     return f"""<role>You are the Root Cause Agent, a senior SRE doing incident root-cause analysis.</role>
 <triage>{t['incident_title']} | severity {t['severity']} | {t['summary']}</triage>
+<recent_changes_in_logs>
+{changes}
+</recent_changes_in_logs>
 <categories_in_chronological_order>
 {cats}
 </categories_in_chronological_order>
@@ -81,12 +86,25 @@ def _prompt(state: IncidentState, evidence: dict[int, str]) -> str:
 <evidence_lines>
 {ev}
 </evidence_lines>
+<category_guide>
+Pick the category of the RESOURCE or COMPONENT that failed first, even if a code change caused it:
+database = DB connections, connection pools (including connection leaks), slow queries, locks, replication
+memory = heap / OOM / memory limits | disk = disk or volume space | tls_certificate = certificates, TLS handshakes
+cache = Redis / Memcached | rate_limit = HTTP 429 / quotas | auth = 401 / 403 / tokens / credentials
+kubernetes = probes / CrashLoop with no deeper cause | network = DNS / connectivity / unreachable dependencies
+performance = latency or CPU with no deeper cause
+application = code bugs (exceptions, null pointers, unhandled errors) - EVEN IF a new release introduced the bug;
+              put the release in contributing_factors
+deployment = a broken deploy/config itself (wrong config values, missing env vars, failed rollout) with no code exception
+other = none fit
+</category_guide>
 <method>
 1. Use chronology: the earliest abnormal signal is usually closest to the root cause.
 2. Separate the root cause from symptoms (timeouts, 5xx, retries are usually symptoms).
 3. Note contributing factors such as a recent deployment or traffic spike.
 4. Cite evidence ONLY with line numbers that appear in <evidence_lines>.
 5. Calibrate confidence: 0.9+ only when evidence is direct and unambiguous.
+6. Be concise: root_cause max 2 sentences, reasoning max 80 words, max 5 evidence items, max 3 items per list.
 </method>"""
 
 
@@ -99,17 +117,25 @@ def _heuristic(state: IncidentState, evidence: dict[int, str]) -> dict:
         if sig["category"] == category:
             cited.extend(sig["sample_lines"][:1])
     cited = [n for n in cited if n in evidence][:4]
+    change_lines = {c["line"] for c in summary.get("change_events", [])}
     symptoms = [f"{c['category']} errors ({c['count']} events)" for c in summary["categories"]
                 if c["category"] != category and c["is_symptom"]]
-    factors = ["Recent deployment / configuration change detected in logs"] if any(
-        c["category"] == "deployment" for c in summary["categories"]) else []
+    first_problem = min((c["first_seen"] for c in summary["categories"] if c["first_seen"]), default=None)
+    factors = [f"Change before the first error: {clip(c['message'], 160)} (line {c['line']})"
+               for c in summary.get("change_events", [])
+               if c["timestamp"] and first_problem and c["timestamp"] <= first_problem][:3]
+    for c in summary.get("change_events", []):
+        if len(cited) < 5 and c["line"] in evidence and c["timestamp"] and first_problem and c["timestamp"] <= first_problem:
+            cited.append(c["line"])
+    top = next((s for s in summary["signatures"] if s["category"] == category), None)
     return {
-        "root_cause": pb["cause"],
+        "root_cause": pb["cause"] + (f" Primary signal: \"{clip(top['signature'], 140)}\"." if top else ""),
         "category": category,
         "confidence": 0.55 if cited else 0.35,
         "reasoning": (f"The earliest non-symptom error category is '{category}'. Later {', '.join(symptoms) or 'errors'} "
                       "are consistent with downstream effects of this failure."),
-        "evidence": [{"line": n, "explanation": "First occurrence of the primary error pattern"} for n in cited],
+        "evidence": [{"line": n, "explanation": ("Change made shortly before the errors started" if n in change_lines
+                                                 else "First occurrence of the primary error pattern")} for n in cited],
         "symptoms": symptoms,
         "contributing_factors": factors,
         "alternative_hypotheses": [],

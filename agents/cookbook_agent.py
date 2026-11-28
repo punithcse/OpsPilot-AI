@@ -76,7 +76,7 @@ def to_markdown(cookbook: dict, state: IncidentState) -> str:
 def cookbook_agent(state: IncidentState) -> dict:
     started = time.perf_counter()
     result = call_json(agent=AGENT, tier="fast", prompt=_prompt(state), schema=Cookbook,
-                       max_tokens=1200, overrides=state.get("overrides"))
+                       max_tokens=1500, overrides=state.get("overrides"))
     cookbook = result.data.model_dump() if result else _heuristic(state)
     cookbook["markdown"] = to_markdown(cookbook, state)
     steps = sum(len(p["steps"]) for p in cookbook["phases"])

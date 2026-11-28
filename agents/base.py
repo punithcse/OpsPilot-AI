@@ -4,7 +4,7 @@ from __future__ import annotations
 import time
 from datetime import datetime
 
-from llm.client import LAST_ERRORS, LLMResult
+from llm.client import FAILED_USAGE, LAST_ERRORS, LLMResult
 
 
 def trace_entry(
@@ -32,6 +32,9 @@ def trace_entry(
     }
     if llm is None and mode == "heuristic" and agent in LAST_ERRORS:
         entry["detail"] += f"  (LLM fallback: {LAST_ERRORS.pop(agent)})"
+    if llm is None and agent in FAILED_USAGE:  # still report tokens spent on a failed call
+        model, tin, tout, cost = FAILED_USAGE.pop(agent)
+        entry.update(model=model, input_tokens=tin, output_tokens=tout, cost_usd=round(cost, 6))
     return entry
 
 

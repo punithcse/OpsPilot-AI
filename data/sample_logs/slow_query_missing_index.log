@@ -1,0 +1,1107 @@
+2026-11-28 08:00:00.000 DEBUG [auth-service] Token refreshed for session 6dcbac50
+2026-11-28 08:00:00.461 INFO  [api-gateway] GET /api/v1/products 200 64ms
+2026-11-28 08:00:00.878 INFO  [search-service] Query served in 83ms (hits=831)
+2026-11-28 08:00:01.126 INFO  [api-gateway] GET /api/v1/products 200 145ms
+2026-11-28 08:00:01.330 INFO  [api-gateway] GET /api/v1/cart 200 104ms
+2026-11-28 08:00:01.567 DEBUG [auth-service] Token refreshed for session 61b0ee09
+2026-11-28 08:00:01.878 INFO  [search-service] Query served in 79ms (hits=179)
+2026-11-28 08:00:02.199 INFO  [payment-service] Payment intent 220adb0a created
+2026-11-28 08:00:02.487 INFO  [inventory-service] Stock check sku-46 ok
+2026-11-28 08:00:02.951 INFO  [api-gateway] GET /api/v1/products 200 72ms
+2026-11-28 08:00:03.272 DEBUG [auth-service] Token refreshed for session c5a56d7e
+2026-11-28 08:00:03.560 INFO  [checkout-service] Order 735c076b validated
+2026-11-28 08:00:03.966 INFO  [api-gateway] GET /api/v1/products 200 179ms
+2026-11-28 08:00:04.388 INFO  [api-gateway] GET /api/v1/cart 200 69ms
+2026-11-28 08:00:04.676 INFO  [api-gateway] GET /api/v1/products 200 20ms
+2026-11-28 08:00:05.152 INFO  [payment-service] Payment intent 889263ce created
+2026-11-28 08:00:05.359 INFO  [api-gateway] GET /api/v1/cart 200 110ms
+2026-11-28 08:00:05.716 DEBUG [auth-service] Token refreshed for session 1ce80b12
+2026-11-28 08:00:05.931 INFO  [inventory-service] Stock check sku-827 ok
+2026-11-28 08:00:06.194 INFO  [checkout-service] Order f871cfde validated
+2026-11-28 08:00:06.588 INFO  [api-gateway] GET /api/v1/cart 200 82ms
+2026-11-28 08:00:07.021 INFO  [api-gateway] GET /api/v1/cart 200 42ms
+2026-11-28 08:00:07.341 INFO  [api-gateway] GET /api/v1/cart 200 178ms
+2026-11-28 08:00:07.596 INFO  [search-service] Query served in 57ms (hits=792)
+2026-11-28 08:00:07.939 INFO  [checkout-service] Order 39422745 validated
+2026-11-28 08:00:08.383 INFO  [payment-service] Payment intent 54e77cdb created
+2026-11-28 08:00:08.712 INFO  [api-gateway] GET /api/v1/cart 200 32ms
+2026-11-28 08:00:09.085 DEBUG [auth-service] Token refreshed for session 63fd817f
+2026-11-28 08:00:09.504 INFO  [payment-service] Payment intent bc7f85e2 created
+2026-11-28 08:00:09.809 DEBUG [auth-service] Token refreshed for session 9a238b6a
+2026-11-28 08:00:10.007 INFO  [api-gateway] GET /api/v1/cart 200 137ms
+2026-11-28 08:00:10.378 INFO  [api-gateway] GET /api/v1/cart 200 119ms
+2026-11-28 08:00:10.722 DEBUG [auth-service] Token refreshed for session 7d69ceef
+2026-11-28 08:00:10.972 DEBUG [auth-service] Token refreshed for session 194135a4
+2026-11-28 08:00:11.350 INFO  [search-service] Query served in 21ms (hits=3)
+2026-11-28 08:00:11.740 DEBUG [auth-service] Token refreshed for session 0cf25923
+2026-11-28 08:00:11.953 INFO  [api-gateway] GET /api/v1/cart 200 39ms
+2026-11-28 08:00:12.367 INFO  [api-gateway] GET /api/v1/cart 200 129ms
+2026-11-28 08:00:12.789 INFO  [inventory-service] Stock check sku-266 ok
+2026-11-28 08:00:13.189 INFO  [inventory-service] Stock check sku-533 ok
+2026-11-28 08:00:13.622 INFO  [api-gateway] GET /api/v1/cart 200 72ms
+2026-11-28 08:00:13.804 INFO  [payment-service] Payment intent a48172af created
+2026-11-28 08:00:14.271 DEBUG [auth-service] Token refreshed for session 7a9c0163
+2026-11-28 08:00:14.496 INFO  [checkout-service] Order d9e93409 validated
+2026-11-28 08:00:14.788 INFO  [payment-service] Payment intent e380a176 created
+2026-11-28 08:00:14.977 DEBUG [auth-service] Token refreshed for session c44f87a9
+2026-11-28 08:00:15.197 INFO  [search-service] Query served in 85ms (hits=687)
+2026-11-28 08:00:15.607 INFO  [api-gateway] GET /api/v1/cart 200 104ms
+2026-11-28 08:00:15.871 INFO  [checkout-service] Order 146a3673 validated
+2026-11-28 08:00:16.136 INFO  [inventory-service] Stock check sku-99 ok
+2026-11-28 08:00:16.459 INFO  [inventory-service] Stock check sku-434 ok
+2026-11-28 08:00:16.854 INFO  [payment-service] Payment intent 3560b13c created
+2026-11-28 08:00:17.325 INFO  [checkout-service] Order a0948de3 validated
+2026-11-28 08:00:17.812 INFO  [api-gateway] GET /api/v1/products 200 65ms
+2026-11-28 08:00:18.187 INFO  [search-service] Query served in 109ms (hits=832)
+2026-11-28 08:00:18.686 INFO  [api-gateway] GET /api/v1/cart 200 29ms
+2026-11-28 08:00:18.897 INFO  [search-service] Query served in 26ms (hits=261)
+2026-11-28 08:00:19.247 INFO  [inventory-service] Stock check sku-199 ok
+2026-11-28 08:00:19.734 INFO  [payment-service] Payment intent 777866fd created
+2026-11-28 08:00:20.050 DEBUG [auth-service] Token refreshed for session 81ed75e7
+2026-11-28 08:00:20.350 INFO  [inventory-service] Stock check sku-350 ok
+2026-11-28 08:00:20.694 INFO  [payment-service] Payment intent 7b8b7232 created
+2026-11-28 08:00:21.088 INFO  [search-service] Query served in 134ms (hits=492)
+2026-11-28 08:00:21.296 INFO  [payment-service] Payment intent b847f03e created
+2026-11-28 08:00:21.669 INFO  [search-service] Query served in 55ms (hits=618)
+2026-11-28 08:00:22.047 INFO  [payment-service] Payment intent 10c3dd26 created
+2026-11-28 08:00:22.369 INFO  [api-gateway] GET /api/v1/products 200 163ms
+2026-11-28 08:00:22.699 INFO  [api-gateway] GET /api/v1/products 200 113ms
+2026-11-28 08:00:23.009 DEBUG [auth-service] Token refreshed for session 3da82c98
+2026-11-28 08:00:23.332 INFO  [api-gateway] GET /api/v1/products 200 154ms
+2026-11-28 08:00:23.525 INFO  [api-gateway] GET /api/v1/cart 200 157ms
+2026-11-28 08:00:23.906 INFO  [api-gateway] GET /api/v1/cart 200 157ms
+2026-11-28 08:00:24.375 INFO  [api-gateway] GET /api/v1/products 200 112ms
+2026-11-28 08:00:24.835 INFO  [api-gateway] GET /api/v1/cart 200 145ms
+2026-11-28 08:00:25.289 INFO  [search-service] Query served in 95ms (hits=49)
+2026-11-28 08:00:25.751 INFO  [api-gateway] GET /api/v1/products 200 21ms
+2026-11-28 08:00:26.120 INFO  [checkout-service] Order a36b6de4 validated
+2026-11-28 08:00:26.366 INFO  [api-gateway] GET /api/v1/products 200 167ms
+2026-11-28 08:00:26.708 INFO  [api-gateway] GET /api/v1/cart 200 19ms
+2026-11-28 08:00:27.148 DEBUG [auth-service] Token refreshed for session 1694bd33
+2026-11-28 08:00:27.538 DEBUG [auth-service] Token refreshed for session 0f45ad6e
+2026-11-28 08:00:27.931 INFO  [payment-service] Payment intent 9c1f741f created
+2026-11-28 08:00:28.323 DEBUG [auth-service] Token refreshed for session 5a91b155
+2026-11-28 08:00:28.705 INFO  [search-service] Query served in 99ms (hits=573)
+2026-11-28 08:00:29.133 INFO  [inventory-service] Stock check sku-100 ok
+2026-11-28 08:00:29.520 INFO  [payment-service] Payment intent 0a9580be created
+2026-11-28 08:00:29.781 INFO  [payment-service] Payment intent 30ac3ad2 created
+2026-11-28 08:00:30.166 INFO  [search-service] Query served in 104ms (hits=386)
+2026-11-28 08:00:30.357 DEBUG [auth-service] Token refreshed for session 2a5dc0a0
+2026-11-28 08:00:30.637 INFO  [api-gateway] GET /api/v1/products 200 160ms
+2026-11-28 08:00:31.128 DEBUG [auth-service] Token refreshed for session d60235f3
+2026-11-28 08:00:31.448 INFO  [search-service] Query served in 22ms (hits=613)
+2026-11-28 08:00:31.833 INFO  [api-gateway] GET /api/v1/products 200 100ms
+2026-11-28 08:00:32.250 INFO  [api-gateway] GET /api/v1/cart 200 55ms
+2026-11-28 08:00:32.655 INFO  [search-service] Query served in 96ms (hits=39)
+2026-11-28 08:00:32.909 INFO  [search-service] Query served in 57ms (hits=724)
+2026-11-28 08:00:33.290 INFO  [api-gateway] GET /api/v1/cart 200 143ms
+2026-11-28 08:00:33.656 INFO  [api-gateway] GET /api/v1/products 200 113ms
+2026-11-28 08:00:33.882 INFO  [api-gateway] GET /api/v1/cart 200 39ms
+2026-11-28 08:00:34.375 INFO  [checkout-service] Order 88991dc4 validated
+2026-11-28 08:00:34.591 INFO  [checkout-service] Order 9ea76f08 validated
+2026-11-28 08:00:35.068 INFO  [api-gateway] GET /api/v1/cart 200 148ms
+2026-11-28 08:00:35.314 INFO  [payment-service] Payment intent b1834066 created
+2026-11-28 08:00:35.529 DEBUG [auth-service] Token refreshed for session c313bc1f
+2026-11-28 08:00:35.746 DEBUG [auth-service] Token refreshed for session 9530db93
+2026-11-28 08:00:36.059 INFO  [checkout-service] Order f8042774 validated
+2026-11-28 08:00:36.321 DEBUG [auth-service] Token refreshed for session 87ffadf0
+2026-11-28 08:00:36.525 INFO  [inventory-service] Stock check sku-669 ok
+2026-11-28 08:00:36.911 INFO  [checkout-service] Order ba1c4b6b validated
+2026-11-28 08:00:37.260 INFO  [checkout-service] Order 79e37e9b validated
+2026-11-28 08:00:37.513 INFO  [api-gateway] GET /api/v1/products 200 64ms
+2026-11-28 08:00:37.782 INFO  [api-gateway] GET /api/v1/cart 200 75ms
+2026-11-28 08:00:38.227 DEBUG [auth-service] Token refreshed for session 6b327c79
+2026-11-28 08:00:38.675 INFO  [search-service] Query served in 19ms (hits=6)
+2026-11-28 08:00:38.904 INFO  [api-gateway] GET /api/v1/products 200 26ms
+2026-11-28 08:00:39.161 INFO  [api-gateway] GET /api/v1/products 200 110ms
+2026-11-28 08:00:39.549 INFO  [payment-service] Payment intent 9fc745d0 created
+2026-11-28 08:00:39.739 DEBUG [auth-service] Token refreshed for session 0d8258c4
+2026-11-28 08:00:40.097 DEBUG [auth-service] Token refreshed for session 748ca590
+2026-11-28 08:00:40.358 INFO  [api-gateway] GET /api/v1/products 200 114ms
+2026-11-28 08:00:40.774 INFO  [payment-service] Payment intent aa7ca0c7 created
+2026-11-28 08:00:41.011 INFO  [checkout-service] Order 2d13320e validated
+2026-11-28 08:00:41.412 INFO  [api-gateway] GET /api/v1/products 200 51ms
+2026-11-28 08:00:41.846 INFO  [checkout-service] Order c453cb2a validated
+2026-11-28 08:00:42.286 INFO  [api-gateway] GET /api/v1/products 200 85ms
+2026-11-28 08:00:42.623 INFO  [search-service] Query served in 12ms (hits=266)
+2026-11-28 08:00:43.114 INFO  [search-service] Query served in 144ms (hits=897)
+2026-11-28 08:00:43.540 INFO  [api-gateway] GET /api/v1/cart 200 27ms
+2026-11-28 08:00:44.017 INFO  [api-gateway] GET /api/v1/products 200 177ms
+2026-11-28 08:00:44.190 INFO  [api-gateway] GET /api/v1/cart 200 49ms
+2026-11-28 08:00:44.570 INFO  [api-gateway] GET /api/v1/cart 200 18ms
+2026-11-28 08:00:44.795 INFO  [inventory-service] Stock check sku-872 ok
+2026-11-28 08:00:45.198 INFO  [api-gateway] GET /api/v1/cart 200 172ms
+2026-11-28 08:00:45.570 DEBUG [auth-service] Token refreshed for session 73906d4a
+2026-11-28 08:00:45.827 INFO  [checkout-service] Order ab4677e9 validated
+2026-11-28 08:00:46.072 INFO  [api-gateway] GET /api/v1/products 200 137ms
+2026-11-28 08:00:46.323 INFO  [inventory-service] Stock check sku-217 ok
+2026-11-28 08:00:46.742 DEBUG [auth-service] Token refreshed for session a753ac65
+2026-11-28 08:00:47.196 INFO  [search-service] Query served in 154ms (hits=153)
+2026-11-28 08:00:47.690 INFO  [checkout-service] Order 21412442 validated
+2026-11-28 08:00:48.090 INFO  [api-gateway] GET /api/v1/products 200 97ms
+2026-11-28 08:00:48.523 INFO  [api-gateway] GET /api/v1/products 200 109ms
+2026-11-28 08:00:48.730 INFO  [payment-service] Payment intent 20aa8c99 created
+2026-11-28 08:00:48.901 INFO  [checkout-service] Order 38b171e3 validated
+2026-11-28 08:00:49.311 INFO  [search-service] Query served in 156ms (hits=678)
+2026-11-28 08:00:49.523 INFO  [api-gateway] GET /api/v1/products 200 29ms
+2026-11-28 08:00:49.922 INFO  [inventory-service] Stock check sku-768 ok
+2026-11-28 08:00:50.152 INFO  [search-service] Query served in 173ms (hits=557)
+2026-11-28 08:00:50.594 INFO  [api-gateway] GET /api/v1/cart 200 73ms
+2026-11-28 08:00:50.955 INFO  [api-gateway] GET /api/v1/cart 200 143ms
+2026-11-28 08:00:51.318 INFO  [search-service] Query served in 60ms (hits=70)
+2026-11-28 08:00:51.758 INFO  [payment-service] Payment intent da903025 created
+2026-11-28 08:00:52.226 DEBUG [auth-service] Token refreshed for session 124a16fa
+2026-11-28 08:00:52.594 INFO  [inventory-service] Stock check sku-972 ok
+2026-11-28 08:00:52.867 INFO  [api-gateway] GET /api/v1/products 200 128ms
+2026-11-28 08:00:53.120 INFO  [checkout-service] Order a1c20b5c validated
+2026-11-28 08:00:53.412 INFO  [checkout-service] Order 96cd38a3 validated
+2026-11-28 08:00:53.657 INFO  [api-gateway] GET /api/v1/products 200 136ms
+2026-11-28 08:00:53.997 INFO  [api-gateway] GET /api/v1/products 200 95ms
+2026-11-28 08:00:54.419 INFO  [search-service] Query served in 162ms (hits=417)
+2026-11-28 08:00:54.730 INFO  [inventory-service] Stock check sku-845 ok
+2026-11-28 08:00:54.955 INFO  [search-service] Query served in 119ms (hits=95)
+2026-11-28 08:00:55.182 INFO  [inventory-service] Stock check sku-812 ok
+2026-11-28 08:00:55.385 INFO  [search-service] Query served in 108ms (hits=83)
+2026-11-28 08:00:55.554 DEBUG [auth-service] Token refreshed for session 4288bde9
+2026-11-28 08:00:55.967 INFO  [search-service] Query served in 33ms (hits=968)
+2026-11-28 08:00:56.192 INFO  [search-service] Query served in 116ms (hits=489)
+2026-11-28 08:00:56.471 INFO  [inventory-service] Stock check sku-470 ok
+2026-11-28 08:00:56.961 DEBUG [auth-service] Token refreshed for session b21564b9
+2026-11-28 08:00:57.279 DEBUG [auth-service] Token refreshed for session 27bb7695
+2026-11-28 08:00:57.530 INFO  [api-gateway] GET /api/v1/cart 200 132ms
+2026-11-28 08:00:57.935 INFO  [inventory-service] Stock check sku-768 ok
+2026-11-28 08:00:58.383 INFO  [inventory-service] Stock check sku-24 ok
+2026-11-28 08:00:58.805 DEBUG [auth-service] Token refreshed for session a1803374
+2026-11-28 08:00:59.208 INFO  [checkout-service] Order 3c01a871 validated
+2026-11-28 08:00:59.565 DEBUG [auth-service] Token refreshed for session 87f30852
+2026-11-28 08:00:59.744 DEBUG [auth-service] Token refreshed for session ccb3d015
+2026-11-28 08:00:59.926 INFO  [api-gateway] GET /api/v1/products 200 54ms
+2026-11-28 08:01:00.249 INFO  [api-gateway] GET /api/v1/cart 200 62ms
+2026-11-28 08:01:00.654 INFO  [checkout-service] Order 810e8ecc validated
+2026-11-28 08:01:00.838 INFO  [api-gateway] GET /api/v1/products 200 48ms
+2026-11-28 08:01:01.236 INFO  [search-service] Query served in 102ms (hits=431)
+2026-11-28 08:01:01.725 INFO  [payment-service] Payment intent 4245e01a created
+2026-11-28 08:01:01.970 INFO  [checkout-service] Order 24105cc3 validated
+2026-11-28 08:01:02.258 INFO  [api-gateway] GET /api/v1/products 200 143ms
+2026-11-28 08:01:02.666 INFO  [search-service] Query served in 87ms (hits=328)
+2026-11-28 08:01:03.114 INFO  [inventory-service] Stock check sku-840 ok
+2026-11-28 08:01:03.430 INFO  [inventory-service] Stock check sku-494 ok
+2026-11-28 08:01:03.780 INFO  [inventory-service] Stock check sku-366 ok
+2026-11-28 08:01:03.981 INFO  [api-gateway] GET /api/v1/cart 200 160ms
+2026-11-28 08:01:04.311 INFO  [checkout-service] Order 01483d33 validated
+2026-11-28 08:01:04.776 INFO  [inventory-service] Stock check sku-751 ok
+2026-11-28 08:01:05.029 INFO  [api-gateway] GET /api/v1/cart 200 135ms
+2026-11-28 08:01:05.256 INFO  [inventory-service] Stock check sku-985 ok
+2026-11-28 08:01:05.525 DEBUG [auth-service] Token refreshed for session 7dcd327b
+2026-11-28 08:01:05.718 DEBUG [auth-service] Token refreshed for session 7d0e94f9
+2026-11-28 08:01:06.197 INFO  [payment-service] Payment intent 3eb4c3b2 created
+2026-11-28 08:01:06.694 INFO  [api-gateway] GET /api/v1/cart 200 55ms
+2026-11-28 08:01:07.146 INFO  [api-gateway] GET /api/v1/cart 200 120ms
+2026-11-28 08:01:07.534 INFO  [inventory-service] Stock check sku-741 ok
+2026-11-28 08:01:07.884 INFO  [inventory-service] Stock check sku-945 ok
+2026-11-28 08:01:08.151 INFO  [search-service] Query served in 158ms (hits=871)
+2026-11-28 08:01:08.343 INFO  [payment-service] Payment intent b39abb1e created
+2026-11-28 08:01:08.604 INFO  [api-gateway] GET /api/v1/cart 200 32ms
+2026-11-28 08:01:09.096 INFO  [payment-service] Payment intent 00c57da9 created
+2026-11-28 08:01:09.519 INFO  [api-gateway] GET /api/v1/cart 200 157ms
+2026-11-28 08:01:09.852 INFO  [checkout-service] Order e2d82e9c validated
+2026-11-28 08:01:10.316 INFO  [payment-service] Payment intent ccd03974 created
+2026-11-28 08:01:10.722 INFO  [api-gateway] GET /api/v1/cart 200 108ms
+2026-11-28 08:01:11.148 INFO  [api-gateway] GET /api/v1/products 200 119ms
+2026-11-28 08:01:11.361 INFO  [api-gateway] GET /api/v1/cart 200 27ms
+2026-11-28 08:01:11.560 INFO  [checkout-service] Order 470d338e validated
+2026-11-28 08:01:11.900 INFO  [search-service] Query served in 85ms (hits=378)
+2026-11-28 08:01:12.135 INFO  [checkout-service] Order a363488a validated
+2026-11-28 08:01:12.366 INFO  [payment-service] Payment intent ec957ad2 created
+2026-11-28 08:01:12.762 INFO  [payment-service] Payment intent ea41601c created
+2026-11-28 08:01:13.242 DEBUG [auth-service] Token refreshed for session 29da007d
+2026-11-28 08:01:13.477 INFO  [inventory-service] Stock check sku-473 ok
+2026-11-28 08:01:13.676 INFO  [api-gateway] GET /api/v1/cart 200 32ms
+2026-11-28 08:01:13.979 INFO  [search-service] Query served in 51ms (hits=888)
+2026-11-28 08:01:14.174 INFO  [inventory-service] Stock check sku-43 ok
+2026-11-28 08:01:14.367 INFO  [api-gateway] GET /api/v1/products 200 124ms
+2026-11-28 08:01:14.804 INFO  [inventory-service] Stock check sku-318 ok
+2026-11-28 08:01:15.278 DEBUG [auth-service] Token refreshed for session 4ac7f6bd
+2026-11-28 08:01:15.513 INFO  [inventory-service] Stock check sku-72 ok
+2026-11-28 08:01:15.812 INFO  [payment-service] Payment intent a70ec7af created
+2026-11-28 08:01:16.264 INFO  [api-gateway] GET /api/v1/products 200 76ms
+2026-11-28 08:01:16.590 INFO  [inventory-service] Stock check sku-171 ok
+2026-11-28 08:01:16.896 INFO  [api-gateway] GET /api/v1/products 200 50ms
+2026-11-28 08:01:17.378 INFO  [api-gateway] GET /api/v1/cart 200 12ms
+2026-11-28 08:01:17.728 INFO  [inventory-service] Stock check sku-322 ok
+2026-11-28 08:01:17.990 INFO  [payment-service] Payment intent ab94b274 created
+2026-11-28 08:01:18.181 INFO  [api-gateway] GET /api/v1/products 200 161ms
+2026-11-28 08:01:18.621 DEBUG [auth-service] Token refreshed for session 0f7bbea1
+2026-11-28 08:01:18.938 INFO  [checkout-service] Order c2465d93 validated
+2026-11-28 08:01:19.261 INFO  [search-service] Query served in 77ms (hits=204)
+2026-11-28 08:01:19.761 INFO  [search-service] Query served in 102ms (hits=72)
+2026-11-28 08:01:20.258 INFO  [api-gateway] GET /api/v1/products 200 156ms
+2026-11-28 08:01:20.701 INFO  [payment-service] Payment intent 92f14562 created
+2026-11-28 08:01:21.003 DEBUG [auth-service] Token refreshed for session 0cb51715
+2026-11-28 08:01:21.426 INFO  [inventory-service] Stock check sku-347 ok
+2026-11-28 08:01:21.831 DEBUG [auth-service] Token refreshed for session 5fb71925
+2026-11-28 08:01:22.241 INFO  [inventory-service] Stock check sku-550 ok
+2026-11-28 08:01:22.656 INFO  [api-gateway] GET /api/v1/products 200 107ms
+2026-11-28 08:01:23.120 DEBUG [auth-service] Token refreshed for session 7864f053
+2026-11-28 08:01:23.379 INFO  [search-service] Query served in 70ms (hits=447)
+2026-11-28 08:01:23.709 INFO  [payment-service] Payment intent 1b088746 created
+2026-11-28 08:01:23.932 INFO  [api-gateway] GET /api/v1/products 200 39ms
+2026-11-28 08:01:24.321 INFO  [api-gateway] GET /api/v1/cart 200 57ms
+2026-11-28 08:01:24.576 INFO  [search-service] Query served in 13ms (hits=567)
+2026-11-28 08:01:24.889 INFO  [payment-service] Payment intent 57b56be9 created
+2026-11-28 08:01:25.153 DEBUG [auth-service] Token refreshed for session 2a83265f
+2026-11-28 08:01:25.323 INFO  [checkout-service] Order 3025fec8 validated
+2026-11-28 08:01:25.517 DEBUG [auth-service] Token refreshed for session 9104f4df
+2026-11-28 08:01:25.691 INFO  [search-service] Query served in 154ms (hits=522)
+2026-11-28 08:01:25.948 DEBUG [auth-service] Token refreshed for session 1aea0360
+2026-11-28 08:01:26.368 INFO  [payment-service] Payment intent f2d55259 created
+2026-11-28 08:01:26.687 INFO  [api-gateway] GET /api/v1/products 200 111ms
+2026-11-28 08:01:26.926 INFO  [inventory-service] Stock check sku-877 ok
+2026-11-28 08:01:27.096 INFO  [inventory-service] Stock check sku-906 ok
+2026-11-28 08:01:27.470 DEBUG [auth-service] Token refreshed for session a1ec255b
+2026-11-28 08:01:27.963 INFO  [api-gateway] GET /api/v1/products 200 19ms
+2026-11-28 08:01:28.427 INFO  [api-gateway] GET /api/v1/cart 200 82ms
+2026-11-28 08:01:28.895 DEBUG [auth-service] Token refreshed for session b618f9a1
+2026-11-28 08:01:29.255 INFO  [api-gateway] GET /api/v1/cart 200 99ms
+2026-11-28 08:01:29.605 DEBUG [auth-service] Token refreshed for session 094362f2
+2026-11-28 08:01:30.063 INFO  [search-service] Query served in 14ms (hits=151)
+2026-11-28 08:01:30.235 INFO  [api-gateway] GET /api/v1/cart 200 64ms
+2026-11-28 08:01:30.439 INFO  [inventory-service] Stock check sku-62 ok
+2026-11-28 08:01:30.836 INFO  [checkout-service] Order a05809b7 validated
+2026-11-28 08:01:31.092 DEBUG [auth-service] Token refreshed for session d09896b0
+2026-11-28 08:01:31.436 INFO  [api-gateway] GET /api/v1/products 200 87ms
+2026-11-28 08:01:31.867 INFO  [search-service] Query served in 166ms (hits=940)
+2026-11-28 08:01:32.283 INFO  [inventory-service] Stock check sku-129 ok
+2026-11-28 08:01:32.690 INFO  [api-gateway] GET /api/v1/products 200 89ms
+2026-11-28 08:01:32.949 INFO  [inventory-service] Stock check sku-777 ok
+2026-11-28 08:01:33.143 INFO  [inventory-service] Stock check sku-369 ok
+2026-11-28 08:01:33.343 INFO  [api-gateway] GET /api/v1/products 200 102ms
+2026-11-28 08:01:33.528 INFO  [api-gateway] GET /api/v1/products 200 154ms
+2026-11-28 08:01:34.027 INFO  [search-service] Query served in 55ms (hits=46)
+2026-11-28 08:01:34.309 INFO  [payment-service] Payment intent e2e8d4fd created
+2026-11-28 08:01:34.514 INFO  [checkout-service] Order 69fcc823 validated
+2026-11-28 08:01:34.868 INFO  [checkout-service] Order 9bd30436 validated
+2026-11-28 08:01:35.346 INFO  [checkout-service] Order 4105c037 validated
+2026-11-28 08:01:35.710 INFO  [api-gateway] GET /api/v1/products 200 154ms
+2026-11-28 08:01:36.114 INFO  [api-gateway] GET /api/v1/cart 200 154ms
+2026-11-28 08:01:36.556 INFO  [payment-service] Payment intent d4d2d3a0 created
+2026-11-28 08:01:37.001 INFO  [api-gateway] GET /api/v1/products 200 24ms
+2026-11-28 08:01:37.405 INFO  [checkout-service] Order 2b8fb388 validated
+2026-11-28 08:01:37.747 INFO  [inventory-service] Stock check sku-370 ok
+2026-11-28 08:01:38.026 INFO  [checkout-service] Order a324343f validated
+2026-11-28 08:01:38.195 DEBUG [auth-service] Token refreshed for session 1cfe9bc3
+2026-11-28 08:01:38.546 INFO  [api-gateway] GET /api/v1/products 200 45ms
+2026-11-28 08:01:38.727 INFO  [checkout-service] Order 5a90941c validated
+2026-11-28 08:01:38.902 DEBUG [auth-service] Token refreshed for session 8b65f3ef
+2026-11-28 08:01:39.262 INFO  [payment-service] Payment intent a2bff705 created
+2026-11-28 08:01:39.628 DEBUG [auth-service] Token refreshed for session d8f0efba
+2026-11-28 08:01:39.797 INFO  [search-service] Query served in 44ms (hits=992)
+2026-11-28 08:01:40.060 INFO  [checkout-service] Order f4b91862 validated
+2026-11-28 08:01:40.482 INFO  [checkout-service] Order b21839cb validated
+2026-11-28 08:01:40.697 INFO  [inventory-service] Stock check sku-392 ok
+2026-11-28 08:01:41.137 INFO  [checkout-service] Order 3f778f5e validated
+2026-11-28 08:01:41.526 INFO  [api-gateway] GET /api/v1/products 200 28ms
+2026-11-28 08:01:41.799 INFO  [api-gateway] GET /api/v1/cart 200 24ms
+2026-11-28 08:01:42.150 INFO  [checkout-service] Order ac0c7c50 validated
+2026-11-28 08:01:42.622 INFO  [payment-service] Payment intent f4ae70ac created
+2026-11-28 08:01:42.827 INFO  [api-gateway] GET /api/v1/products 200 117ms
+2026-11-28 08:01:43.027 DEBUG [auth-service] Token refreshed for session d1b6eefb
+2026-11-28 08:01:43.326 INFO  [api-gateway] GET /api/v1/products 200 16ms
+2026-11-28 08:01:43.592 DEBUG [auth-service] Token refreshed for session a17a87f9
+2026-11-28 08:01:43.797 INFO  [search-service] Query served in 108ms (hits=272)
+2026-11-28 08:01:44.001 INFO  [checkout-service] Order 1d05ac31 validated
+2026-11-28 08:01:44.286 INFO  [api-gateway] GET /api/v1/cart 200 126ms
+2026-11-28 08:01:44.699 INFO  [payment-service] Payment intent c199ece5 created
+2026-11-28 08:01:44.968 INFO  [inventory-service] Stock check sku-130 ok
+2026-11-28 08:01:45.356 INFO  [checkout-service] Order c0ca2ed6 validated
+2026-11-28 08:01:45.594 DEBUG [auth-service] Token refreshed for session aa15ca97
+2026-11-28 08:01:46.051 INFO  [payment-service] Payment intent 82b1bf89 created
+2026-11-28 08:01:46.424 INFO  [api-gateway] GET /api/v1/cart 200 137ms
+2026-11-28 08:01:46.639 INFO  [checkout-service] Order 28ee3537 validated
+2026-11-28 08:01:47.081 INFO  [payment-service] Payment intent 24f4def9 created
+2026-11-28 08:01:47.361 INFO  [checkout-service] Order 1c8830a8 validated
+2026-11-28 08:01:47.556 INFO  [payment-service] Payment intent 66114334 created
+2026-11-28 08:01:47.978 INFO  [payment-service] Payment intent c415284e created
+2026-11-28 08:01:48.194 INFO  [api-gateway] GET /api/v1/cart 200 120ms
+2026-11-28 08:01:48.473 INFO  [inventory-service] Stock check sku-449 ok
+2026-11-28 08:01:48.953 DEBUG [auth-service] Token refreshed for session d26f0e28
+2026-11-28 08:01:49.430 INFO  [api-gateway] GET /api/v1/cart 200 53ms
+2026-11-28 08:01:49.702 INFO  [api-gateway] GET /api/v1/products 200 20ms
+2026-11-28 08:01:50.179 INFO  [checkout-service] Order f02f482b validated
+2026-11-28 08:01:50.613 DEBUG [auth-service] Token refreshed for session a7f24ea7
+2026-11-28 08:01:50.804 INFO  [payment-service] Payment intent 23a9e34b created
+2026-11-28 08:01:51.265 INFO  [api-gateway] GET /api/v1/cart 200 113ms
+2026-11-28 08:01:51.647 DEBUG [auth-service] Token refreshed for session acd5b8e0
+2026-11-28 08:01:51.996 INFO  [inventory-service] Stock check sku-869 ok
+2026-11-28 08:01:52.449 INFO  [search-service] Query served in 70ms (hits=551)
+2026-11-28 08:01:52.816 INFO  [api-gateway] GET /api/v1/products 200 17ms
+2026-11-28 08:01:53.230 INFO  [inventory-service] Stock check sku-925 ok
+2026-11-28 08:01:53.415 INFO  [inventory-service] Stock check sku-488 ok
+2026-11-28 08:01:53.884 INFO  [api-gateway] GET /api/v1/cart 200 31ms
+2026-11-28 08:01:54.380 INFO  [payment-service] Payment intent f2fef5cc created
+2026-11-28 08:01:54.823 INFO  [payment-service] Payment intent c5978800 created
+2026-11-28 08:01:55.264 INFO  [api-gateway] GET /api/v1/cart 200 167ms
+2026-11-28 08:01:55.512 INFO  [payment-service] Payment intent 843cfa0f created
+2026-11-28 08:01:55.801 INFO  [api-gateway] GET /api/v1/cart 200 131ms
+2026-11-28 08:01:56.298 INFO  [api-gateway] GET /api/v1/cart 200 138ms
+2026-11-28 08:01:56.552 INFO  [payment-service] Payment intent 22636b0b created
+2026-11-28 08:01:56.838 INFO  [api-gateway] GET /api/v1/products 200 130ms
+2026-11-28 08:01:57.052 INFO  [api-gateway] GET /api/v1/products 200 27ms
+2026-11-28 08:01:57.443 INFO  [api-gateway] GET /api/v1/products 200 164ms
+2026-11-28 08:01:57.907 INFO  [api-gateway] GET /api/v1/cart 200 39ms
+2026-11-28 08:01:58.400 DEBUG [auth-service] Token refreshed for session e9b4c599
+2026-11-28 08:01:58.650 DEBUG [auth-service] Token refreshed for session 510ed421
+2026-11-28 08:01:59.072 DEBUG [auth-service] Token refreshed for session f4d97b07
+2026-11-28 08:01:59.340 DEBUG [auth-service] Token refreshed for session d203a05f
+2026-11-28 08:01:59.804 DEBUG [auth-service] Token refreshed for session a8515772
+2026-11-28 08:01:59.970 INFO  [checkout-service] Order 42f478c8 validated
+2026-11-28 08:02:00.266 INFO  [api-gateway] GET /api/v1/products 200 168ms
+2026-11-28 08:02:00.586 INFO  [inventory-service] Stock check sku-166 ok
+2026-11-28 08:02:00.928 INFO  [api-gateway] GET /api/v1/cart 200 40ms
+2026-11-28 08:02:01.418 INFO  [checkout-service] Order 3d988cf6 validated
+2026-11-28 08:02:01.606 INFO  [checkout-service] Order c45068b5 validated
+2026-11-28 08:02:01.975 DEBUG [auth-service] Token refreshed for session ba26e8ce
+2026-11-28 08:02:02.275 INFO  [payment-service] Payment intent d23f8060 created
+2026-11-28 08:02:02.644 INFO  [api-gateway] GET /api/v1/cart 200 177ms
+2026-11-28 08:02:02.959 INFO  [search-service] Query served in 70ms (hits=311)
+2026-11-28 08:02:03.248 INFO  [api-gateway] GET /api/v1/products 200 64ms
+2026-11-28 08:02:03.503 INFO  [api-gateway] GET /api/v1/cart 200 14ms
+2026-11-28 08:02:03.804 INFO  [inventory-service] Stock check sku-983 ok
+2026-11-28 08:02:04.149 INFO  [search-service] Query served in 33ms (hits=993)
+2026-11-28 08:02:04.597 INFO  [payment-service] Payment intent afff738f created
+2026-11-28 08:02:04.816 INFO  [inventory-service] Stock check sku-874 ok
+2026-11-28 08:02:05.197 DEBUG [auth-service] Token refreshed for session ba2d396e
+2026-11-28 08:02:05.533 INFO  [api-gateway] GET /api/v1/products 200 140ms
+2026-11-28 08:02:05.752 INFO  [inventory-service] Stock check sku-525 ok
+2026-11-28 08:02:05.943 DEBUG [auth-service] Token refreshed for session 1ea373fd
+2026-11-28 08:02:06.401 INFO  [api-gateway] GET /api/v1/cart 200 111ms
+2026-11-28 08:02:06.701 INFO  [api-gateway] GET /api/v1/products 200 47ms
+2026-11-28 08:02:07.003 INFO  [checkout-service] Order dc6675ec validated
+2026-11-28 08:02:07.441 INFO  [search-service] Query served in 74ms (hits=98)
+2026-11-28 08:02:07.828 INFO  [inventory-service] Stock check sku-219 ok
+2026-11-28 08:02:08.188 INFO  [api-gateway] GET /api/v1/products 200 169ms
+2026-11-28 08:02:08.415 INFO  [inventory-service] Stock check sku-344 ok
+2026-11-28 08:02:08.654 DEBUG [auth-service] Token refreshed for session 04640cb1
+2026-11-28 08:02:09.065 INFO  [payment-service] Payment intent e9317046 created
+2026-11-28 08:02:09.364 INFO  [api-gateway] GET /api/v1/cart 200 45ms
+2026-11-28 08:02:09.561 INFO  [search-service] Query served in 158ms (hits=839)
+2026-11-28 08:02:10.020 INFO  [inventory-service] Stock check sku-383 ok
+2026-11-28 08:02:10.429 INFO  [api-gateway] GET /api/v1/products 200 157ms
+2026-11-28 08:02:10.854 INFO  [search-service] Query served in 80ms (hits=623)
+2026-11-28 08:02:11.124 DEBUG [auth-service] Token refreshed for session 21d2dd57
+2026-11-28 08:02:11.390 INFO  [api-gateway] GET /api/v1/products 200 132ms
+2026-11-28 08:02:11.780 INFO  [checkout-service] Order 5db934a7 validated
+2026-11-28 08:02:12.028 INFO  [payment-service] Payment intent af2ea6e7 created
+2026-11-28 08:02:12.211 INFO  [search-service] Query served in 145ms (hits=870)
+2026-11-28 08:02:12.665 INFO  [checkout-service] Order 5d1e78d9 validated
+2026-11-28 08:02:13.138 INFO  [payment-service] Payment intent 91e1c6fb created
+2026-11-28 08:02:13.373 INFO  [search-service] Query served in 129ms (hits=908)
+2026-11-28 08:02:13.869 INFO  [search-service] Query served in 87ms (hits=271)
+2026-11-28 08:02:14.270 INFO  [search-service] Query served in 122ms (hits=807)
+2026-11-28 08:02:14.469 INFO  [api-gateway] GET /api/v1/products 200 143ms
+2026-11-28 08:02:14.861 INFO  [checkout-service] Order dc4dacae validated
+2026-11-28 08:02:15.107 INFO  [checkout-service] Order 3af7cd0c validated
+2026-11-28 08:02:15.295 INFO  [search-service] Query served in 67ms (hits=390)
+2026-11-28 08:02:15.479 DEBUG [auth-service] Token refreshed for session 0cc62365
+2026-11-28 08:02:15.750 DEBUG [auth-service] Token refreshed for session 7dfb3951
+2026-11-28 08:02:15.922 INFO  [inventory-service] Stock check sku-80 ok
+2026-11-28 08:02:16.231 INFO  [inventory-service] Stock check sku-774 ok
+2026-11-28 08:02:16.513 INFO  [payment-service] Payment intent 6f9d9f80 created
+2026-11-28 08:02:16.946 DEBUG [auth-service] Token refreshed for session b2109476
+2026-11-28 08:02:17.208 INFO  [search-service] Query served in 99ms (hits=423)
+2026-11-28 08:02:17.578 INFO  [payment-service] Payment intent 78fa4861 created
+2026-11-28 08:02:18.009 INFO  [api-gateway] GET /api/v1/products 200 34ms
+2026-11-28 08:02:18.289 INFO  [search-service] Query served in 160ms (hits=1)
+2026-11-28 08:02:18.483 INFO  [search-service] Query served in 117ms (hits=585)
+2026-11-28 08:02:18.789 INFO  [payment-service] Payment intent eb5b19c5 created
+2026-11-28 08:02:19.217 INFO  [checkout-service] Order c6dcf381 validated
+2026-11-28 08:02:19.656 INFO  [api-gateway] GET /api/v1/cart 200 93ms
+2026-11-28 08:02:20.052 INFO  [inventory-service] Stock check sku-632 ok
+2026-11-28 08:02:20.444 INFO  [api-gateway] GET /api/v1/cart 200 130ms
+2026-11-28 08:02:20.893 INFO  [api-gateway] GET /api/v1/cart 200 47ms
+2026-11-28 08:02:21.239 INFO  [api-gateway] GET /api/v1/cart 200 22ms
+2026-11-28 08:02:21.723 INFO  [api-gateway] GET /api/v1/products 200 175ms
+2026-11-28 08:02:22.120 INFO  [api-gateway] GET /api/v1/cart 200 165ms
+2026-11-28 08:02:22.595 INFO  [payment-service] Payment intent d4d49c42 created
+2026-11-28 08:02:22.809 INFO  [api-gateway] GET /api/v1/products 200 151ms
+2026-11-28 08:02:23.060 INFO  [api-gateway] GET /api/v1/cart 200 110ms
+2026-11-28 08:02:23.505 INFO  [inventory-service] Stock check sku-774 ok
+2026-11-28 08:02:23.915 INFO  [inventory-service] Stock check sku-513 ok
+2026-11-28 08:02:24.263 INFO  [inventory-service] Stock check sku-876 ok
+2026-11-28 08:02:24.650 DEBUG [auth-service] Token refreshed for session c9d0b6dd
+2026-11-28 08:02:25.069 INFO  [search-service] Query served in 171ms (hits=341)
+2026-11-28 08:02:25.408 DEBUG [auth-service] Token refreshed for session eea205db
+2026-11-28 08:02:25.853 INFO  [payment-service] Payment intent 37c96992 created
+2026-11-28 08:02:26.170 INFO  [search-service] Query served in 45ms (hits=862)
+2026-11-28 08:02:26.375 INFO  [checkout-service] Order 12c152f9 validated
+2026-11-28 08:02:26.611 INFO  [search-service] Query served in 128ms (hits=390)
+2026-11-28 08:02:27.036 DEBUG [auth-service] Token refreshed for session 1013eea7
+2026-11-28 08:02:27.452 INFO  [api-gateway] GET /api/v1/cart 200 52ms
+2026-11-28 08:02:27.944 INFO  [api-gateway] GET /api/v1/cart 200 72ms
+2026-11-28 08:02:28.314 INFO  [payment-service] Payment intent ded74b15 created
+2026-11-28 08:02:28.609 INFO  [api-gateway] GET /api/v1/cart 200 127ms
+2026-11-28 08:02:28.983 INFO  [search-service] Query served in 163ms (hits=50)
+2026-11-28 08:02:29.349 INFO  [payment-service] Payment intent 60f48638 created
+2026-11-28 08:02:29.559 INFO  [api-gateway] GET /api/v1/products 200 115ms
+2026-11-28 08:02:30.005 INFO  [api-gateway] GET /api/v1/products 200 59ms
+2026-11-28 08:02:30.367 DEBUG [auth-service] Token refreshed for session c9074b2b
+2026-11-28 08:02:30.758 INFO  [api-gateway] GET /api/v1/cart 200 93ms
+2026-11-28 08:02:30.980 INFO  [inventory-service] Stock check sku-701 ok
+2026-11-28 08:02:31.350 INFO  [checkout-service] Order 86ffe9b3 validated
+2026-11-28 08:02:31.750 INFO  [inventory-service] Stock check sku-543 ok
+2026-11-28 08:02:31.962 INFO  [inventory-service] Stock check sku-204 ok
+2026-11-28 08:02:32.368 INFO  [inventory-service] Stock check sku-306 ok
+2026-11-28 08:02:32.691 INFO  [inventory-service] Stock check sku-864 ok
+2026-11-28 08:02:33.112 INFO  [checkout-service] Order d3d65a92 validated
+2026-11-28 08:02:33.306 INFO  [inventory-service] Stock check sku-316 ok
+2026-11-28 08:02:33.684 INFO  [search-service] Query served in 40ms (hits=114)
+2026-11-28 08:02:33.973 INFO  [checkout-service] Order 89d63568 validated
+2026-11-28 08:02:34.426 DEBUG [auth-service] Token refreshed for session f631df14
+2026-11-28 08:02:34.755 INFO  [api-gateway] GET /api/v1/cart 200 142ms
+2026-11-28 08:02:34.985 DEBUG [auth-service] Token refreshed for session c18ab51a
+2026-11-28 08:02:35.184 INFO  [api-gateway] GET /api/v1/cart 200 103ms
+2026-11-28 08:02:35.503 DEBUG [auth-service] Token refreshed for session 34a55474
+2026-11-28 08:02:35.692 INFO  [inventory-service] Stock check sku-859 ok
+2026-11-28 08:02:36.123 INFO  [payment-service] Payment intent 344fa13f created
+2026-11-28 08:02:36.489 INFO  [payment-service] Payment intent dcdf14d8 created
+2026-11-28 08:02:36.664 DEBUG [auth-service] Token refreshed for session 2f824693
+2026-11-28 08:02:36.998 INFO  [checkout-service] Order e4431e95 validated
+2026-11-28 08:02:37.182 INFO  [api-gateway] GET /api/v1/products 200 142ms
+2026-11-28 08:02:37.550 INFO  [search-service] Query served in 18ms (hits=995)
+2026-11-28 08:02:37.747 INFO  [api-gateway] GET /api/v1/products 200 37ms
+2026-11-28 08:02:38.054 INFO  [inventory-service] Stock check sku-837 ok
+2026-11-28 08:02:38.494 INFO  [api-gateway] GET /api/v1/products 200 80ms
+2026-11-28 08:02:38.723 INFO  [search-service] Query served in 166ms (hits=550)
+2026-11-28 08:02:38.977 INFO  [api-gateway] GET /api/v1/cart 200 163ms
+2026-11-28 08:02:39.223 DEBUG [auth-service] Token refreshed for session f9fe8336
+2026-11-28 08:02:39.588 INFO  [payment-service] Payment intent 7e3dd5c9 created
+2026-11-28 08:02:39.919 INFO  [checkout-service] Order 9389d482 validated
+2026-11-28 08:02:40.279 INFO  [payment-service] Payment intent e5674f80 created
+2026-11-28 08:02:40.609 INFO  [payment-service] Payment intent d23545ff created
+2026-11-28 08:02:41.088 INFO  [api-gateway] GET /api/v1/products 200 74ms
+2026-11-28 08:02:41.546 DEBUG [auth-service] Token refreshed for session 83f69079
+2026-11-28 08:02:41.970 INFO  [payment-service] Payment intent 03214774 created
+2026-11-28 08:02:42.391 INFO  [payment-service] Payment intent ab7a8243 created
+2026-11-28 08:02:42.680 INFO  [inventory-service] Stock check sku-232 ok
+2026-11-28 08:02:43.042 DEBUG [auth-service] Token refreshed for session 31b4d3e0
+2026-11-28 08:02:43.475 INFO  [inventory-service] Stock check sku-61 ok
+2026-11-28 08:02:43.972 DEBUG [auth-service] Token refreshed for session 90387994
+2026-11-28 08:02:44.375 DEBUG [auth-service] Token refreshed for session 401888f6
+2026-11-28 08:02:44.594 INFO  [search-service] Query served in 145ms (hits=867)
+2026-11-28 08:02:44.909 INFO  [payment-service] Payment intent 6dc766e8 created
+2026-11-28 08:02:45.321 INFO  [inventory-service] Stock check sku-720 ok
+2026-11-28 08:02:45.705 INFO  [api-gateway] GET /api/v1/products 200 75ms
+2026-11-28 08:02:45.959 INFO  [payment-service] Payment intent 6c5a0fc8 created
+2026-11-28 08:02:46.333 DEBUG [auth-service] Token refreshed for session cbf2c146
+2026-11-28 08:02:46.726 INFO  [checkout-service] Order 7145990f validated
+2026-11-28 08:02:47.050 INFO  [api-gateway] GET /api/v1/products 200 114ms
+2026-11-28 08:02:47.256 INFO  [checkout-service] Order 3b9684ef validated
+2026-11-28 08:02:47.525 INFO  [checkout-service] Order 296c4c77 validated
+2026-11-28 08:02:47.827 DEBUG [auth-service] Token refreshed for session 30849631
+2026-11-28 08:02:48.225 INFO  [checkout-service] Order a4c01d24 validated
+2026-11-28 08:02:48.585 INFO  [api-gateway] GET /api/v1/products 200 14ms
+2026-11-28 08:02:48.989 INFO  [payment-service] Payment intent 52d31539 created
+2026-11-28 08:02:49.367 INFO  [api-gateway] GET /api/v1/products 200 114ms
+2026-11-28 08:02:49.563 DEBUG [auth-service] Token refreshed for session aaafbbda
+2026-11-28 08:02:49.887 INFO  [checkout-service] Order e3b3513b validated
+2026-11-28 08:02:50.059 INFO  [search-service] Query served in 86ms (hits=27)
+2026-11-28 08:02:50.509 DEBUG [auth-service] Token refreshed for session 85784928
+2026-11-28 08:02:50.867 INFO  [checkout-service] Order 622bf1a1 validated
+2026-11-28 08:02:51.174 INFO  [checkout-service] Order 08f36ec4 validated
+2026-11-28 08:02:51.535 INFO  [payment-service] Payment intent 89a1df20 created
+2026-11-28 08:02:51.798 INFO  [api-gateway] GET /api/v1/cart 200 53ms
+2026-11-28 08:02:52.041 INFO  [inventory-service] Stock check sku-923 ok
+2026-11-28 08:02:52.374 INFO  [inventory-service] Stock check sku-810 ok
+2026-11-28 08:02:52.722 INFO  [api-gateway] GET /api/v1/products 200 33ms
+2026-11-28 08:02:52.905 INFO  [search-service] Query served in 180ms (hits=203)
+2026-11-28 08:02:53.208 INFO  [payment-service] Payment intent 677f300e created
+2026-11-28 08:02:53.421 INFO  [api-gateway] GET /api/v1/cart 200 173ms
+2026-11-28 08:02:53.797 INFO  [inventory-service] Stock check sku-343 ok
+2026-11-28 08:02:54.057 DEBUG [auth-service] Token refreshed for session c380975a
+2026-11-28 08:02:54.377 INFO  [search-service] Query served in 38ms (hits=149)
+2026-11-28 08:02:54.826 INFO  [inventory-service] Stock check sku-765 ok
+2026-11-28 08:02:55.294 INFO  [api-gateway] GET /api/v1/products 200 103ms
+2026-11-28 08:02:55.548 INFO  [inventory-service] Stock check sku-522 ok
+2026-11-28 08:02:56.011 INFO  [payment-service] Payment intent 825fc29d created
+2026-11-28 08:02:56.256 INFO  [search-service] Query served in 103ms (hits=805)
+2026-11-28 08:02:56.435 INFO  [inventory-service] Stock check sku-652 ok
+2026-11-28 08:02:56.808 INFO  [checkout-service] Order 20542994 validated
+2026-11-28 08:02:57.005 INFO  [api-gateway] GET /api/v1/products 200 22ms
+2026-11-28 08:02:57.483 INFO  [checkout-service] Order b96c6737 validated
+2026-11-28 08:02:57.785 INFO  [search-service] Query served in 96ms (hits=85)
+2026-11-28 08:02:58.165 INFO  [payment-service] Payment intent c8b7564f created
+2026-11-28 08:02:58.546 INFO  [search-service] Query served in 157ms (hits=709)
+2026-11-28 08:02:58.979 INFO  [payment-service] Payment intent f8aab7cb created
+2026-11-28 08:02:59.418 INFO  [api-gateway] GET /api/v1/cart 200 107ms
+2026-11-28 08:02:59.891 DEBUG [auth-service] Token refreshed for session bf97344c
+2026-11-28 08:03:00.301 INFO  [api-gateway] GET /api/v1/products 200 174ms
+2026-11-28 08:03:00.555 INFO  [checkout-service] Order b81a971c validated
+2026-11-28 08:03:01.013 INFO  [checkout-service] Order 6f9f32b2 validated
+2026-11-28 08:03:01.187 INFO  [inventory-service] Stock check sku-864 ok
+2026-11-28 08:03:01.558 INFO  [search-service] Query served in 159ms (hits=939)
+2026-11-28 08:03:01.896 INFO  [search-service] Query served in 161ms (hits=765)
+2026-11-28 08:03:02.100 DEBUG [auth-service] Token refreshed for session 567b6d50
+2026-11-28 08:03:02.292 INFO  [api-gateway] GET /api/v1/cart 200 170ms
+2026-11-28 08:03:02.746 INFO  [checkout-service] Order e2148416 validated
+2026-11-28 08:03:03.136 INFO  [search-service] Query served in 164ms (hits=986)
+2026-11-28 08:03:03.359 INFO  [api-gateway] GET /api/v1/products 200 42ms
+2026-11-28 08:03:03.710 INFO  [search-service] Query served in 177ms (hits=199)
+2026-11-28 08:03:04.157 INFO  [search-service] Query served in 164ms (hits=520)
+2026-11-28 08:03:04.597 INFO  [api-gateway] GET /api/v1/products 200 56ms
+2026-11-28 08:03:04.857 DEBUG [auth-service] Token refreshed for session 6c94e866
+2026-11-28 08:03:05.172 INFO  [inventory-service] Stock check sku-472 ok
+2026-11-28 08:03:05.422 INFO  [checkout-service] Order 5b91480c validated
+2026-11-28 08:03:05.774 INFO  [inventory-service] Stock check sku-923 ok
+2026-11-28 08:03:06.216 INFO  [api-gateway] GET /api/v1/cart 200 15ms
+2026-11-28 08:03:06.684 INFO  [payment-service] Payment intent 3f933284 created
+2026-11-28 08:03:07.015 DEBUG [auth-service] Token refreshed for session f8bdf3da
+2026-11-28 08:03:07.398 INFO  [api-gateway] GET /api/v1/products 200 138ms
+2026-11-28 08:03:07.785 DEBUG [auth-service] Token refreshed for session 879d4096
+2026-11-28 08:03:08.236 DEBUG [auth-service] Token refreshed for session ec6ae679
+2026-11-28 08:03:08.682 INFO  [payment-service] Payment intent 366c8ad5 created
+2026-11-28 08:03:09.061 INFO  [search-service] Query served in 154ms (hits=76)
+2026-11-28 08:03:09.332 INFO  [api-gateway] GET /api/v1/products 200 45ms
+2026-11-28 08:03:09.784 INFO  [api-gateway] GET /api/v1/products 200 35ms
+2026-11-28 08:03:10.188 INFO  [payment-service] Payment intent 2c2f85d9 created
+2026-11-28 08:03:10.371 INFO  [search-service] Query served in 47ms (hits=228)
+2026-11-28 08:03:10.657 INFO  [api-gateway] GET /api/v1/products 200 161ms
+2026-11-28 08:03:11.136 INFO  [inventory-service] Stock check sku-735 ok
+2026-11-28 08:03:11.558 INFO  [api-gateway] GET /api/v1/products 200 29ms
+2026-11-28 08:03:12.033 INFO  [api-gateway] GET /api/v1/cart 200 41ms
+2026-11-28 08:03:12.319 INFO  [payment-service] Payment intent c4f441e1 created
+2026-11-28 08:03:12.494 INFO  [payment-service] Payment intent da17ca57 created
+2026-11-28 08:03:12.989 INFO  [search-service] Query served in 91ms (hits=323)
+2026-11-28 08:03:13.423 INFO  [payment-service] Payment intent 0d2e7901 created
+2026-11-28 08:03:13.847 INFO  [checkout-service] Order 76d88684 validated
+2026-11-28 08:03:14.158 INFO  [inventory-service] Stock check sku-470 ok
+2026-11-28 08:03:14.370 INFO  [api-gateway] GET /api/v1/cart 200 78ms
+2026-11-28 08:03:14.547 INFO  [payment-service] Payment intent c86e0ce5 created
+2026-11-28 08:03:14.900 INFO  [inventory-service] Stock check sku-913 ok
+2026-11-28 08:03:15.379 INFO  [api-gateway] GET /api/v1/cart 200 156ms
+2026-11-28 08:03:15.752 INFO  [search-service] Query served in 49ms (hits=158)
+2026-11-28 08:03:16.074 INFO  [inventory-service] Stock check sku-72 ok
+2026-11-28 08:03:16.491 INFO  [api-gateway] GET /api/v1/products 200 179ms
+2026-11-28 08:03:16.860 INFO  [api-gateway] GET /api/v1/products 200 54ms
+2026-11-28 08:03:17.300 INFO  [inventory-service] Stock check sku-234 ok
+2026-11-28 08:03:17.776 INFO  [checkout-service] Order fb9c97cc validated
+2026-11-28 08:03:18.083 INFO  [api-gateway] GET /api/v1/cart 200 78ms
+2026-11-28 08:03:18.365 INFO  [search-service] Query served in 106ms (hits=86)
+2026-11-28 08:03:18.597 INFO  [api-gateway] GET /api/v1/cart 200 138ms
+2026-11-28 08:03:18.975 INFO  [api-gateway] GET /api/v1/cart 200 159ms
+2026-11-28 08:03:19.227 INFO  [api-gateway] GET /api/v1/products 200 119ms
+2026-11-28 08:03:19.433 INFO  [search-service] Query served in 75ms (hits=393)
+2026-11-28 08:03:19.838 INFO  [api-gateway] GET /api/v1/cart 200 25ms
+2026-11-28 08:03:20.264 INFO  [search-service] Query served in 129ms (hits=179)
+2026-11-28 08:03:20.519 INFO  [api-gateway] GET /api/v1/products 200 139ms
+2026-11-28 08:03:20.773 DEBUG [auth-service] Token refreshed for session bacfda21
+2026-11-28 08:03:20.996 INFO  [api-gateway] GET /api/v1/cart 200 146ms
+2026-11-28 08:03:21.458 INFO  [checkout-service] Order 1cfa1fdb validated
+2026-11-28 08:03:21.705 INFO  [payment-service] Payment intent e5d99102 created
+2026-11-28 08:03:21.981 INFO  [api-gateway] GET /api/v1/cart 200 47ms
+2026-11-28 08:03:22.262 INFO  [inventory-service] Stock check sku-629 ok
+2026-11-28 08:03:22.760 INFO  [payment-service] Payment intent 239a9064 created
+2026-11-28 08:03:23.178 INFO  [checkout-service] Order ead907a5 validated
+2026-11-28 08:03:23.368 INFO  [api-gateway] GET /api/v1/products 200 166ms
+2026-11-28 08:03:23.554 DEBUG [auth-service] Token refreshed for session f805f0ac
+2026-11-28 08:03:23.835 INFO  [inventory-service] Stock check sku-531 ok
+2026-11-28 08:03:24.217 INFO  [api-gateway] GET /api/v1/products 200 42ms
+2026-11-28 08:03:24.502 INFO  [inventory-service] Stock check sku-63 ok
+2026-11-28 08:03:24.806 INFO  [payment-service] Payment intent 0ef64067 created
+2026-11-28 08:03:25.197 INFO  [inventory-service] Stock check sku-804 ok
+2026-11-28 08:03:25.466 INFO  [api-gateway] GET /api/v1/products 200 28ms
+2026-11-28 08:03:25.890 INFO  [payment-service] Payment intent 4db2de44 created
+2026-11-28 08:03:26.090 INFO  [api-gateway] GET /api/v1/cart 200 26ms
+2026-11-28 08:03:26.311 INFO  [payment-service] Payment intent 7f89dc56 created
+2026-11-28 08:03:26.671 INFO  [checkout-service] Order 92a91e0c validated
+2026-11-28 08:03:26.871 INFO  [api-gateway] GET /api/v1/products 200 65ms
+2026-11-28 08:03:27.303 INFO  [payment-service] Payment intent 925b5a70 created
+2026-11-28 08:03:27.650 DEBUG [auth-service] Token refreshed for session 6f7cec98
+2026-11-28 08:03:27.912 INFO  [search-service] Query served in 47ms (hits=220)
+2026-11-28 08:03:28.388 INFO  [payment-service] Payment intent d2c4ab13 created
+2026-11-28 08:03:28.870 INFO  [search-service] Query served in 39ms (hits=990)
+2026-11-28 08:03:29.260 INFO  [checkout-service] Order 99ed5c60 validated
+2026-11-28 08:03:29.463 INFO  [api-gateway] GET /api/v1/products 200 118ms
+2026-11-28 08:03:29.839 INFO  [payment-service] Payment intent 88d0b28b created
+2026-11-28 08:03:30.114 DEBUG [auth-service] Token refreshed for session fde82bd4
+2026-11-28 08:03:30.551 INFO  [api-gateway] GET /api/v1/products 200 89ms
+2026-11-28 08:03:30.892 DEBUG [auth-service] Token refreshed for session e1bba374
+2026-11-28 08:03:31.278 INFO  [search-service] Query served in 111ms (hits=617)
+2026-11-28 08:03:31.450 INFO  [search-service] Query served in 106ms (hits=170)
+2026-11-28 08:03:31.621 INFO  [api-gateway] GET /api/v1/cart 200 157ms
+2026-11-28 08:03:31.874 INFO  [inventory-service] Stock check sku-652 ok
+2026-11-28 08:03:32.222 INFO  [api-gateway] GET /api/v1/products 200 148ms
+2026-11-28 08:03:32.574 DEBUG [auth-service] Token refreshed for session ee94e967
+2026-11-28 08:03:32.788 INFO  [inventory-service] Stock check sku-616 ok
+2026-11-28 08:03:33.044 INFO  [inventory-service] Stock check sku-622 ok
+2026-11-28 08:03:33.487 INFO  [inventory-service] Stock check sku-997 ok
+2026-11-28 08:03:33.736 INFO  [payment-service] Payment intent 5137b526 created
+2026-11-28 08:03:33.955 INFO  [api-gateway] GET /api/v1/products 200 74ms
+2026-11-28 08:03:34.228 INFO  [search-service] Query served in 56ms (hits=171)
+2026-11-28 08:03:34.474 INFO  [api-gateway] GET /api/v1/products 200 125ms
+2026-11-28 08:03:34.848 INFO  [payment-service] Payment intent 7f62c321 created
+2026-11-28 08:03:35.254 INFO  [inventory-service] Stock check sku-751 ok
+2026-11-28 08:03:35.605 INFO  [api-gateway] GET /api/v1/cart 200 158ms
+2026-11-28 08:03:36.034 INFO  [inventory-service] Stock check sku-959 ok
+2026-11-28 08:03:36.333 INFO  [payment-service] Payment intent 4a914554 created
+2026-11-28 08:03:36.809 INFO  [payment-service] Payment intent d9fcc72a created
+2026-11-28 08:03:37.113 INFO  [payment-service] Payment intent e0e3a4c3 created
+2026-11-28 08:03:37.296 INFO  [payment-service] Payment intent 01ccaa73 created
+2026-11-28 08:03:37.605 INFO  [payment-service] Payment intent 65a7457e created
+2026-11-28 08:03:37.808 INFO  [api-gateway] GET /api/v1/products 200 89ms
+2026-11-28 08:03:38.072 INFO  [search-service] Query served in 154ms (hits=243)
+2026-11-28 08:03:38.517 INFO  [inventory-service] Stock check sku-688 ok
+2026-11-28 08:03:38.788 INFO  [search-service] Query served in 126ms (hits=339)
+2026-11-28 08:03:39.078 INFO  [api-gateway] GET /api/v1/products 200 123ms
+2026-11-28 08:03:39.421 INFO  [checkout-service] Order 2d5d77b3 validated
+2026-11-28 08:03:39.680 DEBUG [auth-service] Token refreshed for session e5fb32ac
+2026-11-28 08:03:40.136 DEBUG [auth-service] Token refreshed for session efbf106f
+2026-11-28 08:03:40.379 INFO  [checkout-service] Order ecb83aef validated
+2026-11-28 08:03:40.602 DEBUG [auth-service] Token refreshed for session 6dba431f
+2026-11-28 08:03:41.017 INFO  [checkout-service] Order abb985d0 validated
+2026-11-28 08:03:41.380 INFO  [checkout-service] Order df81e889 validated
+2026-11-28 08:03:41.661 INFO  [search-service] Query served in 110ms (hits=716)
+2026-11-28 08:03:41.837 INFO  [api-gateway] GET /api/v1/cart 200 76ms
+2026-11-28 08:03:42.139 DEBUG [auth-service] Token refreshed for session dc0edbef
+2026-11-28 08:03:42.358 INFO  [api-gateway] GET /api/v1/cart 200 36ms
+2026-11-28 08:03:42.617 INFO  [payment-service] Payment intent 110e69f8 created
+2026-11-28 08:03:42.872 INFO  [payment-service] Payment intent c7bba3f9 created
+2026-11-28 08:03:43.337 DEBUG [auth-service] Token refreshed for session 3dcbc1c2
+2026-11-28 08:03:43.707 DEBUG [auth-service] Token refreshed for session 3d1b54db
+2026-11-28 08:03:44.143 INFO  [payment-service] Payment intent 46547a73 created
+2026-11-28 08:03:44.312 INFO  [checkout-service] Order 5de6df99 validated
+2026-11-28 08:03:44.734 INFO  [search-service] Query served in 127ms (hits=108)
+2026-11-28 08:03:44.938 DEBUG [auth-service] Token refreshed for session 68021a8f
+2026-11-28 08:03:45.257 INFO  [checkout-service] Order 29821888 validated
+2026-11-28 08:03:45.592 INFO  [search-service] Query served in 120ms (hits=706)
+2026-11-28 08:03:45.892 INFO  [search-service] Query served in 128ms (hits=987)
+2026-11-28 08:03:46.359 INFO  [api-gateway] GET /api/v1/cart 200 135ms
+2026-11-28 08:03:46.710 INFO  [payment-service] Payment intent b9728f90 created
+2026-11-28 08:03:46.993 INFO  [inventory-service] Stock check sku-946 ok
+2026-11-28 08:03:47.476 INFO  [inventory-service] Stock check sku-163 ok
+2026-11-28 08:03:47.759 INFO  [checkout-service] Order b0f15c3d validated
+2026-11-28 08:03:48.217 INFO  [search-service] Query served in 79ms (hits=707)
+2026-11-28 08:03:48.662 INFO  [search-service] Query served in 160ms (hits=435)
+2026-11-28 08:03:48.847 INFO  [api-gateway] GET /api/v1/products 200 30ms
+2026-11-28 08:03:49.182 INFO  [inventory-service] Stock check sku-904 ok
+2026-11-28 08:03:49.668 INFO  [api-gateway] GET /api/v1/cart 200 26ms
+2026-11-28 08:03:49.859 INFO  [api-gateway] GET /api/v1/cart 200 17ms
+2026-11-28 08:03:50.235 INFO  [checkout-service] Order 53568b55 validated
+2026-11-28 08:03:50.637 INFO  [checkout-service] Order 1c287063 validated
+2026-11-28 08:03:50.871 INFO  [payment-service] Payment intent d2706e22 created
+2026-11-28 08:03:51.239 INFO  [inventory-service] Stock check sku-710 ok
+2026-11-28 08:03:51.487 INFO  [payment-service] Payment intent e297d775 created
+2026-11-28 08:03:51.793 DEBUG [auth-service] Token refreshed for session dc6382c5
+2026-11-28 08:03:52.077 INFO  [api-gateway] GET /api/v1/cart 200 119ms
+2026-11-28 08:03:52.253 INFO  [api-gateway] GET /api/v1/products 200 147ms
+2026-11-28 08:03:52.461 INFO  [api-gateway] GET /api/v1/cart 200 147ms
+2026-11-28 08:03:52.707 INFO  [search-service] Query served in 134ms (hits=63)
+2026-11-28 08:03:53.048 INFO  [inventory-service] Stock check sku-975 ok
+2026-11-28 08:03:53.462 INFO  [inventory-service] Stock check sku-287 ok
+2026-11-28 08:03:53.726 INFO  [checkout-service] Order 8207053d validated
+2026-11-28 08:03:54.137 INFO  [checkout-service] Order 3998f250 validated
+2026-11-28 08:03:54.518 INFO  [api-gateway] GET /api/v1/cart 200 32ms
+2026-11-28 08:03:54.779 DEBUG [auth-service] Token refreshed for session 91b78729
+2026-11-28 08:03:55.029 INFO  [inventory-service] Stock check sku-77 ok
+2026-11-28 08:03:55.397 INFO  [search-service] Query served in 175ms (hits=92)
+2026-11-28 08:03:55.697 INFO  [api-gateway] GET /api/v1/cart 200 147ms
+2026-11-28 08:03:56.033 INFO  [search-service] Query served in 63ms (hits=525)
+2026-11-28 08:03:56.287 DEBUG [auth-service] Token refreshed for session 8a336861
+2026-11-28 08:03:56.706 INFO  [inventory-service] Stock check sku-346 ok
+2026-11-28 08:03:57.206 INFO  [api-gateway] GET /api/v1/products 200 46ms
+2026-11-28 08:03:57.562 INFO  [checkout-service] Order 2a9efbd6 validated
+2026-11-28 08:03:57.998 INFO  [api-gateway] GET /api/v1/products 200 112ms
+2026-11-28 08:03:58.343 INFO  [api-gateway] GET /api/v1/products 200 117ms
+2026-11-28 08:03:58.799 INFO  [inventory-service] Stock check sku-430 ok
+2026-11-28 08:03:59.172 DEBUG [auth-service] Token refreshed for session 65db1557
+2026-11-28 08:03:59.609 INFO  [api-gateway] GET /api/v1/products 200 91ms
+2026-11-28 08:03:59.892 INFO  [inventory-service] Stock check sku-23 ok
+2026-11-28 08:04:00.343 INFO  [migration-runner] Migration 2026_11_28_001_rebuild_orders_table applied (dropped and recreated orders table)
+2026-11-28 08:04:10.861 INFO  [inventory-service] Stock check sku-212 ok
+2026-11-28 08:04:10.861 WARN  [postgres] duration: 9924 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:10.861 WARN  [api-gateway] GET /api/v1/orders/history latency 13388ms exceeded 3000ms SLO
+2026-11-28 08:04:10.861 ERROR [api-gateway] GET /api/v1/orders/history 504 Gateway Timeout
+2026-11-28 08:04:11.375 INFO  [inventory-service] Stock check sku-819 ok
+2026-11-28 08:04:11.375 WARN  [postgres] duration: 9980 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:11.375 WARN  [api-gateway] GET /api/v1/orders/history latency 10604ms exceeded 3000ms SLO
+2026-11-28 08:04:11.375 ERROR [api-gateway] GET /api/v1/orders/history 504 Gateway Timeout
+2026-11-28 08:04:11.928 INFO  [api-gateway] GET /api/v1/cart 200 107ms
+2026-11-28 08:04:11.928 WARN  [postgres] duration: 9779 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:11.928 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:04:11.928 ERROR [api-gateway] GET /api/v1/orders/history 504 Gateway Timeout
+2026-11-28 08:04:12.549 INFO  [checkout-service] Order dd320686 validated
+2026-11-28 08:04:13.403 INFO  [api-gateway] GET /api/v1/products 200 33ms
+2026-11-28 08:04:13.403 WARN  [postgres] duration: 6811 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:13.403 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:04:13.403 WARN  [api-gateway] GET /api/v1/orders/history latency 7742ms exceeded 3000ms SLO
+2026-11-28 08:04:14.043 INFO  [payment-service] Payment intent c29cf33e created
+2026-11-28 08:04:14.798 INFO  [api-gateway] GET /api/v1/products 200 173ms
+2026-11-28 08:04:14.798 WARN  [postgres] duration: 9893 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:15.538 INFO  [payment-service] Payment intent 6e003109 created
+2026-11-28 08:04:16.171 INFO  [inventory-service] Stock check sku-591 ok
+2026-11-28 08:04:16.817 INFO  [payment-service] Payment intent bbf45907 created
+2026-11-28 08:04:16.817 WARN  [postgres] duration: 11005 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:16.817 WARN  [api-gateway] GET /api/v1/orders/history latency 7336ms exceeded 3000ms SLO
+2026-11-28 08:04:16.817 ERROR [api-gateway] GET /api/v1/orders/history 504 Gateway Timeout
+2026-11-28 08:04:17.258 INFO  [payment-service] Payment intent 96e18876 created
+2026-11-28 08:04:18.029 INFO  [checkout-service] Order b3c0e981 validated
+2026-11-28 08:04:18.029 WARN  [postgres] duration: 4353 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:18.029 WARN  [api-gateway] GET /api/v1/orders/history latency 11904ms exceeded 3000ms SLO
+2026-11-28 08:04:18.928 INFO  [api-gateway] GET /api/v1/cart 200 165ms
+2026-11-28 08:04:19.521 INFO  [checkout-service] Order e871dc5e validated
+2026-11-28 08:04:19.521 WARN  [postgres] duration: 13109 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:19.521 WARN  [api-gateway] GET /api/v1/orders/history latency 14351ms exceeded 3000ms SLO
+2026-11-28 08:04:20.310 INFO  [api-gateway] GET /api/v1/products 200 46ms
+2026-11-28 08:04:21.151 INFO  [api-gateway] GET /api/v1/cart 200 37ms
+2026-11-28 08:04:21.748 INFO  [api-gateway] GET /api/v1/products 200 68ms
+2026-11-28 08:04:22.189 INFO  [inventory-service] Stock check sku-625 ok
+2026-11-28 08:04:23.073 INFO  [payment-service] Payment intent 7586a5e4 created
+2026-11-28 08:04:23.978 INFO  [api-gateway] GET /api/v1/products 200 51ms
+2026-11-28 08:04:24.955 INFO  [payment-service] Payment intent 4ab17401 created
+2026-11-28 08:04:24.955 WARN  [postgres] duration: 14839 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:25.920 INFO  [payment-service] Payment intent c258909d created
+2026-11-28 08:04:25.920 WARN  [postgres] duration: 6471 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:25.920 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:04:26.856 INFO  [inventory-service] Stock check sku-847 ok
+2026-11-28 08:04:26.856 WARN  [postgres] duration: 8410 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:26.856 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:04:26.856 WARN  [api-gateway] GET /api/v1/orders/history latency 15044ms exceeded 3000ms SLO
+2026-11-28 08:04:27.520 DEBUG [auth-service] Token refreshed for session 15f2f9c8
+2026-11-28 08:04:27.520 WARN  [postgres] duration: 4273 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:27.520 WARN  [api-gateway] GET /api/v1/orders/history latency 13766ms exceeded 3000ms SLO
+2026-11-28 08:04:28.130 INFO  [checkout-service] Order c0e754ce validated
+2026-11-28 08:04:29.089 INFO  [payment-service] Payment intent ac6ebd6c created
+2026-11-28 08:04:29.089 WARN  [postgres] duration: 6678 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:29.794 INFO  [checkout-service] Order 82abee5f validated
+2026-11-28 08:04:29.794 WARN  [postgres] duration: 6768 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:29.794 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:04:29.794 WARN  [api-gateway] GET /api/v1/orders/history latency 13354ms exceeded 3000ms SLO
+2026-11-28 08:04:30.234 INFO  [checkout-service] Order c07b9e38 validated
+2026-11-28 08:04:31.027 DEBUG [auth-service] Token refreshed for session 221a0979
+2026-11-28 08:04:31.027 WARN  [postgres] duration: 14058 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:31.703 INFO  [inventory-service] Stock check sku-82 ok
+2026-11-28 08:04:31.703 WARN  [postgres] duration: 8353 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:31.703 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:04:31.703 WARN  [api-gateway] GET /api/v1/orders/history latency 15133ms exceeded 3000ms SLO
+2026-11-28 08:04:32.665 INFO  [inventory-service] Stock check sku-769 ok
+2026-11-28 08:04:32.665 WARN  [postgres] duration: 8404 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:32.665 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:04:33.490 INFO  [payment-service] Payment intent 989f5d40 created
+2026-11-28 08:04:34.201 INFO  [inventory-service] Stock check sku-957 ok
+2026-11-28 08:04:34.201 WARN  [postgres] duration: 10001 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:34.620 INFO  [inventory-service] Stock check sku-238 ok
+2026-11-28 08:04:35.248 INFO  [api-gateway] GET /api/v1/cart 200 122ms
+2026-11-28 08:04:35.943 INFO  [search-service] Query served in 164ms (hits=172)
+2026-11-28 08:04:36.853 INFO  [api-gateway] GET /api/v1/cart 200 123ms
+2026-11-28 08:04:37.379 INFO  [api-gateway] GET /api/v1/products 200 66ms
+2026-11-28 08:04:38.223 INFO  [api-gateway] GET /api/v1/products 200 137ms
+2026-11-28 08:04:39.166 INFO  [payment-service] Payment intent d06a329d created
+2026-11-28 08:04:39.728 INFO  [api-gateway] GET /api/v1/cart 200 47ms
+2026-11-28 08:04:39.728 WARN  [postgres] duration: 11470 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:39.728 ERROR [api-gateway] GET /api/v1/orders/history 504 Gateway Timeout
+2026-11-28 08:04:40.694 INFO  [api-gateway] GET /api/v1/cart 200 86ms
+2026-11-28 08:04:41.610 DEBUG [auth-service] Token refreshed for session 49b38b77
+2026-11-28 08:04:42.110 INFO  [api-gateway] GET /api/v1/cart 200 77ms
+2026-11-28 08:04:43.103 INFO  [payment-service] Payment intent 85d234eb created
+2026-11-28 08:04:43.103 WARN  [postgres] duration: 10531 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:43.103 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:04:43.853 INFO  [search-service] Query served in 58ms (hits=101)
+2026-11-28 08:04:43.853 WARN  [postgres] duration: 4827 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:44.465 INFO  [checkout-service] Order 980de6a7 validated
+2026-11-28 08:04:44.465 WARN  [postgres] duration: 9267 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:44.465 ERROR [api-gateway] GET /api/v1/orders/history 504 Gateway Timeout
+2026-11-28 08:04:45.373 INFO  [api-gateway] GET /api/v1/products 200 114ms
+2026-11-28 08:04:46.237 INFO  [inventory-service] Stock check sku-623 ok
+2026-11-28 08:04:47.221 INFO  [payment-service] Payment intent 30569d6e created
+2026-11-28 08:04:47.819 INFO  [search-service] Query served in 74ms (hits=240)
+2026-11-28 08:04:47.819 WARN  [postgres] duration: 10504 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:47.819 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:04:48.702 DEBUG [auth-service] Token refreshed for session 558870d8
+2026-11-28 08:04:49.472 INFO  [checkout-service] Order 01bbf387 validated
+2026-11-28 08:04:49.472 WARN  [postgres] duration: 13307 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:49.472 WARN  [api-gateway] GET /api/v1/orders/history latency 5698ms exceeded 3000ms SLO
+2026-11-28 08:04:49.924 DEBUG [auth-service] Token refreshed for session c701164e
+2026-11-28 08:04:50.795 INFO  [checkout-service] Order 64dc3f67 validated
+2026-11-28 08:04:50.795 WARN  [postgres] duration: 12783 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:50.795 WARN  [api-gateway] GET /api/v1/orders/history latency 5672ms exceeded 3000ms SLO
+2026-11-28 08:04:50.795 ERROR [api-gateway] GET /api/v1/orders/history 504 Gateway Timeout
+2026-11-28 08:04:51.734 INFO  [search-service] Query served in 158ms (hits=337)
+2026-11-28 08:04:51.734 WARN  [postgres] duration: 6766 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:51.734 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:04:51.734 WARN  [api-gateway] GET /api/v1/orders/history latency 6945ms exceeded 3000ms SLO
+2026-11-28 08:04:52.279 DEBUG [auth-service] Token refreshed for session 666b39dc
+2026-11-28 08:04:53.199 INFO  [api-gateway] GET /api/v1/cart 200 134ms
+2026-11-28 08:04:53.983 INFO  [checkout-service] Order 4298851e validated
+2026-11-28 08:04:53.983 WARN  [postgres] duration: 6148 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:53.983 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:04:53.983 WARN  [api-gateway] GET /api/v1/orders/history latency 15850ms exceeded 3000ms SLO
+2026-11-28 08:04:54.973 INFO  [payment-service] Payment intent bf1fa129 created
+2026-11-28 08:04:55.758 INFO  [inventory-service] Stock check sku-320 ok
+2026-11-28 08:04:56.632 INFO  [inventory-service] Stock check sku-695 ok
+2026-11-28 08:04:57.147 INFO  [payment-service] Payment intent 172a61cc created
+2026-11-28 08:04:57.678 DEBUG [auth-service] Token refreshed for session e5cfa08c
+2026-11-28 08:04:58.621 INFO  [inventory-service] Stock check sku-7 ok
+2026-11-28 08:04:58.621 WARN  [postgres] duration: 12840 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:58.621 WARN  [api-gateway] GET /api/v1/orders/history latency 7874ms exceeded 3000ms SLO
+2026-11-28 08:04:59.169 INFO  [search-service] Query served in 105ms (hits=87)
+2026-11-28 08:04:59.169 WARN  [postgres] duration: 6367 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:04:59.643 INFO  [inventory-service] Stock check sku-120 ok
+2026-11-28 08:05:00.061 INFO  [api-gateway] GET /api/v1/products 200 157ms
+2026-11-28 08:05:00.061 WARN  [postgres] duration: 14938 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:00.595 INFO  [api-gateway] GET /api/v1/products 200 21ms
+2026-11-28 08:05:01.050 DEBUG [auth-service] Token refreshed for session 037cef64
+2026-11-28 08:05:01.050 WARN  [postgres] duration: 10129 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:01.050 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:05:02.003 INFO  [search-service] Query served in 73ms (hits=132)
+2026-11-28 08:05:02.003 WARN  [postgres] duration: 13288 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:02.003 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:05:02.003 WARN  [api-gateway] GET /api/v1/orders/history latency 8449ms exceeded 3000ms SLO
+2026-11-28 08:05:02.738 INFO  [api-gateway] GET /api/v1/products 200 141ms
+2026-11-28 08:05:02.738 WARN  [postgres] duration: 5998 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:02.738 WARN  [api-gateway] GET /api/v1/orders/history latency 13135ms exceeded 3000ms SLO
+2026-11-28 08:05:02.738 ERROR [api-gateway] GET /api/v1/orders/history 504 Gateway Timeout
+2026-11-28 08:05:03.353 INFO  [checkout-service] Order c36a88fc validated
+2026-11-28 08:05:03.353 WARN  [postgres] duration: 7459 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:03.353 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:05:03.353 ERROR [api-gateway] GET /api/v1/orders/history 504 Gateway Timeout
+2026-11-28 08:05:04.098 INFO  [checkout-service] Order 489e45e0 validated
+2026-11-28 08:05:05.012 INFO  [checkout-service] Order f9ee5038 validated
+2026-11-28 08:05:05.012 WARN  [postgres] duration: 6046 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:05.012 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:05:05.012 WARN  [api-gateway] GET /api/v1/orders/history latency 12775ms exceeded 3000ms SLO
+2026-11-28 08:05:05.544 INFO  [checkout-service] Order b6397254 validated
+2026-11-28 08:05:05.544 WARN  [postgres] duration: 13330 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:05.544 WARN  [api-gateway] GET /api/v1/orders/history latency 6443ms exceeded 3000ms SLO
+2026-11-28 08:05:06.442 DEBUG [auth-service] Token refreshed for session f4e6de37
+2026-11-28 08:05:07.381 INFO  [api-gateway] GET /api/v1/products 200 81ms
+2026-11-28 08:05:07.381 WARN  [postgres] duration: 7073 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:07.951 INFO  [checkout-service] Order 4e6cda1a validated
+2026-11-28 08:05:08.760 INFO  [search-service] Query served in 107ms (hits=20)
+2026-11-28 08:05:08.760 WARN  [postgres] duration: 12348 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:09.346 INFO  [payment-service] Payment intent 092db614 created
+2026-11-28 08:05:09.976 INFO  [api-gateway] GET /api/v1/products 200 180ms
+2026-11-28 08:05:09.976 WARN  [postgres] duration: 14266 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:09.976 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:05:10.379 INFO  [inventory-service] Stock check sku-495 ok
+2026-11-28 08:05:11.048 INFO  [api-gateway] GET /api/v1/products 200 98ms
+2026-11-28 08:05:11.713 INFO  [api-gateway] GET /api/v1/products 200 98ms
+2026-11-28 08:05:11.713 WARN  [postgres] duration: 7314 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:11.713 WARN  [api-gateway] GET /api/v1/orders/history latency 9637ms exceeded 3000ms SLO
+2026-11-28 08:05:12.437 INFO  [search-service] Query served in 104ms (hits=813)
+2026-11-28 08:05:12.437 WARN  [postgres] duration: 8287 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:13.129 INFO  [search-service] Query served in 73ms (hits=641)
+2026-11-28 08:05:13.764 DEBUG [auth-service] Token refreshed for session e426e20d
+2026-11-28 08:05:14.365 INFO  [inventory-service] Stock check sku-215 ok
+2026-11-28 08:05:14.365 WARN  [postgres] duration: 5063 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:14.365 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:05:14.365 WARN  [api-gateway] GET /api/v1/orders/history latency 6700ms exceeded 3000ms SLO
+2026-11-28 08:05:15.332 INFO  [search-service] Query served in 161ms (hits=262)
+2026-11-28 08:05:15.332 WARN  [postgres] duration: 14697 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:15.332 WARN  [api-gateway] GET /api/v1/orders/history latency 13942ms exceeded 3000ms SLO
+2026-11-28 08:05:15.332 ERROR [api-gateway] GET /api/v1/orders/history 504 Gateway Timeout
+2026-11-28 08:05:16.051 DEBUG [auth-service] Token refreshed for session 4dd8e457
+2026-11-28 08:05:16.655 INFO  [api-gateway] GET /api/v1/cart 200 130ms
+2026-11-28 08:05:17.426 INFO  [api-gateway] GET /api/v1/products 200 118ms
+2026-11-28 08:05:18.249 INFO  [payment-service] Payment intent af1e8fdf created
+2026-11-28 08:05:18.249 WARN  [postgres] duration: 8795 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:18.249 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:05:18.957 INFO  [checkout-service] Order 24ac0f89 validated
+2026-11-28 08:05:19.854 INFO  [payment-service] Payment intent e307d3c0 created
+2026-11-28 08:05:20.674 INFO  [api-gateway] GET /api/v1/cart 200 129ms
+2026-11-28 08:05:20.674 WARN  [postgres] duration: 9321 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:20.674 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:05:21.345 INFO  [checkout-service] Order 7d33cd01 validated
+2026-11-28 08:05:21.787 INFO  [api-gateway] GET /api/v1/cart 200 87ms
+2026-11-28 08:05:22.715 INFO  [api-gateway] GET /api/v1/products 200 103ms
+2026-11-28 08:05:23.263 DEBUG [auth-service] Token refreshed for session 6b8cd3a0
+2026-11-28 08:05:23.898 DEBUG [auth-service] Token refreshed for session bfa1ebd8
+2026-11-28 08:05:23.898 WARN  [postgres] duration: 6029 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:23.898 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:05:24.758 DEBUG [auth-service] Token refreshed for session 78d361a1
+2026-11-28 08:05:24.758 WARN  [postgres] duration: 11784 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:24.758 WARN  [api-gateway] GET /api/v1/orders/history latency 9010ms exceeded 3000ms SLO
+2026-11-28 08:05:25.438 INFO  [api-gateway] GET /api/v1/products 200 27ms
+2026-11-28 08:05:25.438 WARN  [postgres] duration: 11933 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:26.124 INFO  [checkout-service] Order a7da12eb validated
+2026-11-28 08:05:26.839 INFO  [api-gateway] GET /api/v1/products 200 80ms
+2026-11-28 08:05:26.839 WARN  [postgres] duration: 7417 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:26.839 WARN  [api-gateway] GET /api/v1/orders/history latency 13756ms exceeded 3000ms SLO
+2026-11-28 08:05:27.600 INFO  [inventory-service] Stock check sku-714 ok
+2026-11-28 08:05:27.600 WARN  [postgres] duration: 10654 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:28.373 INFO  [checkout-service] Order b9a7cb32 validated
+2026-11-28 08:05:29.012 INFO  [payment-service] Payment intent 6b554b9a created
+2026-11-28 08:05:29.723 INFO  [api-gateway] GET /api/v1/products 200 167ms
+2026-11-28 08:05:30.589 INFO  [api-gateway] GET /api/v1/cart 200 162ms
+2026-11-28 08:05:31.581 INFO  [api-gateway] GET /api/v1/cart 200 130ms
+2026-11-28 08:05:32.535 DEBUG [auth-service] Token refreshed for session 1abdf9cd
+2026-11-28 08:05:33.119 INFO  [api-gateway] GET /api/v1/cart 200 134ms
+2026-11-28 08:05:33.119 WARN  [postgres] duration: 13327 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:33.528 INFO  [checkout-service] Order d67a5c9f validated
+2026-11-28 08:05:34.333 INFO  [inventory-service] Stock check sku-321 ok
+2026-11-28 08:05:35.079 INFO  [inventory-service] Stock check sku-768 ok
+2026-11-28 08:05:35.079 WARN  [postgres] duration: 4769 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:35.079 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:05:35.079 WARN  [api-gateway] GET /api/v1/orders/history latency 13317ms exceeded 3000ms SLO
+2026-11-28 08:05:35.520 INFO  [checkout-service] Order 0c8fc40f validated
+2026-11-28 08:05:36.459 INFO  [payment-service] Payment intent e2e7e3ad created
+2026-11-28 08:05:37.439 INFO  [payment-service] Payment intent e42fbb76 created
+2026-11-28 08:05:37.974 INFO  [api-gateway] GET /api/v1/products 200 126ms
+2026-11-28 08:05:37.974 WARN  [postgres] duration: 9585 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:37.974 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:05:37.974 ERROR [api-gateway] GET /api/v1/orders/history 504 Gateway Timeout
+2026-11-28 08:05:38.772 INFO  [api-gateway] GET /api/v1/products 200 164ms
+2026-11-28 08:05:38.772 WARN  [postgres] duration: 10696 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:39.737 DEBUG [auth-service] Token refreshed for session cb924437
+2026-11-28 08:05:40.390 INFO  [api-gateway] GET /api/v1/products 200 14ms
+2026-11-28 08:05:40.390 WARN  [postgres] duration: 14528 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:41.212 INFO  [checkout-service] Order 02260cda validated
+2026-11-28 08:05:42.131 INFO  [api-gateway] GET /api/v1/cart 200 52ms
+2026-11-28 08:05:42.726 INFO  [api-gateway] GET /api/v1/products 200 34ms
+2026-11-28 08:05:42.726 WARN  [postgres] duration: 13143 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:42.726 WARN  [api-gateway] GET /api/v1/orders/history latency 13116ms exceeded 3000ms SLO
+2026-11-28 08:05:42.726 ERROR [api-gateway] GET /api/v1/orders/history 504 Gateway Timeout
+2026-11-28 08:05:43.660 DEBUG [auth-service] Token refreshed for session 2f8bedd7
+2026-11-28 08:05:43.660 WARN  [postgres] duration: 12494 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:43.660 WARN  [api-gateway] GET /api/v1/orders/history latency 11425ms exceeded 3000ms SLO
+2026-11-28 08:05:43.660 ERROR [api-gateway] GET /api/v1/orders/history 504 Gateway Timeout
+2026-11-28 08:05:44.182 INFO  [api-gateway] GET /api/v1/cart 200 147ms
+2026-11-28 08:05:44.182 WARN  [postgres] duration: 11211 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:45.136 INFO  [checkout-service] Order 4699d4b9 validated
+2026-11-28 08:05:45.661 INFO  [api-gateway] GET /api/v1/products 200 21ms
+2026-11-28 08:05:45.661 WARN  [postgres] duration: 7507 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:45.661 WARN  [api-gateway] GET /api/v1/orders/history latency 5963ms exceeded 3000ms SLO
+2026-11-28 08:05:46.638 INFO  [checkout-service] Order 5cf131fd validated
+2026-11-28 08:05:47.084 INFO  [inventory-service] Stock check sku-832 ok
+2026-11-28 08:05:47.084 WARN  [postgres] duration: 12506 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:47.084 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:05:47.819 INFO  [checkout-service] Order 8592f694 validated
+2026-11-28 08:05:47.819 WARN  [postgres] duration: 9355 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:47.819 ERROR [api-gateway] GET /api/v1/orders/history 504 Gateway Timeout
+2026-11-28 08:05:48.447 INFO  [inventory-service] Stock check sku-735 ok
+2026-11-28 08:05:49.275 INFO  [api-gateway] GET /api/v1/cart 200 80ms
+2026-11-28 08:05:49.275 WARN  [postgres] duration: 13423 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:49.275 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:05:49.895 INFO  [payment-service] Payment intent d85eb51d created
+2026-11-28 08:05:49.895 WARN  [postgres] duration: 5322 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:50.596 INFO  [api-gateway] GET /api/v1/cart 200 137ms
+2026-11-28 08:05:51.282 INFO  [api-gateway] GET /api/v1/products 200 55ms
+2026-11-28 08:05:52.019 INFO  [search-service] Query served in 156ms (hits=484)
+2026-11-28 08:05:52.768 INFO  [checkout-service] Order 3762bb78 validated
+2026-11-28 08:05:52.768 WARN  [postgres] duration: 13710 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:52.768 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:05:52.768 ERROR [api-gateway] GET /api/v1/orders/history 504 Gateway Timeout
+2026-11-28 08:05:53.659 INFO  [payment-service] Payment intent fcc500f2 created
+2026-11-28 08:05:53.659 WARN  [postgres] duration: 11164 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:53.659 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:05:53.659 WARN  [api-gateway] GET /api/v1/orders/history latency 14843ms exceeded 3000ms SLO
+2026-11-28 08:05:54.319 INFO  [checkout-service] Order 4d573b30 validated
+2026-11-28 08:05:55.074 INFO  [inventory-service] Stock check sku-796 ok
+2026-11-28 08:05:55.074 WARN  [postgres] duration: 8993 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:55.074 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:05:55.074 WARN  [api-gateway] GET /api/v1/orders/history latency 10662ms exceeded 3000ms SLO
+2026-11-28 08:05:55.724 INFO  [api-gateway] GET /api/v1/cart 200 137ms
+2026-11-28 08:05:56.205 INFO  [inventory-service] Stock check sku-45 ok
+2026-11-28 08:05:56.205 WARN  [postgres] duration: 8870 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:56.205 ERROR [api-gateway] GET /api/v1/orders/history 504 Gateway Timeout
+2026-11-28 08:05:56.915 INFO  [inventory-service] Stock check sku-588 ok
+2026-11-28 08:05:56.915 WARN  [postgres] duration: 9305 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:56.915 ERROR [api-gateway] GET /api/v1/orders/history 504 Gateway Timeout
+2026-11-28 08:05:57.629 DEBUG [auth-service] Token refreshed for session 7a6c2da5
+2026-11-28 08:05:57.629 WARN  [postgres] duration: 8513 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:05:57.629 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:05:58.314 INFO  [inventory-service] Stock check sku-801 ok
+2026-11-28 08:05:58.814 INFO  [api-gateway] GET /api/v1/cart 200 146ms
+2026-11-28 08:05:59.792 INFO  [payment-service] Payment intent 4c40aae2 created
+2026-11-28 08:05:59.792 WARN  [postgres] duration: 7351 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:06:00.731 INFO  [api-gateway] GET /api/v1/products 200 124ms
+2026-11-28 08:06:01.554 INFO  [inventory-service] Stock check sku-473 ok
+2026-11-28 08:06:01.554 WARN  [postgres] duration: 11580 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:06:01.554 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:06:01.554 WARN  [api-gateway] GET /api/v1/orders/history latency 12523ms exceeded 3000ms SLO
+2026-11-28 08:06:02.255 INFO  [checkout-service] Order e32fe909 validated
+2026-11-28 08:06:02.852 INFO  [api-gateway] GET /api/v1/cart 200 118ms
+2026-11-28 08:06:02.852 WARN  [postgres] duration: 14399 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:06:02.852 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:06:02.852 WARN  [api-gateway] GET /api/v1/orders/history latency 10755ms exceeded 3000ms SLO
+2026-11-28 08:06:03.362 DEBUG [auth-service] Token refreshed for session 47cd5dbd
+2026-11-28 08:06:03.980 INFO  [api-gateway] GET /api/v1/cart 200 33ms
+2026-11-28 08:06:04.876 INFO  [inventory-service] Stock check sku-987 ok
+2026-11-28 08:06:05.560 INFO  [search-service] Query served in 110ms (hits=498)
+2026-11-28 08:06:06.319 INFO  [checkout-service] Order a32ce3cb validated
+2026-11-28 08:06:07.231 INFO  [payment-service] Payment intent a0370ad2 created
+2026-11-28 08:06:07.231 WARN  [postgres] duration: 8508 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:06:07.708 INFO  [search-service] Query served in 121ms (hits=575)
+2026-11-28 08:06:08.302 INFO  [api-gateway] GET /api/v1/products 200 48ms
+2026-11-28 08:06:08.302 WARN  [postgres] duration: 5234 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:06:08.302 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:06:08.302 WARN  [api-gateway] GET /api/v1/orders/history latency 11837ms exceeded 3000ms SLO
+2026-11-28 08:06:08.861 DEBUG [auth-service] Token refreshed for session 52b62461
+2026-11-28 08:06:08.861 WARN  [postgres] duration: 12281 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:06:08.861 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:06:08.861 WARN  [api-gateway] GET /api/v1/orders/history latency 9828ms exceeded 3000ms SLO
+2026-11-28 08:06:09.550 INFO  [inventory-service] Stock check sku-850 ok
+2026-11-28 08:06:09.965 INFO  [checkout-service] Order c20a4e56 validated
+2026-11-28 08:06:10.457 INFO  [search-service] Query served in 177ms (hits=933)
+2026-11-28 08:06:10.457 WARN  [postgres] duration: 9634 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:06:10.457 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:06:10.457 WARN  [api-gateway] GET /api/v1/orders/history latency 15194ms exceeded 3000ms SLO
+2026-11-28 08:06:11.031 INFO  [api-gateway] GET /api/v1/cart 200 22ms
+2026-11-28 08:06:11.653 INFO  [inventory-service] Stock check sku-680 ok
+2026-11-28 08:06:12.544 INFO  [api-gateway] GET /api/v1/products 200 77ms
+2026-11-28 08:06:13.185 DEBUG [auth-service] Token refreshed for session bdc6db45
+2026-11-28 08:06:13.860 DEBUG [auth-service] Token refreshed for session de5f7e88
+2026-11-28 08:06:13.860 WARN  [postgres] duration: 10294 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:06:13.860 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:06:14.714 INFO  [api-gateway] GET /api/v1/cart 200 140ms
+2026-11-28 08:06:14.714 WARN  [postgres] duration: 13600 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:06:14.714 WARN  [api-gateway] GET /api/v1/orders/history latency 12194ms exceeded 3000ms SLO
+2026-11-28 08:06:15.714 INFO  [search-service] Query served in 155ms (hits=886)
+2026-11-28 08:06:15.714 WARN  [postgres] duration: 11575 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:06:16.611 INFO  [api-gateway] GET /api/v1/cart 200 22ms
+2026-11-28 08:06:16.611 WARN  [postgres] duration: 4824 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:06:16.611 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:06:16.611 WARN  [api-gateway] GET /api/v1/orders/history latency 13251ms exceeded 3000ms SLO
+2026-11-28 08:06:17.111 INFO  [checkout-service] Order af844649 validated
+2026-11-28 08:06:17.635 DEBUG [auth-service] Token refreshed for session a5fa3f8f
+2026-11-28 08:06:17.635 WARN  [postgres] duration: 5632 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:06:17.635 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:06:17.635 WARN  [api-gateway] GET /api/v1/orders/history latency 8218ms exceeded 3000ms SLO
+2026-11-28 08:06:18.608 INFO  [api-gateway] GET /api/v1/cart 200 86ms
+2026-11-28 08:06:18.608 WARN  [postgres] duration: 10561 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:06:19.253 INFO  [payment-service] Payment intent 1a5a7c21 created
+2026-11-28 08:06:20.011 DEBUG [auth-service] Token refreshed for session 44130336
+2026-11-28 08:06:20.663 INFO  [checkout-service] Order 7ece76e9 validated
+2026-11-28 08:06:21.073 INFO  [checkout-service] Order 29c77acd validated
+2026-11-28 08:06:21.664 INFO  [inventory-service] Stock check sku-912 ok
+2026-11-28 08:06:22.091 INFO  [inventory-service] Stock check sku-225 ok
+2026-11-28 08:06:22.892 INFO  [inventory-service] Stock check sku-238 ok
+2026-11-28 08:06:22.892 WARN  [postgres] duration: 7711 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:06:23.854 INFO  [api-gateway] GET /api/v1/cart 200 161ms
+2026-11-28 08:06:24.432 INFO  [checkout-service] Order ec94ecb5 validated
+2026-11-28 08:06:24.432 WARN  [postgres] duration: 8945 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:06:24.432 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:06:25.307 INFO  [api-gateway] GET /api/v1/products 200 174ms
+2026-11-28 08:06:25.835 INFO  [inventory-service] Stock check sku-284 ok
+2026-11-28 08:06:26.660 INFO  [payment-service] Payment intent 144f96cf created
+2026-11-28 08:06:27.096 INFO  [payment-service] Payment intent 06839e51 created
+2026-11-28 08:06:27.924 INFO  [search-service] Query served in 55ms (hits=617)
+2026-11-28 08:06:27.924 WARN  [postgres] duration: 14751 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:06:28.383 INFO  [search-service] Query served in 56ms (hits=363)
+2026-11-28 08:06:28.383 WARN  [postgres] duration: 13453 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:06:28.383 WARN  [api-gateway] GET /api/v1/orders/history latency 8168ms exceeded 3000ms SLO
+2026-11-28 08:06:28.383 ERROR [api-gateway] GET /api/v1/orders/history 504 Gateway Timeout
+2026-11-28 08:06:29.151 INFO  [checkout-service] Order cf33a8f9 validated
+2026-11-28 08:06:29.151 WARN  [postgres] duration: 12129 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:06:29.574 INFO  [payment-service] Payment intent 95951b02 created
+2026-11-28 08:06:29.574 WARN  [postgres] duration: 14249 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:06:30.191 INFO  [api-gateway] GET /api/v1/cart 200 13ms
+2026-11-28 08:06:31.026 INFO  [api-gateway] GET /api/v1/products 200 120ms
+2026-11-28 08:06:31.026 WARN  [postgres] duration: 10950 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:06:31.568 INFO  [inventory-service] Stock check sku-322 ok
+2026-11-28 08:06:32.521 INFO  [api-gateway] GET /api/v1/cart 200 42ms
+2026-11-28 08:06:32.521 WARN  [postgres] duration: 8463 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:06:32.521 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:06:32.521 ERROR [api-gateway] GET /api/v1/orders/history 504 Gateway Timeout
+2026-11-28 08:06:32.967 DEBUG [auth-service] Token refreshed for session 5027dac2
+2026-11-28 08:06:32.967 WARN  [postgres] duration: 11980 ms slow query: SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC (Seq Scan on orders, rows=4800000)
+2026-11-28 08:06:32.967 ERROR [orders-service] Database query timeout after 5000ms on GET /api/v1/orders/history
+2026-11-28 08:06:32.967 ERROR [api-gateway] GET /api/v1/orders/history 504 Gateway Timeout

@@ -15,13 +15,14 @@ CATEGORY_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ("disk", re.compile(r"no space left on device|disk (is )?full|ENOSPC|disk usage|inode|filesystem .* full|could not write|write-ahead log", re.I)),
     ("memory", re.compile(r"out ?of ?memory|OOMKilled|OOM-?kill|heap space|memory limit|GC overhead|heap usage|memory usage|allocation failed", re.I)),
     ("database", re.compile(r"connection pool|pool exhausted|HikariPool|too many connections|deadlock|SQLSTATE|jdbc|postgres|mysql|database|db query|db connection|slow query|replication lag", re.I)),
+    ("cache", re.compile(r"redis|memcache|sentinel|cache lookup failed|cache (node|cluster|server) (down|unavailable)", re.I)),
     ("rate_limit", re.compile(r"\b429\b|rate.?limit|throttl|quota exceeded|too many requests", re.I)),
     ("auth", re.compile(r"\b401\b|\b403\b|unauthori[sz]ed|forbidden|invalid token|token expired|authentication failed|access denied|permission denied", re.I)),
     ("kubernetes", re.compile(r"CrashLoopBackOff|Back-off restarting|liveness probe|readiness probe|ImagePullBackOff|evicted|pod .* (terminated|restarted)|node not ready", re.I)),
     ("deployment", re.compile(r"deploy(ment|ed|ing)?\b|rollout|release v?\d|config (reload|change)|feature flag", re.I)),
     ("network", re.compile(r"connection refused|connection reset|ECONNRESET|ECONNREFUSED|timed? ?out|timeout|unreachable|dns|\b50[234]\b|bad gateway|gateway timeout|service unavailable|upstream", re.I)),
     ("performance", re.compile(r"latency|response time|exceeded \d+ ?ms|slow|p99|high cpu|cpu usage|queue (depth|backlog)", re.I)),
-    ("application", re.compile(r"exception|traceback|NullPointer|TypeError|ValueError|KeyError|stack ?trace|panic:|segfault|unhandled", re.I)),
+    ("application", re.compile(r"\b500\b|internal server error|exception|traceback|NullPointer|TypeError|ValueError|KeyError|stack ?trace|panic:|segfault|unhandled", re.I)),
 ]
 
 # Categories that are usually *symptoms* of another problem, not the root cause.
@@ -36,6 +37,11 @@ _NORMALIZERS = [
     (re.compile(r'"[^"]{0,80}"'), '"<str>"'),
     (re.compile(r"\s+"), " "),
 ]
+
+# INFO-level lines that describe a change (often the trigger of an incident).
+CHANGE_EVENT = re.compile(
+    r"deploy(ment|ed)?\b|rollout|rolled out|release v?\d|migration|config (reload|change)|feature flag|"
+    r"campaign|scaled (up|down)|restart(ed)? by|maintenance", re.I)
 
 SEVERITY_WEIGHT = {"CRITICAL": 5, "ERROR": 3, "WARN": 1, "INFO": 0, "DEBUG": 0}
 
@@ -84,11 +90,15 @@ def summarize(entries: list[LogEntry], max_signatures: int = 15) -> dict:
     category_first: dict[str, tuple[str | None, int]] = {}
     groups: dict[str, Signature] = {}
     timeline: dict[str, Counter[str]] = defaultdict(Counter)
+    change_events: list[dict] = []
 
     for e in entries:
         if e.timestamp:
             timeline[e.timestamp[:16]][e.level] += 1  # per-minute bucket
         if e.level not in ("CRITICAL", "ERROR", "WARN"):
+            if len(change_events) < 10 and CHANGE_EVENT.search(e.message):
+                change_events.append({"line": e.line_no, "timestamp": e.timestamp, "service": e.service,
+                                      "message": e.message[:300]})
             continue
         category = classify_message(e.message)
         service_counts[e.service] += 1
@@ -139,6 +149,7 @@ def summarize(entries: list[LogEntry], max_signatures: int = 15) -> dict:
             for s in top
         ],
         "unique_signatures": len(signatures),
+        "change_events": change_events,
         "timeline": [
             {"minute": minute, **{lvl: counts.get(lvl, 0) for lvl in ("CRITICAL", "ERROR", "WARN", "INFO")}}
             for minute, counts in sorted(timeline.items())
