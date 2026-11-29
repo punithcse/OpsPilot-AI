@@ -606,6 +606,8 @@ def landing() -> None:
     if err:
         st.error(err)
 
+    if source in ("Upload a file", "Paste logs"):
+        privacy_note()
     if source == "Upload a file":
         st.file_uploader("Log file", type=["log", "txt", "json", "jsonl"], key="upload",
                          help="Plain text, key=value or JSON-lines logs, up to 20 MB")
@@ -632,6 +634,15 @@ def landing() -> None:
                               type="primary" if name == "db_pool_exhaustion.log" else "secondary",
                               width="stretch")
         st.caption("Tip: **Checkout outage** shows the whole flow, including the Jira ticket and Slack alert.")
+
+
+def privacy_note() -> None:
+    """Honest note shown before anyone uploads or pastes their own logs."""
+    ai_on = get_settings().llm_enabled or bool(st.session_state.get("own_key_ref"))
+    where = ("then sent to an AI provider (OpenRouter) for analysis" if ai_on
+             else "then analysed here with rule-based agents (no AI provider is used)")
+    st.caption(f"🔒 Secrets, passwords, emails and IP addresses are redacted first; the redacted log is {where}. "
+               "Redaction is best-effort, so please don't upload confidential production logs to this public demo.")
 
 
 def page_analyze() -> None:
