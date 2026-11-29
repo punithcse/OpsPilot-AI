@@ -1,0 +1,19 @@
+# Linting standard for this project (checked in CI). Run locally with:  pip install ruff && ruff check .
+target-version = "py313"
+line-length = 120
+extend-exclude = [".venv", "data"]
+
+[lint]
+# F: real errors (undefined names, unused imports)  E/W: pycodestyle  B: likely bugs  S: security
+select = ["F", "E", "W", "B", "S"]
+ignore = [
+    "E501",  # line length is a guideline (120), not enforced
+]
+
+[lint.per-file-ignores]
+# tests use assert by design and build fake data
+"tests/*" = ["S101", "S105", "S106"]
+# demo-log generator: random is for fake data, and the "SQL" is text inside sample log messages
+"scripts/generate_sample_logs.py" = ["S311", "S608"]
+# placeholders only ("?, ?, ?"): values are bound as parameters, never formatted into the query
+"scripts/build_seed_cache.py" = ["S608"]

@@ -50,7 +50,7 @@ def redact(text: str) -> tuple[str, RedactionReport]:
     counts: Counter[str] = Counter()
     for name, pattern, replacement in _RULES:
         if name == "credit_card":
-            def _card(m: re.Match[str]) -> str:
+            def _card(m: re.Match[str], name: str = name, replacement: str = replacement) -> str:
                 value = m.group(0)
                 if _TIMESTAMPISH.search(value) or not _luhn_ok(value):
                     return value

@@ -40,7 +40,7 @@ def _keyword_search(query: str, k: int) -> list[dict]:
     n = len(docs) or 1
     df = Counter(t for d in docs for t in set(d))
     scored = []
-    for chunk, tf in zip(chunks, docs):
+    for chunk, tf in zip(chunks, docs, strict=True):
         score = sum((1 + math.log(tf[t])) * math.log(1 + n / df[t]) for t in q if tf[t])
         if score > 0:
             scored.append((score, chunk))

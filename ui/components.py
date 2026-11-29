@@ -134,7 +134,7 @@ def _stats_html(state: dict, elapsed: float | None, cost: float) -> str:
     if elapsed is not None:
         items.append((f"{elapsed:.1f}s", "analysis time"))
     items.append((f"${cost:.4f}", "AI cost"))
-    return '<div class="op-stats">' + "".join(f"<div><b>{v}</b>{escape(l)}</div>" for v, l in items) + "</div>"
+    return '<div class="op-stats">' + "".join(f"<div><b>{v}</b>{escape(label)}</div>" for v, label in items) + "</div>"
 
 
 def actions_html(state: dict) -> str:
@@ -182,8 +182,8 @@ def brief_html(state: dict, elapsed: float | None, cost: float, rca_mode: str) -
         tiles.append(("Then", recs[1]["title"]))
     if t.get("business_impact"):
         tiles.append(("Business impact", clip(t["business_impact"], 110)))
-    tiles_html = "".join(f'<div class="op-tile"><div class="op-label">{escape(l)}</div><div class="v">{escape(v)}</div></div>'
-                         for l, v in tiles)
+    tiles_html = "".join(f'<div class="op-tile"><div class="op-label">{escape(label)}</div><div class="v">{escape(v)}</div></div>'
+                         for label, v in tiles)
     review = (f'<div style="margin-top:8px">{pill("Needs human review", "#FBBF24")}</div>'
               if rc.get("needs_human_review") else "")
 
@@ -234,14 +234,14 @@ def _mrkdwn(text: str) -> str:
             continue
         links: list[str] = []
 
-        def keep(m: re.Match) -> str:  # swap trusted links for placeholders, escape everything else
+        def keep(m: re.Match, links: list[str] = links) -> str:  # swap trusted links for placeholders
             label = m.group(2).replace("<", "&lt;").replace(">", "&gt;")
             links.append(f'<a href="{m.group(1)}" target="_blank" rel="noopener">{label}</a>')
             return f"\x00{len(links) - 1}\x00"
 
-        part = _LINK.sub(keep, part).replace("<", "&lt;")
+        part = _LINK.sub(keep, part).replace("<", "&lt;")  # everything that isn't a trusted link is escaped
         part = re.sub(r"\*([^*\n]+)\*", r"<b>\1</b>", part)
-        part = re.sub(r"\x00(\d+)\x00", lambda m: links[int(m.group(1))], part)
+        part = re.sub(r"\x00(\d+)\x00", lambda m, links=links: links[int(m.group(1))], part)
         lines = [f'<div class="q">{ln[1:]}</div>' if ln.startswith(">") else ln for ln in part.split("\n")]
         out.append("<br>".join(lines).replace("</div><br>", "</div>"))
     return "".join(out)

@@ -1,7 +1,5 @@
 """Exercises the LLM code path with a fake chat model (no network):
 JSON validation, repair retry, caching, token/cost accounting, evidence guardrail."""
-import json
-
 from langchain_core.messages import AIMessage
 
 from config import SAMPLE_LOGS_DIR

@@ -1,6 +1,7 @@
 """OpsPilot AI - Streamlit dashboard.  Run:  streamlit run app.py"""
 from __future__ import annotations
 
+import contextlib
 import hashlib
 import json
 import os
@@ -14,13 +15,12 @@ import streamlit as st
 
 st.set_page_config(page_title="OpsPilot AI - Incident Intelligence", page_icon="🛰️", layout="wide")
 
-# Streamlit Cloud secrets -> environment (before anything reads settings)
-try:
+# Streamlit Cloud secrets -> environment (before anything reads settings). Locally there is usually no
+# secrets.toml and Streamlit raises; that's expected, because .env provides the settings instead.
+with contextlib.suppress(Exception):
     for _k, _v in st.secrets.items():
         if isinstance(_v, (str, int, float, bool)):
             os.environ.setdefault(_k, str(_v))
-except Exception:
-    pass
 
 import altair as alt  # noqa: E402
 import pandas as pd  # noqa: E402
@@ -36,7 +36,7 @@ from rag import retriever  # noqa: E402
 from storage import history  # noqa: E402
 from ui import components as ui  # noqa: E402
 from ui.report import postmortem_markdown  # noqa: E402
-from ui.theme import CSS, LEVEL_COLORS, SEVERITY, SEVERITY_DOT, VIOLET  # noqa: E402
+from ui.theme import CSS, LEVEL_COLORS, SEVERITY_DOT, VIOLET  # noqa: E402
 
 MAX_BYTES = 20 * 1024 * 1024
 SAMPLES = {  # file -> (icon, title, subtitle)
@@ -454,7 +454,7 @@ def view_integrations(state: dict, waiting: bool) -> None:
             if jr.get("status") == "created":
                 st.success(f"Created [{jr['key']}]({jr['url']})")
             st.markdown(f"**{d['summary']}**")
-            st.markdown(ui.pill(f"priority: {d['priority']}", "#FB923C") + "".join(ui.pill(l, "#94A3B8") for l in d["labels"]),
+            st.markdown(ui.pill(f"priority: {d['priority']}", "#FB923C") + "".join(ui.pill(label, "#94A3B8") for label in d["labels"]),
                         unsafe_allow_html=True)
             for heading, body in d["sections"][:4]:
                 st.markdown(f"**{heading}**")
@@ -623,7 +623,7 @@ def landing() -> None:
         files = list(SAMPLES)
         with st.container(key="samples"):  # CSS makes this row of cards wrap responsively
             cols = st.columns(len(files))
-            for col, name in zip(cols, files):
+            for col, name in zip(cols, files, strict=True):
                 icon, title, sub = SAMPLES[name]
                 with col.container(border=True):
                     st.markdown(f'<div class="op-card-t">{icon} {title}</div><div class="op-card-s">{sub}</div>',
