@@ -166,6 +166,7 @@ Without any keys the app runs in **rule-based mode** (deterministic fallbacks fo
    ```
    A public URL can be used by anyone, so leave the Jira and Slack keys out: visitors still see the full ticket and Slack previews, and **Approve and send** reports them as skipped instead of posting to your workspace. Show the real Jira and Slack flow from your local app (and in the demo video). The two limit settings keep your OpenRouter key safe: each visitor gets a few fresh AI analyses per hour, and anyone can paste their own key in the sidebar (**Use your own OpenRouter key**) for unlimited use. If you also turn on LangSmith for the public app, visitors' redacted logs and prompts appear in your LangSmith project.
 4. Deploy. On first start the app downloads the small embedding model and builds the runbook index in the background (under a minute) while the page is already usable; later visits load in about a second. Incident history on Streamlit Cloud is temporary and resets when the app restarts.
+5. **After pushing code changes, reboot the app** (**Manage app → ⋮ → Reboot app**). Streamlit's file watcher is turned off in `.streamlit/config.toml` because it slowed every page load by several seconds, so a running app doesn't pick up new code on its own.
 
 ## Project structure
 ```text
