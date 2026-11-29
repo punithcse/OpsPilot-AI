@@ -8,7 +8,7 @@
 
 > From raw application logs to root cause, evidence-backed fixes, a runbook checklist, a Jira ticket and a Slack alert — produced by collaborating AI agents, with a human approving every external action.
 
-**Live demo:** https://opspilot-incidents.streamlit.app · **Demo video:** `TODO: paste the video link` · **Repo:** https://github.com/punithcse/OpsPilot-AI
+**Live demo:** https://opspilot-incidents.streamlit.app · **Demo video:** [Watch on Loom](https://www.loom.com/share/f9d1ff4c01984af492b23d262834000b) · **Repo:** https://github.com/punithcse/OpsPilot-AI
 
 > **▶ Try it in 30 seconds, with no sign-up or API key:** open the [live demo](https://opspilot-incidents.streamlit.app) and click **Analyze** on **Checkout outage**. AI is included.
 
@@ -227,6 +227,8 @@ OpsPilot-AI/
 - **Production hardening:** sign-in, Postgres instead of SQLite, a Docker image and faster triage with smaller prompts.
 
 ## Demo video
+▶️ **[Watch the demo on Loom](https://www.loom.com/share/f9d1ff4c01984af492b23d262834000b)** (about 3 minutes)
+
 Script and shot list: [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md)
 
 ## License
