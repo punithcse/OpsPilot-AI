@@ -8,9 +8,9 @@
 
 > From raw application logs to root cause, evidence-backed fixes, a runbook checklist, a Jira ticket and a Slack alert — produced by collaborating AI agents, with a human approving every external action.
 
-**Live demo:** `TODO: paste the Streamlit Cloud URL` · **Demo video:** `TODO: paste the video link` · **Repo:** https://github.com/punithcse/OpsPilot-AI
+**Live demo:** https://opspilot-incidents.streamlit.app · **Demo video:** `TODO: paste the video link` · **Repo:** https://github.com/punithcse/OpsPilot-AI
 
-> **▶ Try it in 30 seconds, with no sign-up or API key:** open the live demo and click **Analyze** on **Checkout outage**. AI is included.
+> **▶ Try it in 30 seconds, with no sign-up or API key:** open the [live demo](https://opspilot-incidents.streamlit.app) and click **Analyze** on **Checkout outage**. AI is included.
 
 ![OpsPilot AI incident brief: live agent pipeline, root cause with confidence, next actions and the approval bar](docs/images/incident-brief.png)
 
