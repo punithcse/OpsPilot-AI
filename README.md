@@ -21,7 +21,7 @@
 | **Severity accuracy / evidence verified** | **100% / 100%**: every cited log line is checked against the real file |
 | **Cost per incident** | **about $0.003** for a new log; **$0** for repeats (cache) |
 | **Time per incident** | **about 35–45 s** for a new log with AI; **about 2 s** for the bundled samples |
-| **Quality gates** | 32 automated tests + the eval suite on every push (GitHub Actions) |
+| **Quality gates** | 33 automated tests + the eval suite on every push (GitHub Actions) |
 | **Works without AI** | every agent has a rule-based fallback (also 100% on the eval suite) |
 
 ---

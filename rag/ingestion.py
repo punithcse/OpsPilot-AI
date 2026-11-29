@@ -20,7 +20,7 @@ def runbook_fingerprint() -> str:
     h = hashlib.sha256()
     for path in sorted(RUNBOOKS_DIR.glob("*.md")):
         h.update(path.name.encode())
-        h.update(path.read_bytes())
+        h.update(path.read_bytes().replace(b"\r\n", b"\n"))  # same fingerprint on Windows and Linux checkouts
     h.update(get_settings().embed_model.encode())
     return h.hexdigest()
 
@@ -47,6 +47,9 @@ def build_index() -> int:
     LANCEDB_DIR.mkdir(parents=True, exist_ok=True)
     docs = SimpleDirectoryReader(str(RUNBOOKS_DIR), required_exts=[".md"], filename_as_id=True).load_data()
     for doc in docs:
+        # Windows checkouts use CRLF line endings; normalise so chunks (and the prompts built from them)
+        # are identical on every platform. That keeps the bundled sample answers valid everywhere.
+        doc.set_content(doc.get_content().replace("\r\n", "\n"))
         doc.metadata["source"] = doc.metadata.get("file_name", "runbook")
         title = next((ln.lstrip("# ").strip() for ln in doc.text.splitlines() if ln.startswith("# ")), doc.metadata["source"])
         doc.metadata["title"] = title

@@ -25,7 +25,7 @@ def _tokens(text: str) -> list[str]:
 def _keyword_chunks() -> list[dict]:
     chunks = []
     for path in sorted(RUNBOOKS_DIR.glob("*.md")):
-        text = path.read_text(encoding="utf-8")
+        text = path.read_text(encoding="utf-8").replace("\r\n", "\n")
         title = next((ln.lstrip("# ").strip() for ln in text.splitlines() if ln.startswith("# ")), path.name)
         for part in re.split(r"\n(?=## )", text):
             if part.strip():
@@ -86,16 +86,22 @@ def retrieve(query: str, k: int = 4) -> list[dict]:
     index = _load_index()
     if index:
         try:
-            results = index.as_retriever(similarity_top_k=k).retrieve(query)
-            return [
-                {
+            # fetch extra results and drop duplicate passages, so an index that was (accidentally) built
+            # twice still returns the same k distinct passages as a clean one
+            results = index.as_retriever(similarity_top_k=k * 2).retrieve(query)
+            docs, seen = [], set()
+            for r in results:
+                text = r.node.get_content().replace("\r\n", "\n")
+                if text in seen:
+                    continue
+                seen.add(text)
+                docs.append({
                     "source": r.node.metadata.get("source", "runbook"),
                     "title": r.node.metadata.get("title", ""),
-                    "text": r.node.get_content(),
+                    "text": text,
                     "score": round(float(r.score or 0.0), 3),
-                }
-                for r in results
-            ]
+                })
+            return docs[:k]
         except Exception as exc:
             log.warning("Vector retrieval failed, using keyword retrieval: %s", exc)
     return _keyword_search(query, k)
